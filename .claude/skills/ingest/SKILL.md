@@ -14,7 +14,7 @@ The exact commands live in `pipeline/README.md`. If `pipeline/` or that README d
 1. **Database up.** Check PostgreSQL is running (`docker compose ps`); start it if not. Apply any pending files in `db/migrations/`.
 2. **Date range.** Use the range in the arguments if given, otherwise the configured one. If neither exists, ask the user; the range is an open decision in `CLAUDE.md`.
 3. **Download** into `data/raw/`. Existing raw files are never overwritten or edited; a re-download goes to a new file.
-4. **Clean and standardize** procuring entity, approved budget, number of bidders, procurement mode, award amount, dates and winning supplier. Keep infrastructure and civil works records only.
+4. **Clean and standardize** procuring entity, approved budget, procurement mode, award amount, dates and winning supplier. Keep infrastructure and civil works records only. PhilGEPS publishes no bidder count; the single-bidder indicator uses the notice's document request count as a proxy for competition (`docs/data-source.md`).
 5. **Load** into PostgreSQL.
 6. **Measure quality** by querying what was actually loaded, not by trusting the pipeline's own logs.
 

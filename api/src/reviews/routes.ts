@@ -7,16 +7,25 @@
  */
 import { createHash, randomBytes } from 'node:crypto';
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
-import { rateLimit, type RateLimit } from '../http.js';
+import { clientAddress, isPositiveId, rateLimit, type RateLimit } from '../http.js';
 import type { Db } from '../queries/shared.js';
 import { hashPassword, needsRehash, spendDummyHash, verifyPassword } from './passwords.js';
+import { accusingWord, wordingError } from './wording.js';
 
 export const REVIEW_STATUSES = ['not_reviewed', 'explained', 'needs_follow_up'] as const;
 export type ReviewStatus = (typeof REVIEW_STATUSES)[number];
 
 export const SESSION_COOKIE = 'pg_review';
 const SESSION_HOURS = 12;
+/** Wrong passwords from one address for one username before that address is locked out. */
 const MAX_FAILED_LOGINS = 5;
+/**
+ * Wrong passwords for one account from all addresses together before the
+ * account itself is locked: a backstop against guessing spread over many
+ * addresses, set high so one person cannot lock a reviewer out.
+ */
+const MAX_ACCOUNT_FAILED_LOGINS = 50;
+/** How long a lock lasts, and how long without a failure before counting starts again. */
 const LOCK_MINUTES = 15;
 const MAX_NOTE = 2000;
 const MAX_STATUS_IDS = 200;
@@ -44,9 +53,22 @@ function readCookie(req: Request, name: string): string | undefined {
   if (!header) return undefined;
   for (const part of header.split(';')) {
     const [key, ...rest] = part.trim().split('=');
-    if (key === name) return decodeURIComponent(rest.join('='));
+    if (key !== name) continue;
+    try {
+      return decodeURIComponent(rest.join('='));
+    } catch {
+      // A malformed value ("%E0%A4%A") is no session, not a server error.
+      return undefined;
+    }
   }
   return undefined;
+}
+
+/** A calendar date as YYYY-MM-DD that exists ("2024-02-30" does not). */
+function isCalendarDate(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
 
 export interface ReviewOptions {
@@ -112,37 +134,73 @@ export function reviewRoutes(app: Express, db: Db, options: ReviewOptions) {
     const refuse = () => res.status(401).json({ error: 'Username or password is not right' });
     if (!username || !password || password.length > 200) return refuse();
 
-    const { rows } = await db.query(
-      `SELECT id::int AS id, username, display_name AS "displayName", password_hash AS hash,
-              disabled, locked_until > now() AS locked
-       FROM reviewers WHERE username = $1`,
-      [username],
-    );
-    const account = rows[0];
-    if (!account) {
-      await spendDummyHash(password);
-      return refuse();
-    }
-    if (account.locked) {
+    // Failures are counted per username and address (migration 009), hashed.
+    const userKey = hashToken(username);
+    const clientKey = hashToken(clientAddress(req, options.trustProxy));
+    const [found, failures] = await Promise.all([
+      db.query(
+        `SELECT id::int AS id, username, display_name AS "displayName", password_hash AS hash,
+                disabled, locked_until > now() AS locked
+         FROM reviewers WHERE username = $1`,
+        [username],
+      ),
+      db.query(
+        `SELECT locked_until > now() AS locked FROM login_failures
+         WHERE username_hash = $1 AND client_hash = $2`,
+        [userKey, clientKey],
+      ),
+    ]);
+    const account = found.rows[0];
+    // Checked for unknown usernames too, so a lockout says nothing about whether one exists.
+    if (failures.rows[0]?.locked || account?.locked) {
       return res
         .status(429)
         .json({ error: `Too many failed attempts. Try again in ${LOCK_MINUTES} minutes.` });
     }
-    const ok = !account.disabled && (await verifyPassword(password, account.hash));
+    // The password is checked even for a disabled account, so the answer takes
+    // as long as for an active one and does not reveal which it is.
+    const ok = account
+      ? (await verifyPassword(password, account.hash)) && !account.disabled
+      : (await spendDummyHash(password), false);
     if (!ok) {
+      // Counting starts again after LOCK_MINUTES without a failure.
       await db.query(
-        `UPDATE reviewers SET failed_logins = failed_logins + 1,
-                locked_until = CASE WHEN failed_logins + 1 >= $2
-                                    THEN now() + make_interval(mins => $3) END
-         WHERE id = $1`,
-        [account.id, MAX_FAILED_LOGINS, LOCK_MINUTES],
+        `INSERT INTO login_failures AS f (username_hash, client_hash, failed_logins, locked_until)
+         VALUES ($1, $2, 1, NULL)
+         ON CONFLICT (username_hash, client_hash) DO UPDATE SET
+           failed_logins = CASE WHEN f.last_failed_at < now() - make_interval(mins => $4)
+                                THEN 1 ELSE f.failed_logins + 1 END,
+           locked_until = CASE WHEN f.last_failed_at >= now() - make_interval(mins => $4)
+                                    AND f.failed_logins + 1 >= $3
+                               THEN now() + make_interval(mins => $4) ELSE f.locked_until END,
+           last_failed_at = now()`,
+        [userKey, clientKey, MAX_FAILED_LOGINS, LOCK_MINUTES],
       );
+      if (account) {
+        await db.query(
+          `UPDATE reviewers SET
+             failed_logins = CASE WHEN last_failed_at < now() - make_interval(mins => $3)
+                                  THEN 1 ELSE failed_logins + 1 END,
+             locked_until = CASE WHEN last_failed_at >= now() - make_interval(mins => $3)
+                                      AND failed_logins + 1 >= $2
+                                 THEN now() + make_interval(mins => $3) ELSE locked_until END,
+             last_failed_at = now()
+           WHERE id = $1`,
+          [account.id, MAX_ACCOUNT_FAILED_LOGINS, LOCK_MINUTES],
+        );
+      }
       return refuse();
     }
     const token = randomBytes(32).toString('base64url');
     await db.query(`UPDATE reviewers SET failed_logins = 0, locked_until = NULL WHERE id = $1`, [
       account.id,
     ]);
+    // Forget this address's failures, and any older than a day.
+    await db.query(
+      `DELETE FROM login_failures
+       WHERE (username_hash = $1 AND client_hash = $2) OR last_failed_at < now() - interval '1 day'`,
+      [userKey, clientKey],
+    );
     // Bring a hash made with older, cheaper settings up to the current ones.
     if (needsRehash(account.hash)) {
       await db.query(`UPDATE reviewers SET password_hash = $2 WHERE id = $1`, [
@@ -178,8 +236,7 @@ export function reviewRoutes(app: Express, db: Db, options: ReviewOptions) {
   app.get('/api/reviews/:contractId', async (req, res) => {
     res.set('Cache-Control', 'no-store');
     const id = Number(req.params.contractId);
-    if (!Number.isInteger(id) || id <= 0)
-      return res.status(400).json({ error: 'Unknown contract' });
+    if (!isPositiveId(id)) return res.status(400).json({ error: 'Unknown contract' });
     const [reviews, responses] = await Promise.all([
       db.query(
         `SELECT v.id::int AS id, v.status, v.note, r.display_name AS reviewer,
@@ -205,7 +262,7 @@ export function reviewRoutes(app: Express, db: Db, options: ReviewOptions) {
     const ids = String(req.query.ids ?? '')
       .split(',')
       .map(Number)
-      .filter((id) => Number.isInteger(id) && id > 0)
+      .filter(isPositiveId)
       .slice(0, MAX_STATUS_IDS);
     if (!ids.length) return res.json({ statuses: {} });
     const { rows } = await db.query(
@@ -224,18 +281,20 @@ export function reviewRoutes(app: Express, db: Db, options: ReviewOptions) {
     const status = req.body?.status as ReviewStatus;
     const note = cleanText(req.body?.note ?? '', MAX_NOTE);
     const runId = Number(req.body?.runId);
-    if (!Number.isInteger(contractId) || contractId <= 0 || !REVIEW_STATUSES.includes(status)) {
+    if (!isPositiveId(contractId) || !REVIEW_STATUSES.includes(status)) {
       return res.status(400).json({ error: 'Choose a contract and a review status' });
     }
     if (note === null)
       return res.status(400).json({ error: `Keep the note under ${MAX_NOTE} characters` });
+    const word = accusingWord(note);
+    if (word) return res.status(400).json({ error: wordingError(word) });
     const { rows } = await db.query(
       `INSERT INTO contract_reviews (contract_id, status, note, reviewer_id, run_id)
        SELECT c.id, $2, NULLIF($3, ''), $4,
               (SELECT id FROM scoring_runs WHERE id = $5)
        FROM contracts c WHERE c.id = $1
        RETURNING id::int AS id, created_at AS "createdAt"`,
-      [contractId, status, note, reviewer.id, Number.isInteger(runId) ? runId : null],
+      [contractId, status, note, reviewer.id, isPositiveId(runId) ? runId : null],
     );
     if (!rows[0]) return res.status(404).json({ error: 'Contract not found' });
     res
@@ -250,17 +309,13 @@ export function reviewRoutes(app: Express, db: Db, options: ReviewOptions) {
     const organization = cleanText(req.body?.organization, 200);
     const summary = cleanText(req.body?.summary, MAX_NOTE);
     const receivedOn = typeof req.body?.receivedOn === 'string' ? req.body.receivedOn : '';
-    if (
-      !Number.isInteger(contractId) ||
-      contractId <= 0 ||
-      !organization ||
-      !summary ||
-      !/^\d{4}-\d{2}-\d{2}$/.test(receivedOn)
-    ) {
+    if (!isPositiveId(contractId) || !organization || !summary || !isCalendarDate(receivedOn)) {
       return res
         .status(400)
         .json({ error: 'Give the organization, a summary of its reply and the date received' });
     }
+    const word = accusingWord(`${organization} ${summary}`);
+    if (word) return res.status(400).json({ error: wordingError(word) });
     const { rows } = await db.query(
       `INSERT INTO contract_responses (contract_id, organization, summary, received_on, verified_by)
        SELECT c.id, $2, $3, $4::date, $5 FROM contracts c

@@ -1,6 +1,13 @@
 import express, { type NextFunction, type Request, type Response } from 'express';
 import { toCsvWithin } from './csv.js';
-import { cacheForRun, CACHE_LATEST, rateLimit, securityHeaders, type RateLimit } from './http.js';
+import {
+  cacheForRun,
+  CACHE_LATEST,
+  isPositiveId,
+  rateLimit,
+  securityHeaders,
+  type RateLimit,
+} from './http.js';
 import {
   contractDetail,
   dataQuality,
@@ -67,10 +74,22 @@ const names = (value: unknown) => {
   return list.length ? list.slice(0, 20) : undefined;
 };
 
+/**
+ * A whole number from 1 up, or the fallback. Larger than MAX_SAFE_INTEGER is
+ * refused too: PostgreSQL's bigint cannot hold it, and the query would fail
+ * with a server error instead of an ordinary "not found".
+ */
 const positiveInt = (value: unknown, fallback: number) => {
   const parsed = Number(value);
-  return Number.isInteger(parsed) && parsed > 0 ? parsed : fallback;
+  return isPositiveId(parsed) ? parsed : fallback;
 };
+
+/**
+ * Deepest row a page may start at. A deep OFFSET makes PostgreSQL build and
+ * throw away every row before it (5 s for page 999,999,999,999 on the deployed
+ * site), and 100,000 is more than the 90,204 contracts of 2024.
+ */
+export const MAX_OFFSET = 100_000;
 
 /** A calendar date as YYYY-MM-DD, or undefined. */
 const day = (value: unknown) => {
@@ -237,10 +256,16 @@ export function createApp(db: Db, options: AppOptions = {}) {
     if (!run) {
       return res.json({ total: 0, page: 1, pageSize: 25, items: [], exportLimit: exportRowLimit });
     }
+    const page = positiveInt(req.query.page, 1);
+    const pageSize = Math.min(positiveInt(req.query.pageSize, 25), MAX_PAGE_SIZE);
+    if ((page - 1) * pageSize > MAX_OFFSET) {
+      res.set('Cache-Control', 'no-store');
+      return res.status(400).json({ error: 'That page is past the end of the list' });
+    }
     const list = await listContracts(db, run.id, {
       ...contractFilters(req.query),
-      page: positiveInt(req.query.page, 1),
-      pageSize: Math.min(positiveInt(req.query.pageSize, 25), MAX_PAGE_SIZE),
+      page,
+      pageSize,
       grouped: req.query.group === 'true',
     });
     // The dashboard says when an export of this list would be cut short.

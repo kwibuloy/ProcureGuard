@@ -96,9 +96,21 @@ export async function listContracts(db: Db, runId: number, filters: ListFilters)
     if (!byContract.has(id)) byContract.set(id, new Map());
     byContract.get(id)!.set(result.indicator, result);
   }
+  // A page past the end has no rows to carry the totals, so count them apart;
+  // otherwise the reader would be told nothing matches.
+  let totals = rows[0] as { total?: number; matchedContracts?: number } | undefined;
+  if (!rows.length && filters.page > 1) {
+    const { rows: counted } = await db.query(
+      `SELECT ${filters.grouped ? `count(DISTINCT ${NOTICE_KEY})` : 'count(*)'}::int AS total,
+              count(*)::int AS "matchedContracts"
+       ${LIST_FROM} WHERE ${where}`,
+      params.slice(0, -2),
+    );
+    totals = counted[0];
+  }
   return {
-    total: (rows[0]?.total as number | undefined) ?? 0,
-    matchedContracts: (rows[0]?.matchedContracts as number | undefined) ?? 0,
+    total: totals?.total ?? 0,
+    matchedContracts: totals?.matchedContracts ?? 0,
     screenedMatches,
     // Words with no exact match anywhere, matched by close spelling instead.
     closeMatches: terms.filter((term) => term.fuzzy).map((term) => term.word),

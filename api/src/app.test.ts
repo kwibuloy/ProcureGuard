@@ -135,7 +135,8 @@ describe('GET /api/contracts', () => {
 
     await request(createApp(db)).get('/api/contracts').query({ pageSize: 100000, page: 3 });
 
-    expect(lastCall(query)[1]).toEqual([RUN.id, 100, 200]);
+    const list = query.mock.calls.find(([sql]) => String(sql).includes('OFFSET'))!;
+    expect(list[1]).toEqual([RUN.id, 100, 200]);
   });
 
   it('answers with an empty list when nothing has been scored yet', async () => {

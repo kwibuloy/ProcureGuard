@@ -12,7 +12,7 @@ beforeAll(async () => {
 });
 
 /** A fake database with one reviewer ("ana") and whatever sessions get stored. */
-function fakeDb(account: Record<string, unknown> = {}) {
+function fakeDb(account: Record<string, unknown> = {}, { addressLocked = false } = {}) {
   const sessions = new Set<string>();
   const query = vi.fn(async (sql: string, params: unknown[] = []) => {
     if (sql.includes('FROM reviewers WHERE username')) {
@@ -31,6 +31,9 @@ function fakeDb(account: Record<string, unknown> = {}) {
             ],
           }
         : { rows: [] };
+    }
+    if (sql.includes('SELECT locked_until > now() AS locked FROM login_failures')) {
+      return { rows: addressLocked ? [{ locked: true }] : [] };
     }
     if (sql.includes('INSERT INTO reviewer_sessions')) sessions.add(params[0] as string);
     if (sql.includes('FROM reviewer_sessions s JOIN reviewers')) {
@@ -59,10 +62,10 @@ describe('reviewer passwords', () => {
     expect(HASH).not.toContain('correct');
   });
 
-  it('use the OWASP scrypt minimum and spot hashes made with older settings', () => {
-    expect(HASH.startsWith('scrypt$131072$8$1$')).toBe(true);
+  it('use an OWASP scrypt minimum at 32 MiB and spot hashes made with older settings', () => {
+    expect(HASH.startsWith('scrypt$32768$8$3$')).toBe(true);
     expect(needsRehash(HASH)).toBe(false);
-    expect(needsRehash(HASH.replace('$131072$', '$16384$'))).toBe(true);
+    expect(needsRehash(HASH.replace('$32768$8$3$', '$131072$8$1$'))).toBe(true);
   });
 
   it('still verify a hash made with the older, cheaper settings', async () => {
@@ -89,7 +92,7 @@ describe('signing in with an older hash', () => {
     expect(update).toBeDefined();
     const [, params] = update as [string, [number, string]];
     expect(params[0]).toBe(3);
-    expect(params[1].startsWith('scrypt$131072$8$1$')).toBe(true);
+    expect(params[1].startsWith('scrypt$32768$8$3$')).toBe(true);
     expect(await verifyPassword('correct horse battery', params[1])).toBe(true);
   });
 
@@ -230,5 +233,146 @@ describe('reading reviews', () => {
     const ids = query.mock.calls.find(([sql]) => sql.includes('FROM contract_reviews'))![1]![0];
     expect((ids as number[]).slice(0, 2)).toEqual([1, 2]);
     expect((ids as number[]).length).toBe(200);
+  });
+});
+
+const signInAs = (app: ReturnType<typeof createApp>, username: string) =>
+  request(app)
+    .post('/api/auth/login')
+    .set(WRITE_HEADER, '1')
+    .send({ username, password: 'whatever it is' });
+
+const ran = (query: ReturnType<typeof fakeDb>['query'], text: string) =>
+  query.mock.calls.filter(([sql]) => String(sql).includes(text));
+
+describe('sign-in lockout', () => {
+  it('counts a failure per hashed username and address, with a higher account limit', async () => {
+    const { db, query } = fakeDb();
+
+    await signIn(createApp(db), 'wrong password here');
+
+    const [insert] = ran(query, 'INSERT INTO login_failures');
+    const [userKey, clientKey, limit] = insert![1] as [string, string, number];
+    expect(userKey).toMatch(/^[0-9a-f]{64}$/);
+    expect(clientKey).toMatch(/^[0-9a-f]{64}$/);
+    expect(JSON.stringify(insert)).not.toContain('ana');
+    expect(limit).toBe(5);
+    const [account] = ran(query, 'last_failed_at = now()\n           WHERE id = $1');
+    expect(account![1]).toEqual([3, 50, 15]);
+  });
+
+  it('refuses a locked-out address even with the right password', async () => {
+    const { db, sessions } = fakeDb({}, { addressLocked: true });
+
+    expect((await signIn(createApp(db))).status).toBe(429);
+    expect(sessions.size).toBe(0);
+  });
+
+  it('counts and locks unknown usernames the same way, so a lockout reveals nothing', async () => {
+    const locked = fakeDb({}, { addressLocked: true });
+    expect((await signInAs(createApp(locked.db), 'nobody')).status).toBe(429);
+
+    const open = fakeDb();
+    expect((await signInAs(createApp(open.db), 'nobody')).status).toBe(401);
+    expect(ran(open.query, 'INSERT INTO login_failures')).toHaveLength(1);
+    expect(ran(open.query, 'UPDATE reviewers')).toHaveLength(0);
+  });
+
+  it('refuses a disabled account even with the right password', async () => {
+    const { db, sessions } = fakeDb({ disabled: true });
+
+    expect((await signIn(createApp(db))).status).toBe(401);
+    expect(sessions.size).toBe(0);
+  });
+
+  it('forgets the address failures after a successful sign-in', async () => {
+    const { db, query } = fakeDb();
+
+    await signIn(createApp(db));
+
+    expect(ran(query, 'DELETE FROM login_failures')).toHaveLength(1);
+  });
+});
+
+describe('session cookie', () => {
+  it('answers a malformed cookie with 401, not a server error', async () => {
+    const { db } = fakeDb();
+
+    const response = await request(createApp(db))
+      .get('/api/auth/me')
+      .set('Cookie', `${SESSION_COOKIE}=%E0%A4%A`);
+
+    expect(response.status).toBe(401);
+  });
+});
+
+describe('password hashing', () => {
+  it('runs many at once without mixing up results', async () => {
+    const results = await Promise.all(
+      Array.from({ length: 6 }, (_, i) =>
+        verifyPassword(i % 2 ? 'correct horse battery' : 'wrong', HASH),
+      ),
+    );
+    expect(results).toEqual([false, true, false, true, false, true]);
+  });
+});
+
+describe('what a reviewer writes', () => {
+  async function signedInApp() {
+    const { db, query } = fakeDb();
+    const app = createApp(db);
+    const cookie = cookieOf(await signIn(app));
+    const post = (path: string, body: object) =>
+      request(app).post(path).set(WRITE_HEADER, '1').set('Cookie', cookie).send(body);
+    return { post, query };
+  }
+  const reply = { organization: 'City Engineering Office', summary: 'Sent the records.' };
+
+  it('refuses a note that names wrongdoing, since notes are public', async () => {
+    const { post, query } = await signedInApp();
+
+    const response = await post('/api/reviews', {
+      contractId: 5,
+      status: 'needs_follow_up',
+      note: 'Looks like Fraud to me',
+    });
+
+    expect(response.status).toBe(400);
+    expect(response.body.error).toContain('"fraud"');
+    expect(ran(query, 'INSERT INTO contract_reviews')).toHaveLength(0);
+  });
+
+  it('refuses a reply summary that names wrongdoing', async () => {
+    const { post } = await signedInApp();
+
+    const response = await post('/api/responses', {
+      ...reply,
+      contractId: 5,
+      summary: 'They say the bidding was not rigged.',
+      receivedOn: '2026-11-01',
+    });
+
+    expect(response.status).toBe(400);
+  });
+
+  it('refuses dates that do not exist and ids too large for the database', async () => {
+    const { post } = await signedInApp();
+    const respond = (body: object) => post('/api/responses', { ...reply, ...body });
+
+    expect((await respond({ contractId: 5, receivedOn: '2024-02-30' })).status).toBe(400);
+    expect((await respond({ contractId: 5, receivedOn: '2024-13-45' })).status).toBe(400);
+    expect((await respond({ contractId: 1e20, receivedOn: '2024-02-28' })).status).toBe(400);
+    expect((await post('/api/reviews', { contractId: 1e20, status: 'explained' })).status).toBe(
+      400,
+    );
+  });
+
+  it('stores no run for a run number too large for the database', async () => {
+    const { post, query } = await signedInApp();
+
+    await post('/api/reviews', { contractId: 5, status: 'explained', runId: 1e20 });
+
+    const [insert] = ran(query, 'INSERT INTO contract_reviews');
+    expect((insert![1] as unknown[])[4]).toBeNull();
   });
 });

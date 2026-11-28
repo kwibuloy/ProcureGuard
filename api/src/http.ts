@@ -22,6 +22,13 @@ export function securityHeaders(options: { hsts: boolean }): RequestHandler {
   };
 }
 
+/**
+ * True for a whole number from 1 to Number.MAX_SAFE_INTEGER, which fits
+ * PostgreSQL's bigint. Ids, run numbers and page numbers are checked with it.
+ */
+export const isPositiveId = (value: unknown): value is number =>
+  Number.isSafeInteger(value) && (value as number) > 0;
+
 export interface RateLimit {
   /** Requests allowed per window, per client address. */
   limit: number;

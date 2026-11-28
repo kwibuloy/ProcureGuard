@@ -1,11 +1,14 @@
 """Apply pending SQL migrations from db/migrations/ in file-name order.
 
-Run with: python -m pipeline.migrate
+Run with: python -m pipeline.migrate            (local Docker database)
+          python -m pipeline.migrate --hosted   (the deployed site's database,
+                                                 through NEON_DATABASE_URL)
 
 Each file runs once, in its own transaction, and is recorded in schema_migrations.
 Migrations are forward-only: to change the schema, add a new numbered file.
 """
 
+import argparse
 import sys
 from pathlib import Path
 
@@ -35,8 +38,15 @@ def migrate(connection, directory: Path = MIGRATIONS_DIR) -> list[str]:
     return done
 
 
-def main() -> int:
-    with connect() as connection:
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--hosted",
+        action="store_true",
+        help="migrate the hosted database (NEON_DATABASE_URL) instead of the local one",
+    )
+    args = parser.parse_args(argv)
+    with connect(hosted=args.hosted) as connection:
         done = migrate(connection)
     print("\n".join(f"applied  {name}" for name in done) if done else "Nothing to apply.")
     return 0

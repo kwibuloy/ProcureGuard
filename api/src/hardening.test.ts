@@ -292,3 +292,61 @@ describe('export note', () => {
     expect(fromJson).toBe(fromDb);
   });
 });
+
+describe('numbers too large for the database', () => {
+  const huge = '99999999999999999999';
+
+  it('are an ordinary not found, never a server error', async () => {
+    const { db, query } = fakeDb();
+    const app = createApp(db);
+
+    expect((await request(app).get(`/api/contracts/${huge}`)).status).toBe(404);
+    expect((await request(app).get(`/api/contracts/${huge}/price-peers`)).status).toBe(404);
+    expect((await request(app).get('/api/run-compare').query({ from: 7, to: huge })).status).toBe(
+      400,
+    );
+    // No query was sent with the oversized number in it.
+    expect(JSON.stringify(query.mock.calls)).not.toMatch(/e\+|99999999999999999999/);
+  });
+
+  it('as a run number fall back to the latest run', async () => {
+    const { db } = fakeDb();
+
+    const response = await request(createApp(db)).get('/api/overview').query({ run: huge });
+
+    expect(response.status).toBe(200);
+    expect(response.body.run.id).toBe(8);
+  });
+});
+
+describe('deep pages', () => {
+  it('are refused past row 100,000 before any list query runs', async () => {
+    const { db, query } = fakeDb();
+
+    const response = await request(createApp(db))
+      .get('/api/contracts')
+      .query({ page: 999_999_999_999, pageSize: 100 });
+
+    expect(response.status).toBe(400);
+    expect(response.headers['cache-control']).toBe('no-store');
+    expect(query.mock.calls.some(([sql]) => String(sql).includes('OFFSET'))).toBe(false);
+  });
+
+  it('still report the totals on an empty page past the end', async () => {
+    const query = vi.fn(async (sql: string) => {
+      if (sql.includes('FROM scoring_runs')) return { rows: [{ id: 8, modelName: 'model 8' }] };
+      if (sql.includes('AS "matchedContracts"') && !sql.includes('OFFSET')) {
+        return { rows: [{ total: 42, matchedContracts: 42 }] };
+      }
+      return { rows: [] };
+    });
+
+    const response = await request(createApp({ query } as unknown as Db))
+      .get('/api/contracts')
+      .query({ page: 9 });
+
+    expect(response.status).toBe(200);
+    expect(response.body.items).toEqual([]);
+    expect(response.body.total).toBe(42);
+  });
+});

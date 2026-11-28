@@ -30,7 +30,7 @@ For a deeper pass on a branch, tell the user that `/security-review` exists.
 This system must not accuse anyone. Search changed files for words such as `corrupt`, `fraud`, `rigged`, `guilty`, `suspect`, `criminal`, `illegal` applied to a contract, supplier or procuring entity, in UI copy, API fields, column names, comments, logs and test names. Acceptable terms are "flagged", "statistically unusual" and "warrants review". Treat a violation as a blocking finding.
 
 **Scope**
-Flag anything outside the paper's scope: non-infrastructure records, supervised models, accuracy/precision/recall claims, indicators beyond the three, or processing of unstructured attachments.
+Flag anything outside the paper's scope: non-infrastructure records, supervised models, accuracy/precision/recall claims, indicators beyond the four (single-bidder win via the document request proxy, repeated-winner concentration, price deviation, contract splitting), or processing of unstructured attachments.
 
 ## Tests
 
