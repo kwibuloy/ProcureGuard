@@ -49,7 +49,10 @@ def main(argv: list[str] | None = None) -> int:
             print(f"\nStopped: the {name} step failed (exit code {result.returncode}).")
             print("Fix the cause, then run python -m pipeline.refresh again.")
             return result.returncode
-    print("\nRefresh finished. Copy the database to the hosted site when ready (README.md).")
+    print(
+        "\nRefresh finished. The deployed site still shows the hosted database; copying to it"
+        " is not automated yet (api/README.md, Deploy)."
+    )
     return 0
 
 
