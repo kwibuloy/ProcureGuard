@@ -56,7 +56,7 @@ npm run time:list -- [base URL, default http://127.0.0.1:3001] [requests, defaul
 
 `src/tools/time-ranked-list.ts` sends the list requests the review queue makes (25 rows a page: flagged contracts by rank, later pages, the amount and recent sorts, main-reason and score filters, a search, and the all-screened list), one at a time and spaced under the list rate limit, and times each until the whole body is read. It exits with code 1 when fewer than 95% finish within 3 seconds or any request fails.
 
-Measured on 26 November 2026, local API against local Docker PostgreSQL, scoring run 27 (90,204 contracts): 100 requests, 0 failed, median 505 ms, 95th percentile 1,140 ms, slowest 1,642 ms, 100 of 100 within 3 seconds. NFR-02 is met locally. The deployed site (Vercel `sin1` and Neon) was not measured; pass its URL to measure it there.
+Measured on 26 November 2026, local API against local Docker PostgreSQL, scoring run 27 (90,204 contracts): 100 requests, 0 failed, median 505 ms, 95th percentile 1,140 ms, slowest 1,642 ms, 100 of 100 within 3 seconds. NFR-02 is met locally. For the deployed site (Vercel `sin1` and Neon), see Deploy below.
 
 ## Checks
 
@@ -80,13 +80,23 @@ The end-to-end test in `tests/e2e/` starts this API against a real test database
 
 **Security headers** on every response: `Content-Security-Policy: default-src 'none'; frame-ancestors 'none'`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer`, `Cross-Origin-Resource-Policy` and `Cross-Origin-Opener-Policy: same-origin`, a closed `Permissions-Policy`, and on Vercel `Strict-Transport-Security`. These cover `/api/*` only. The dashboard's pages get their own policy from the `headers` rule in the root `vercel.json` (scripts, styles, fonts and requests from the site itself only; no framing); `npm run preview` in `dashboard/` sends the same headers so the built site can be checked locally.
 
-**Database pool** (`src/db.ts`): on Vercel at most 5 connections per instance, idle ones closed after 10 s; locally 10 and 30 s. Connecting gives up after 5 s. Each query is cancelled by PostgreSQL after 15 s (`statement_timeout`), with a client-side 20 s backstop. Through Neon's pooled address (host name with `-pooler`, PgBouncer) `statement_timeout` cannot be sent when connecting, so set it on the role once: `ALTER ROLE <role> SET statement_timeout = '15s';`. Not tried against the hosted database yet.
+**Database pool** (`src/db.ts`): on Vercel at most 5 connections per instance, idle ones closed after 10 s; locally 10 and 30 s. Connecting gives up after 5 s. Each query is cancelled by PostgreSQL after 15 s (`statement_timeout`), with a client-side 20 s backstop. Through Neon's pooled address (host name with `-pooler`, PgBouncer) `statement_timeout` cannot be sent when connecting, so set it on the role once: `ALTER ROLE <role> SET statement_timeout = '15s';`. Not set on the hosted database yet (see Deploy).
 
 ## Deploy (Vercel)
 
 `vercel.json` at the repo root deploys this API and the dashboard as one Vercel project: `/api/*` goes to this service, everything else to the dashboard. The service runs `src/server.ts`, which exports the app; it only opens a port when `VERCEL` is not set.
 
 Vercel cannot reach the Docker database. Set `DATABASE_URL` in the Vercel project settings to a hosted PostgreSQL that holds the same schema and data; when it is set, it replaces the `POSTGRES_*` variables.
+
+**The deployment as it stands** (checked 2 December 2026):
+
+- Vercel project `procureguard`, Node 24.x, functions in `sin1` (Singapore). The database is Neon in `ap-southeast-1` (Singapore), so the two are in the same region. Neon runs PostgreSQL 18; local Docker and CI run 17.
+- The variables come from Vercel's Neon integration. Its `DATABASE_URL` is Neon's pooled address (PgBouncer); `DATABASE_URL_UNPOOLED` is the direct one. The API uses `DATABASE_URL`.
+- The API connects as `neondb_owner`, the database owner, so it can do more than read and write reviews. A separate role with only the rights the API needs would be safer; not done yet.
+- `statement_timeout`: the role has none set, so on the deployed site only the client-side 20 s `query_timeout` applies, and it does not stop the query on the server. Setting it on the role (see Database pool above) fixes this. `pipeline/db.py` turns it off for its own hosted connections, so migrations and loads are not cut off.
+- Schema: apply new migrations to Neon with `python -m pipeline.migrate --hosted` (uses `NEON_DATABASE_URL`, the unpooled address) **before** pushing code that needs them.
+- Data: the hosted database was copied from a local one on 13 October 2026 (contracts) and 20 November 2026 (latest scoring run, number 16 there; the same 4,511 flags as local run 27). Copying is not automated, and the copy steps are not recorded. Reviewer accounts, reviews, replies, sessions and sign-in failures are written on the deployed site and exist **only** in the hosted database: a future copy must leave `reviewers`, `reviewer_sessions`, `contract_reviews`, `contract_responses` and `login_failures` untouched, or they are lost.
+- Response time (NFR-02) on the deployed site, 2 December 2026, `npm run time:list -- https://procureguard-bcd.vercel.app`: 100 requests, 0 failed, median 176 ms, 95th percentile 1,564 ms, slowest 5,888 ms (a cold start), 98 of 100 within 3 s. Met. Many of those were answered by Vercel's cache; 20 requests made uncacheable with an extra query parameter took a median of 1.35 s, 95th percentile 2.41 s, slowest 2.76 s.
 
 `vercel dev` does not work for this service yet: Vercel's local Node dev server cannot resolve the `./app.js` imports to `app.ts` files. Deployed builds compile to `.js` first and are unaffected. Develop locally with `npm run dev` here and in `dashboard/`.
 
