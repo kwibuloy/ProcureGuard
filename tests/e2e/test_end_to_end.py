@@ -8,12 +8,15 @@ available, unless E2E_REQUIRED is set (CI sets it), in which case it fails.
 Run with: python -m pytest tests/e2e
 """
 
+import base64
+import hashlib
 import json
 import os
 import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 
 import psycopg
@@ -26,6 +29,7 @@ from ml.models import MODELS
 from ml.score import score_contracts, store
 from ml.settings import Settings
 from pipeline import config
+from pipeline.api_role import ROLE, apply_grants, set_password
 from pipeline.db import connect
 from pipeline.load import clean_files
 from pipeline.load import store as store_contracts
@@ -90,6 +94,40 @@ def _get(path: str):
         return json.loads(response.read())
 
 
+def _post(path: str, body: dict, cookie: str = "") -> tuple[int, dict, str]:
+    """POST JSON as the dashboard does; returns status, body and any session cookie set."""
+    request = urllib.request.Request(
+        f"{API}{path}",
+        data=json.dumps(body).encode(),
+        method="POST",
+        headers={
+            "Content-Type": "application/json",
+            "X-ProcureGuard-Request": "1",
+            **({"Cookie": cookie} if cookie else {}),
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            status, raw, headers = response.status, response.read(), response.headers
+    except urllib.error.HTTPError as error:
+        status, raw, headers = error.code, error.read(), error.headers
+    set_cookie = (headers.get("Set-Cookie") or "").split(";")[0]
+    return status, json.loads(raw or b"{}"), set_cookie
+
+
+REVIEWER_PASSWORD = "e2e test password, not a real one"
+
+
+def _scrypt_hash(password: str) -> str:
+    """A hash in the API's stored format (api/src/reviews/passwords.ts)."""
+    salt = os.urandom(16)
+    key = hashlib.scrypt(
+        password.encode(), salt=salt, n=32_768, r=8, p=3, maxmem=64 * 1024 * 1024, dklen=64
+    )
+    encode = lambda raw: base64.urlsafe_b64encode(raw).rstrip(b"=").decode()  # noqa: E731
+    return f"scrypt$32768$8$3${encode(salt)}${encode(key)}"
+
+
 @pytest.fixture(scope="module")
 def database():
     """A fresh, migrated database that exists only for this test run."""
@@ -149,11 +187,30 @@ def scored(database, tmp_path_factory):
 
 
 @pytest.fixture(scope="module")
-def api(scored):
-    """The real Express API, started against the test database."""
+def api_password(database, scored):
+    """The API's own role (db/roles/api_role.sql) with a fresh test password, and a reviewer."""
+    apply_grants(database)
+    password = set_password(database)
+    database.execute(
+        "INSERT INTO reviewers (username, display_name, password_hash) VALUES (%s, %s, %s)",
+        ["e2e", "E2E Reviewer", _scrypt_hash(REVIEWER_PASSWORD)],
+    )
+    database.commit()
+    return password
+
+
+@pytest.fixture(scope="module")
+def api(scored, api_password):
+    """The real Express API, connected as its own least-privilege role, as deployed."""
     if shutil.which("npx") is None or not (config.ROOT / "api" / "node_modules").exists():
         _unavailable("Node dependencies for api/ are not installed")
-    environment = {**os.environ, "POSTGRES_DB": DATABASE, "API_PORT": str(API_PORT)}
+    environment = {
+        **os.environ,
+        "POSTGRES_DB": DATABASE,
+        "POSTGRES_USER": ROLE,
+        "POSTGRES_PASSWORD": api_password,
+        "API_PORT": str(API_PORT),
+    }
     process = subprocess.Popen(
         "npx tsx src/server.ts",
         cwd=config.ROOT / "api",
@@ -249,3 +306,68 @@ def test_profile_and_quality_endpoints_agree_with_the_data(scored, api):
     assert quality["contracts"] == 66
     assert quality["documentRequests"] == {"wanted": 66, "collected": 66}
     assert quality["load"]["intake"]["rows_read"] == 68
+
+
+def test_reviewer_sign_in_and_writes_work_with_the_api_role(database, scored, api):
+    contract_id = database.execute("SELECT min(id) FROM contracts").fetchone()[0]
+    run_id = scored["runs"]["isolation-forest"]
+
+    status, _, cookie = _post("/auth/login", {"username": "e2e", "password": "wrong password!"})
+    assert status == 401 and not cookie
+    failures = database.execute("SELECT count(*) FROM login_failures").fetchone()[0]
+    counted = database.execute(
+        "SELECT failed_logins FROM reviewers WHERE username = 'e2e'"
+    ).fetchone()[0]
+    assert (failures, counted) == (1, 1)
+
+    status, body, cookie = _post("/auth/login", {"username": "e2e", "password": REVIEWER_PASSWORD})
+    assert status == 200, body
+    assert cookie.startswith("pg_review=")
+
+    status, body, _ = _post(
+        "/reviews",
+        {"contractId": contract_id, "status": "explained", "note": "Checked.", "runId": run_id},
+        cookie,
+    )
+    assert status == 201, body
+    status, body, _ = _post(
+        "/responses",
+        {
+            "contractId": contract_id,
+            "organization": "Entity 0",
+            "summary": "Sent the records.",
+            "receivedOn": "2024-04-01",
+        },
+        cookie,
+    )
+    assert status == 201, body
+    assert _get(f"/reviews/{contract_id}")["reviews"][0]["status"] == "explained"
+
+    status, _, _ = _post("/auth/logout", {}, cookie)
+    assert status == 200
+    assert database.execute("SELECT count(*) FROM reviewer_sessions").fetchone()[0] == 0
+
+
+def test_the_api_role_cannot_change_data_or_schema(database, api_password):
+    with psycopg.connect(
+        host=os.environ.get("POSTGRES_HOST", "127.0.0.1"),
+        port=os.environ.get("POSTGRES_PORT", "5432"),
+        dbname=DATABASE,
+        user=ROLE,
+        password=api_password,
+        autocommit=True,
+    ) as role:
+        assert role.execute("SHOW statement_timeout").fetchone()[0] == "15s"
+        for statement in [
+            "UPDATE contracts SET contract_amount = 0",
+            "DELETE FROM contract_scores",
+            "UPDATE contract_reviews SET note = 'x'",
+            "DELETE FROM contract_reviews",
+            "INSERT INTO reviewers (username, display_name, password_hash) VALUES ('x1', 'x', 'x')",
+            "UPDATE reviewers SET disabled = FALSE",
+            "SELECT * FROM schema_migrations",
+            "CREATE TABLE intruder (id int)",
+            "DROP TABLE contracts",
+        ]:
+            with pytest.raises(psycopg.errors.InsufficientPrivilege):
+                role.execute(statement)

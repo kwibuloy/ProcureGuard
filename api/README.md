@@ -92,7 +92,16 @@ Vercel cannot reach the Docker database. Set `DATABASE_URL` in the Vercel projec
 
 - Vercel project `procureguard`, Node 24.x, functions in `sin1` (Singapore). The database is Neon in `ap-southeast-1` (Singapore), so the two are in the same region. Neon runs PostgreSQL 18; local Docker and CI run 17.
 - The variables come from Vercel's Neon integration. Its `DATABASE_URL` is Neon's pooled address (PgBouncer); `DATABASE_URL_UNPOOLED` is the direct one. The API uses `DATABASE_URL`.
-- The API connects as `neondb_owner`, the database owner, so it can do more than read and write reviews. A separate role with only the rights the API needs would be safer; not done yet.
+- **The API's own role.** `db/roles/api_role.sql` defines `procureguard_api`: it reads contracts, scores, reviews and accounts; records sign-in failures and sessions; and appends reviews and replies. It cannot change contracts or scores, edit or delete reviews, create reviewer accounts, or change the schema, and the server stops any one of its queries after 15 s. The end-to-end test runs the API as this role. It is created with SQL on purpose: on Neon, roles made in the console join `neon_superuser`, which can read and change everything. `python -m pipeline.migrate` re-applies its grants after each new migration, so a new table is never left unreadable. Until the steps below are done, the deployed API still connects as `neondb_owner`, the database owner.
+
+  To switch the deployed API to it (once; again only to change the password):
+
+  1. From the repo root: `.venv\Scripts\python -m pipeline.api_role --hosted --set-password`. It creates the role on Neon, sets its rights, generates a password and prints the pooled address once. Nothing stores the password.
+  2. In the Vercel project settings, Environment Variables, replace `DATABASE_URL` (Production) with that address.
+  3. Redeploy (Deployments, the latest one, Redeploy), then check `https://procureguard-bcd.vercel.app/api/health` and a reviewer sign-in.
+
+  To undo, put the old `DATABASE_URL` back (`DATABASE_URL_UNPOOLED`'s value with `-pooler` added to the host, or the Neon integration's original) and redeploy.
+
 - `statement_timeout` is 15 s on the role (set 2 December 2026, see Database pool above), so the server cancels a runaway query. `pipeline/db.py` turns it off for its own hosted connections, so migrations and loads are not cut off. Queries in Neon's SQL editor also stop after 15 s.
 - Schema: apply new migrations to Neon with `python -m pipeline.migrate --hosted` (uses `NEON_DATABASE_URL`, the unpooled address) **before** pushing code that needs them.
 - Data: the hosted database was copied from a local one on 13 October 2026 (contracts) and 20 November 2026 (latest scoring run, number 16 there; the same 4,511 flags as local run 27). Copying is not automated, and the copy steps are not recorded. Reviewer accounts, reviews, replies, sessions and sign-in failures are written on the deployed site and exist **only** in the hosted database: a future copy must leave `reviewers`, `reviewer_sessions`, `contract_reviews`, `contract_responses` and `login_failures` untouched, or they are lost.
@@ -110,7 +119,7 @@ npm run reviewer:add -- <username> "<Display name>"
 npm run reviewer:disable -- <username>
 ```
 
-The password (at least 12 characters) is typed at a hidden prompt. With `DATABASE_URL` set the account is created in the hosted database, otherwise in the local one. Running `reviewer:add` again for the same username sets a new password and signs the account out everywhere.
+The password (at least 12 characters) is typed at a hidden prompt. With `DATABASE_URL` set the account is created in the hosted database, otherwise in the local one. For the hosted database use the owner's address (the value of `NEON_DATABASE_URL`), not the API role's: `procureguard_api` cannot create accounts, on purpose. Running `reviewer:add` again for the same username sets a new password and signs the account out everywhere.
 
 - Passwords are hashed with scrypt at one of OWASP's equivalent minimums, N = 2^15, r = 8, p = 3 (`src/reviews/passwords.ts`). It is as much work as N = 2^17, p = 1, used until November 2026, but takes 32 MiB per hash instead of 128 MiB, and at most four hashes run at once per instance, so a burst of sign-ins cannot run a function out of memory. A hash made with older settings still verifies and is replaced with a current one at the next successful sign-in. A disabled account's password is still checked, so its answer takes as long as an active one's.
 - Five wrong passwords for one username from one address lock that address out for 15 minutes; the account stays usable from elsewhere, so nobody can keep a reviewer signed out by guessing. Fifty failures from all addresses together lock the account itself, against guessing spread over many addresses. Unknown usernames are counted the same way, so a lockout does not reveal whether an account exists. Only SHA-256 hashes of the username and address are stored (`login_failures`, migration 009), and rows older than a day are deleted at the next sign-in. Sign-in is also rate-limited per address.

@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 from pipeline import config
+from pipeline.api_role import apply_grants, role_exists
 from pipeline.db import connect
 
 MIGRATIONS_DIR = config.ROOT / "db" / "migrations"
@@ -35,6 +36,10 @@ def migrate(connection, directory: Path = MIGRATIONS_DIR) -> list[str]:
             connection.execute(path.read_text(encoding="utf-8"))
             connection.execute("INSERT INTO schema_migrations (filename) VALUES (%s)", [path.name])
         done.append(path.name)
+    # A new table needs the API role's grants, or the deployed API gets
+    # "permission denied" on it (db/roles/api_role.sql).
+    if done and role_exists(connection):
+        apply_grants(connection)
     return done
 
 
