@@ -23,7 +23,10 @@ def connect(*, autocommit: bool = False, hosted: bool = False) -> psycopg.Connec
         url = os.environ.get("NEON_DATABASE_URL")
         if not url:
             raise RuntimeError("Set NEON_DATABASE_URL in .env to reach the hosted database.")
-        return psycopg.connect(url, autocommit=autocommit)
+        # The API's 15 s statement_timeout (set on the role, api/README.md) is
+        # for web requests; migrations and loads may take longer. The unpooled
+        # address accepts this startup option; PgBouncer would refuse it.
+        return psycopg.connect(url, autocommit=autocommit, options="-c statement_timeout=0")
     return psycopg.connect(
         host=os.environ.get("POSTGRES_HOST", "127.0.0.1"),
         port=os.environ.get("POSTGRES_PORT", "5432"),
