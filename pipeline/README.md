@@ -25,6 +25,7 @@ Run from the repo root with the virtual environment's Python.
 |---|---|
 | Apply database migrations | `python -m pipeline.migrate` |
 | Apply them to the hosted (Neon) database | `python -m pipeline.migrate --hosted` (needs `NEON_DATABASE_URL` in `.env`) |
+| Copy contracts, document request counts and the latest run to the hosted database | `python -m pipeline.publish` shows what would change; add `--apply` to write it (see `api/README.md`, Deploy) |
 | Download the quarterly CSV files into `data/raw/` | `python -m pipeline.download` |
 | Count what the files contain, before cleaning | `python -m pipeline.inventory` |
 | Clean, standardize, collapse to contracts and load PostgreSQL | `python -m pipeline.load` |

@@ -50,8 +50,8 @@ def main(argv: list[str] | None = None) -> int:
             print("Fix the cause, then run python -m pipeline.refresh again.")
             return result.returncode
     print(
-        "\nRefresh finished. The deployed site still shows the hosted database; copying to it"
-        " is not automated yet (api/README.md, Deploy)."
+        "\nRefresh finished. To show it on the deployed site: python -m pipeline.publish,"
+        " then again with --apply (api/README.md, Deploy)."
     )
     return 0
 
