@@ -57,7 +57,7 @@ Local addresses: database `127.0.0.1:5432`, API `127.0.0.1:3001`, dashboard `loc
 ## Layout
 
 ```
-pipeline/       download, clean, load, notices, quality, demo data
+pipeline/       download, clean, load, notices, quality, demo data, publish to Neon, API role
 ml/             indicators, Isolation Forest, SHAP
 api/            Express API
 dashboard/      React UI
