@@ -42,7 +42,9 @@ function askHidden(question: string): Promise<string> {
 
 async function main(): Promise<number> {
   const [command, username, displayName] = process.argv.slice(2);
-  const pool = createPool(process.env);
+  // Creating accounts needs the owner's rights, which the API's own role
+  // (API_DATABASE_URL) does not have on purpose, so that address is ignored.
+  const pool = createPool({ ...process.env, API_DATABASE_URL: undefined });
   const target = process.env.DATABASE_URL
     ? 'the hosted database (DATABASE_URL)'
     : 'the local database';

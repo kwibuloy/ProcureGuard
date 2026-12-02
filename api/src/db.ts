@@ -35,15 +35,19 @@ export function poolConfig(env: NodeJS.ProcessEnv): pg.PoolConfig {
     query_timeout: STATEMENT_TIMEOUT_MS + 5_000,
     allowExitOnIdle: serverless,
   };
-  // A hosted database (Vercel) is given as one DATABASE_URL; the local Docker
-  // database uses the separate POSTGRES_* variables.
-  if (env.DATABASE_URL) {
-    if (!isPooler(env.DATABASE_URL)) return { ...limits, connectionString: env.DATABASE_URL };
+  // A hosted database (Vercel) is given as one address; the local Docker
+  // database uses the separate POSTGRES_* variables. API_DATABASE_URL, the
+  // API's own least-privilege role (db/roles/api_role.sql), wins over
+  // DATABASE_URL, which Vercel's Neon integration manages and locks to the
+  // owner's address.
+  const url = env.API_DATABASE_URL || env.DATABASE_URL;
+  if (url) {
+    if (!isPooler(url)) return { ...limits, connectionString: url };
     // PgBouncer refuses startup parameters it does not know, statement_timeout
     // among them. Set it on the database role instead (api/README.md); the
     // client-side query_timeout still applies.
     const { statement_timeout: _skipped, ...pooled } = limits;
-    return { ...pooled, connectionString: env.DATABASE_URL };
+    return { ...pooled, connectionString: url };
   }
   return {
     ...limits,

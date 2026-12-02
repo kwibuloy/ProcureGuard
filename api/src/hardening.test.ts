@@ -272,6 +272,16 @@ describe('database pool', () => {
     expect(config.host).toBe('127.0.0.1');
     expect(config.database).toBe('procureguard');
   });
+
+  it("prefers the API's own role over the integration's DATABASE_URL", () => {
+    const owner = 'postgres://neondb_owner:a@ep-x-pooler.c-2.aws.neon.tech/neondb';
+    const own = 'postgres://procureguard_api:b@ep-x-pooler.c-2.aws.neon.tech/neondb';
+
+    expect(poolConfig({ DATABASE_URL: owner, API_DATABASE_URL: own }).connectionString).toBe(own);
+    expect(poolConfig({ DATABASE_URL: owner, API_DATABASE_URL: '' }).connectionString).toBe(owner);
+    // Through the pooler either way, so no statement_timeout startup parameter.
+    expect(poolConfig({ API_DATABASE_URL: own }).statement_timeout).toBeUndefined();
+  });
 });
 
 describe('export note', () => {

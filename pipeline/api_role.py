@@ -6,7 +6,7 @@ Run with: python -m pipeline.api_role                      (local Docker databas
 
 The grants are in db/roles/api_role.sql. --set-password generates a new random
 password, sets it, and prints the address to put in the Vercel project's
-DATABASE_URL. It is printed once, in your terminal only; nothing stores it.
+API_DATABASE_URL. It is printed once, in your terminal only; nothing stores it.
 """
 
 import argparse
@@ -67,7 +67,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--set-password",
         action="store_true",
-        help="generate a new password and print the DATABASE_URL for Vercel",
+        help="generate a new password and print the API_DATABASE_URL for Vercel",
     )
     args = parser.parse_args(argv)
     target = "the hosted database" if args.hosted else "the local database"
@@ -80,7 +80,10 @@ def main(argv: list[str] | None = None) -> int:
     if not args.hosted:
         print(f"New password for {ROLE} (local): {password}")
         return 0
-    print("\nSet this as DATABASE_URL in the Vercel project (Production), then redeploy.")
+    print(
+        "\nAdd this in the Vercel project as API_DATABASE_URL (Production, Sensitive),"
+        " then redeploy. Leave DATABASE_URL as it is."
+    )
     print("It is shown only now; running --set-password again replaces it.\n")
     print(pooled_url(os.environ["NEON_DATABASE_URL"], password))
     return 0

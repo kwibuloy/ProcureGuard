@@ -97,10 +97,10 @@ Vercel cannot reach the Docker database. Set `DATABASE_URL` in the Vercel projec
   To switch the deployed API to it (once; again only to change the password):
 
   1. From the repo root: `.venv\Scripts\python -m pipeline.api_role --hosted --set-password`. It creates the role on Neon, sets its rights, generates a password and prints the pooled address once. Nothing stores the password.
-  2. In the Vercel project settings, Environment Variables, replace `DATABASE_URL` (Production) with that address.
+  2. In the Vercel project settings, Environment Variables, add a new variable `API_DATABASE_URL` for Production (mark it Sensitive) with that address. Leave `DATABASE_URL` alone: the Neon integration manages it and Vercel will not let you edit it. The API uses `API_DATABASE_URL` when it is set (`src/db.ts`).
   3. Redeploy (Deployments, the latest one, Redeploy), then check `https://procureguard-bcd.vercel.app/api/health` and a reviewer sign-in.
 
-  To undo, put the old `DATABASE_URL` back (`DATABASE_URL_UNPOOLED`'s value with `-pooler` added to the host, or the Neon integration's original) and redeploy.
+  To undo, delete `API_DATABASE_URL` in Vercel and redeploy; the API goes back to the integration's `DATABASE_URL`.
 
 - `statement_timeout` is 15 s on the role (set 2 December 2026, see Database pool above), so the server cancels a runaway query. `pipeline/db.py` turns it off for its own hosted connections, so migrations and loads are not cut off. Queries in Neon's SQL editor also stop after 15 s.
 - Schema: apply new migrations to Neon with `python -m pipeline.migrate --hosted` (uses `NEON_DATABASE_URL`, the unpooled address) **before** pushing code that needs them.
