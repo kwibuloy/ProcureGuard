@@ -1,0 +1,1334 @@
+{
+  "c01": {
+    "original": "What does a flag mean?",
+    "normalized_only": "what does a flag mean",
+    "stopwords_removed": "flag mean",
+    "porter_stemmed": "what doe a flag mean",
+    "lemmatized": "what do a flag mean",
+    "stopwords_removed_lemmatized": "flag mean",
+    "shortcuts_expanded": "what does a flag mean"
+  },
+  "c02": {
+    "original": "How is the risk score calculated?",
+    "normalized_only": "how is the risk score calculated",
+    "stopwords_removed": "risk score calculated",
+    "porter_stemmed": "how is the risk score calcul",
+    "lemmatized": "how be the risk score calculate",
+    "stopwords_removed_lemmatized": "risk score calculate",
+    "shortcuts_expanded": "how is the risk score calculated"
+  },
+  "c03": {
+    "original": "What are the four indicators?",
+    "normalized_only": "what are the four indicators",
+    "stopwords_removed": "four indicators",
+    "porter_stemmed": "what are the four indic",
+    "lemmatized": "what be the four indicator",
+    "stopwords_removed_lemmatized": "four indicator",
+    "shortcuts_expanded": "what are the four indicators"
+  },
+  "c04": {
+    "original": "What is the document request count?",
+    "normalized_only": "what is the document request count",
+    "stopwords_removed": "document request count",
+    "porter_stemmed": "what is the document request count",
+    "lemmatized": "what be the document request count",
+    "stopwords_removed_lemmatized": "document request count",
+    "shortcuts_expanded": "what is the document request count"
+  },
+  "c05": {
+    "original": "Explain the repeated winner indicator",
+    "normalized_only": "explain the repeated winner indicator",
+    "stopwords_removed": "explain repeated winner indicator",
+    "porter_stemmed": "explain the repeat winner indic",
+    "lemmatized": "explain the repeated winner indicator",
+    "stopwords_removed_lemmatized": "explain repeated winner indicator",
+    "shortcuts_expanded": "explain the repeated winner indicator"
+  },
+  "c06": {
+    "original": "What is the award-to-budget ratio?",
+    "normalized_only": "what is the award to budget ratio",
+    "stopwords_removed": "award budget ratio",
+    "porter_stemmed": "what is the award to budget ratio",
+    "lemmatized": "what be the award to budget ratio",
+    "stopwords_removed_lemmatized": "award budget ratio",
+    "shortcuts_expanded": "what is the award to budget ratio"
+  },
+  "c07": {
+    "original": "What are grouped small-value awards?",
+    "normalized_only": "what are grouped small value awards",
+    "stopwords_removed": "grouped small value awards",
+    "porter_stemmed": "what are group small valu award",
+    "lemmatized": "what be group small value award",
+    "stopwords_removed_lemmatized": "group small value award",
+    "shortcuts_expanded": "what are grouped small value awards"
+  },
+  "c08": {
+    "original": "What are SHAP values?",
+    "normalized_only": "what are shap values",
+    "stopwords_removed": "shap values",
+    "porter_stemmed": "what are shap valu",
+    "lemmatized": "what be shap value",
+    "stopwords_removed_lemmatized": "shap value",
+    "shortcuts_expanded": "what are shap values"
+  },
+  "c09": {
+    "original": "Which machine learning model does ProcureGuard use?",
+    "normalized_only": "which machine learning model does procureguard use",
+    "stopwords_removed": "machine learning model procureguard use",
+    "porter_stemmed": "which machin learn model doe procureguard use",
+    "lemmatized": "which machine learn model do procureguard use",
+    "stopwords_removed_lemmatized": "machine learn model procureguard use",
+    "shortcuts_expanded": "which machine learning model does procureguard use"
+  },
+  "c10": {
+    "original": "Do other algorithms give the same results?",
+    "normalized_only": "do other algorithms give the same results",
+    "stopwords_removed": "algorithms give results",
+    "porter_stemmed": "do other algorithm give the same result",
+    "lemmatized": "do other algorithms give the same result",
+    "stopwords_removed_lemmatized": "algorithms give result",
+    "shortcuts_expanded": "do other algorithms give the same results"
+  },
+  "c11": {
+    "original": "Why are some indicator values missing?",
+    "normalized_only": "why are some indicator values missing",
+    "stopwords_removed": "indicator values missing",
+    "porter_stemmed": "whi are some indic valu miss",
+    "lemmatized": "why be some indicator value miss",
+    "stopwords_removed_lemmatized": "indicator value miss",
+    "shortcuts_expanded": "why are some indicator values missing"
+  },
+  "c12": {
+    "original": "What is a procuring entity?",
+    "normalized_only": "what is a procuring entity",
+    "stopwords_removed": "procuring entity",
+    "porter_stemmed": "what is a procur entiti",
+    "lemmatized": "what be a procuring entity",
+    "stopwords_removed_lemmatized": "procure entity",
+    "shortcuts_expanded": "what is a procuring entity"
+  },
+  "c13": {
+    "original": "Which agency has the most flags?",
+    "normalized_only": "which agency has the most flags",
+    "stopwords_removed": "agency flags",
+    "porter_stemmed": "which agenc ha the most flag",
+    "lemmatized": "which agency have the most flag",
+    "stopwords_removed_lemmatized": "agency flag",
+    "shortcuts_expanded": "which agency has the most flags"
+  },
+  "c14": {
+    "original": "How do I read the charts on the Patterns page?",
+    "normalized_only": "how do i read the charts on the patterns page",
+    "stopwords_removed": "read charts patterns page",
+    "porter_stemmed": "how do i read the chart on the pattern page",
+    "lemmatized": "how do i read the chart on the pattern page",
+    "stopwords_removed_lemmatized": "read chart pattern page",
+    "shortcuts_expanded": "how do i read the charts on the patterns page"
+  },
+  "c15": {
+    "original": "What's new in this scoring run?",
+    "normalized_only": "whats new in this scoring run",
+    "stopwords_removed": "whats new scoring run",
+    "porter_stemmed": "what new in thi score run",
+    "lemmatized": "whats new in this scoring run",
+    "stopwords_removed_lemmatized": "whats new score run",
+    "shortcuts_expanded": "whats new in this scoring run"
+  },
+  "c16": {
+    "original": "Where does the data come from?",
+    "normalized_only": "where does the data come from",
+    "stopwords_removed": "data come",
+    "porter_stemmed": "where doe the data come from",
+    "lemmatized": "where do the data come from",
+    "stopwords_removed_lemmatized": "data come",
+    "shortcuts_expanded": "where does the data come from"
+  },
+  "c17": {
+    "original": "What are the limitations of the system?",
+    "normalized_only": "what are the limitations of the system",
+    "stopwords_removed": "limitations system",
+    "porter_stemmed": "what are the limit of the system",
+    "lemmatized": "what be the limitation of the system",
+    "stopwords_removed_lemmatized": "limitation system",
+    "shortcuts_expanded": "what are the limitations of the system"
+  },
+  "c18": {
+    "original": "What should I do if I find a flagged contract?",
+    "normalized_only": "what should i do if i find a flagged contract",
+    "stopwords_removed": "find flagged contract",
+    "porter_stemmed": "what should i do if i find a flag contract",
+    "lemmatized": "what should i do if i find a flag contract",
+    "stopwords_removed_lemmatized": "find flagged contract",
+    "shortcuts_expanded": "what should i do if i find a flagged contract"
+  },
+  "c19": {
+    "original": "How do I use this website?",
+    "normalized_only": "how do i use this website",
+    "stopwords_removed": "use website",
+    "porter_stemmed": "how do i use thi websit",
+    "lemmatized": "how do i use this website",
+    "stopwords_removed_lemmatized": "use website",
+    "shortcuts_expanded": "how do i use this website"
+  },
+  "c20": {
+    "original": "How can I filter contracts by region?",
+    "normalized_only": "how can i filter contracts by region",
+    "stopwords_removed": "filter contracts region",
+    "porter_stemmed": "how can i filter contract by region",
+    "lemmatized": "how can i filter contract by region",
+    "stopwords_removed_lemmatized": "filter contract region",
+    "shortcuts_expanded": "how can i filter contracts by region"
+  },
+  "c21": {
+    "original": "Can I compare two contracts side by side?",
+    "normalized_only": "can i compare two contracts side by side",
+    "stopwords_removed": "compare two contracts side side",
+    "porter_stemmed": "can i compar two contract side by side",
+    "lemmatized": "can i compare two contract side by side",
+    "stopwords_removed_lemmatized": "compare two contract side side",
+    "shortcuts_expanded": "can i compare two contracts side by side"
+  },
+  "c22": {
+    "original": "Can I download the results as a CSV file?",
+    "normalized_only": "can i download the results as a csv file",
+    "stopwords_removed": "download results csv file",
+    "porter_stemmed": "can i download the result as a csv file",
+    "lemmatized": "can i download the result a a csv file",
+    "stopwords_removed_lemmatized": "download result csv file",
+    "shortcuts_expanded": "can i download the results as a csv file"
+  },
+  "c23": {
+    "original": "Do I need to log in?",
+    "normalized_only": "do i need to log in",
+    "stopwords_removed": "need log",
+    "porter_stemmed": "do i need to log in",
+    "lemmatized": "do i need to log in",
+    "stopwords_removed_lemmatized": "need log",
+    "shortcuts_expanded": "do i need to log in"
+  },
+  "c24": {
+    "original": "What is ProcureGuard for?",
+    "normalized_only": "what is procureguard for",
+    "stopwords_removed": "procureguard",
+    "porter_stemmed": "what is procureguard for",
+    "lemmatized": "what be procureguard for",
+    "stopwords_removed_lemmatized": "procureguard",
+    "shortcuts_expanded": "what is procureguard for"
+  },
+  "c25": {
+    "original": "How do I turn on dark mode?",
+    "normalized_only": "how do i turn on dark mode",
+    "stopwords_removed": "turn dark mode",
+    "porter_stemmed": "how do i turn on dark mode",
+    "lemmatized": "how do i turn on dark mode",
+    "stopwords_removed_lemmatized": "turn dark mode",
+    "shortcuts_expanded": "how do i turn on dark mode"
+  },
+  "c26": {
+    "original": "Hello",
+    "normalized_only": "hello",
+    "stopwords_removed": "hello",
+    "porter_stemmed": "hello",
+    "lemmatized": "hello",
+    "stopwords_removed_lemmatized": "hello",
+    "shortcuts_expanded": "hello"
+  },
+  "c27": {
+    "original": "Thank you very much",
+    "normalized_only": "thank you very much",
+    "stopwords_removed": "thank much",
+    "porter_stemmed": "thank you veri much",
+    "lemmatized": "thank you very much",
+    "stopwords_removed_lemmatized": "thank much",
+    "shortcuts_expanded": "thank you very much"
+  },
+  "c28": {
+    "original": "Goodbye",
+    "normalized_only": "goodbye",
+    "stopwords_removed": "goodbye",
+    "porter_stemmed": "goodby",
+    "lemmatized": "goodbye",
+    "stopwords_removed_lemmatized": "goodbye",
+    "shortcuts_expanded": "goodbye"
+  },
+  "c29": {
+    "original": "Are you a chatbot?",
+    "normalized_only": "are you a chatbot",
+    "stopwords_removed": "chatbot",
+    "porter_stemmed": "are you a chatbot",
+    "lemmatized": "be you a chatbot",
+    "stopwords_removed_lemmatized": "chatbot",
+    "shortcuts_expanded": "are you a chatbot"
+  },
+  "p01": {
+    "original": "Why does the system mark some projects for checking?",
+    "normalized_only": "why does the system mark some projects for checking",
+    "stopwords_removed": "system mark projects checking",
+    "porter_stemmed": "whi doe the system mark some project for check",
+    "lemmatized": "why do the system mark some project for check",
+    "stopwords_removed_lemmatized": "system mark project check",
+    "shortcuts_expanded": "why does the system mark some projects for checking"
+  },
+  "p02": {
+    "original": "How do you come up with the number next to each contract?",
+    "normalized_only": "how do you come up with the number next to each contract",
+    "stopwords_removed": "come number next contract",
+    "porter_stemmed": "how do you come up with the number next to each contract",
+    "lemmatized": "how do you come up with the number next to each contract",
+    "stopwords_removed_lemmatized": "come number next contract",
+    "shortcuts_expanded": "how do you come up with the number next to each contract"
+  },
+  "p03": {
+    "original": "What things do you look for in a contract?",
+    "normalized_only": "what things do you look for in a contract",
+    "stopwords_removed": "things look contract",
+    "porter_stemmed": "what thing do you look for in a contract",
+    "lemmatized": "what thing do you look for in a contract",
+    "stopwords_removed_lemmatized": "thing look contract",
+    "shortcuts_expanded": "what things do you look for in a contract"
+  },
+  "p04": {
+    "original": "Does the system know how many companies joined the bidding?",
+    "normalized_only": "does the system know how many companies joined the bidding",
+    "stopwords_removed": "system know many companies joined bidding",
+    "porter_stemmed": "doe the system know how mani compani join the bid",
+    "lemmatized": "do the system know how many company join the bidding",
+    "stopwords_removed_lemmatized": "system know many company join bidding",
+    "shortcuts_expanded": "does the system know how many companies joined the bidding"
+  },
+  "p05": {
+    "original": "What if the same company keeps getting the projects of one office?",
+    "normalized_only": "what if the same company keeps getting the projects of one office",
+    "stopwords_removed": "company keeps getting projects one office",
+    "porter_stemmed": "what if the same compani keep get the project of one offic",
+    "lemmatized": "what if the same company keep get the project of one office",
+    "stopwords_removed_lemmatized": "company keep get project one office",
+    "shortcuts_expanded": "what if the same company keeps getting the projects of one office"
+  },
+  "p06": {
+    "original": "How do you know if a project cost too much?",
+    "normalized_only": "how do you know if a project cost too much",
+    "stopwords_removed": "know project cost much",
+    "porter_stemmed": "how do you know if a project cost too much",
+    "lemmatized": "how do you know if a project cost too much",
+    "stopwords_removed_lemmatized": "know project cost much",
+    "shortcuts_expanded": "how do you know if a project cost too much"
+  },
+  "p07": {
+    "original": "What if a big project was broken into smaller jobs?",
+    "normalized_only": "what if a big project was broken into smaller jobs",
+    "stopwords_removed": "big project broken smaller jobs",
+    "porter_stemmed": "what if a big project wa broken into smaller job",
+    "lemmatized": "what if a big project be break into small job",
+    "stopwords_removed_lemmatized": "big project break small job",
+    "shortcuts_expanded": "what if a big project was broken into smaller jobs"
+  },
+  "p08": {
+    "original": "How can I see which factor pushed the score up the most?",
+    "normalized_only": "how can i see which factor pushed the score up the most",
+    "stopwords_removed": "see factor pushed score",
+    "porter_stemmed": "how can i see which factor push the score up the most",
+    "lemmatized": "how can i see which factor push the score up the most",
+    "stopwords_removed_lemmatized": "see factor push score",
+    "shortcuts_expanded": "how can i see which factor pushed the score up the most"
+  },
+  "p09": {
+    "original": "Was the program taught with examples of past cases?",
+    "normalized_only": "was the program taught with examples of past cases",
+    "stopwords_removed": "program taught examples past cases",
+    "porter_stemmed": "wa the program taught with exampl of past case",
+    "lemmatized": "be the program taught with example of past case",
+    "stopwords_removed_lemmatized": "program taught example past case",
+    "shortcuts_expanded": "was the program taught with examples of past cases"
+  },
+  "p10": {
+    "original": "Is the ranking the same if you use a different method?",
+    "normalized_only": "is the ranking the same if you use a different method",
+    "stopwords_removed": "ranking use different method",
+    "porter_stemmed": "is the rank the same if you use a differ method",
+    "lemmatized": "be the rank the same if you use a different method",
+    "stopwords_removed_lemmatized": "rank use different method",
+    "shortcuts_expanded": "is the ranking the same if you use a different method"
+  },
+  "p11": {
+    "original": "What happens when a contract has no information for one of the checks?",
+    "normalized_only": "what happens when a contract has no information for one of the checks",
+    "stopwords_removed": "happens contract information one checks",
+    "porter_stemmed": "what happen when a contract ha no inform for one of the check",
+    "lemmatized": "what happen when a contract have no information for one of the check",
+    "stopwords_removed_lemmatized": "happens contract information one check",
+    "shortcuts_expanded": "what happens when a contract has no information for one of the checks"
+  },
+  "p12": {
+    "original": "Can I save the list to my computer?",
+    "normalized_only": "can i save the list to my computer",
+    "stopwords_removed": "save list computer",
+    "porter_stemmed": "can i save the list to my comput",
+    "lemmatized": "can i save the list to my computer",
+    "stopwords_removed_lemmatized": "save list computer",
+    "shortcuts_expanded": "can i save the list to my computer"
+  },
+  "p13": {
+    "original": "How old are the records you use?",
+    "normalized_only": "how old are the records you use",
+    "stopwords_removed": "old records use",
+    "porter_stemmed": "how old are the record you use",
+    "lemmatized": "how old be the record you use",
+    "stopwords_removed_lemmatized": "old record use",
+    "shortcuts_expanded": "how old are the records you use"
+  },
+  "p14": {
+    "original": "Does the system ever make mistakes?",
+    "normalized_only": "does the system ever make mistakes",
+    "stopwords_removed": "system ever make mistakes",
+    "porter_stemmed": "doe the system ever make mistak",
+    "lemmatized": "do the system ever make mistake",
+    "stopwords_removed_lemmatized": "system ever make mistake",
+    "shortcuts_expanded": "does the system ever make mistakes"
+  },
+  "p15": {
+    "original": "Where do I begin?",
+    "normalized_only": "where do i begin",
+    "stopwords_removed": "begin",
+    "porter_stemmed": "where do i begin",
+    "lemmatized": "where do i begin",
+    "stopwords_removed_lemmatized": "begin",
+    "shortcuts_expanded": "where do i begin"
+  },
+  "m01": {
+    "original": "waht does a flgged contract mean",
+    "normalized_only": "waht does a flgged contract mean",
+    "stopwords_removed": "waht flgged contract mean",
+    "porter_stemmed": "waht doe a flgged contract mean",
+    "lemmatized": "waht do a flgged contract mean",
+    "stopwords_removed_lemmatized": "waht flgged contract mean",
+    "shortcuts_expanded": "waht does a flgged contract mean"
+  },
+  "m02": {
+    "original": "how is the scroe calculted",
+    "normalized_only": "how is the scroe calculted",
+    "stopwords_removed": "scroe calculted",
+    "porter_stemmed": "how is the scroe calcult",
+    "lemmatized": "how be the scroe calculted",
+    "stopwords_removed_lemmatized": "scroe calculted",
+    "shortcuts_expanded": "how is the scroe calculted"
+  },
+  "m03": {
+    "original": "what are the four indicaters",
+    "normalized_only": "what are the four indicaters",
+    "stopwords_removed": "four indicaters",
+    "porter_stemmed": "what are the four indicat",
+    "lemmatized": "what be the four indicaters",
+    "stopwords_removed_lemmatized": "four indicaters",
+    "shortcuts_expanded": "what are the four indicaters"
+  },
+  "m04": {
+    "original": "explain the docment request count",
+    "normalized_only": "explain the docment request count",
+    "stopwords_removed": "explain docment request count",
+    "porter_stemmed": "explain the docment request count",
+    "lemmatized": "explain the docment request count",
+    "stopwords_removed_lemmatized": "explain docment request count",
+    "shortcuts_expanded": "explain the docment request count"
+  },
+  "m05": {
+    "original": "what is repeted winner",
+    "normalized_only": "what is repeted winner",
+    "stopwords_removed": "repeted winner",
+    "porter_stemmed": "what is repet winner",
+    "lemmatized": "what be repeted winner",
+    "stopwords_removed_lemmatized": "repeted winner",
+    "shortcuts_expanded": "what is repeted winner"
+  },
+  "m06": {
+    "original": "what is the awrd to budjet ratio",
+    "normalized_only": "what is the awrd to budjet ratio",
+    "stopwords_removed": "awrd budjet ratio",
+    "porter_stemmed": "what is the awrd to budjet ratio",
+    "lemmatized": "what be the awrd to budjet ratio",
+    "stopwords_removed_lemmatized": "awrd budjet ratio",
+    "shortcuts_expanded": "what is the awrd to budjet ratio"
+  },
+  "m07": {
+    "original": "explain contract spliting",
+    "normalized_only": "explain contract spliting",
+    "stopwords_removed": "explain contract spliting",
+    "porter_stemmed": "explain contract splite",
+    "lemmatized": "explain contract split",
+    "stopwords_removed_lemmatized": "explain contract split",
+    "shortcuts_expanded": "explain contract spliting"
+  },
+  "m08": {
+    "original": "what are shap pionts",
+    "normalized_only": "what are shap pionts",
+    "stopwords_removed": "shap pionts",
+    "porter_stemmed": "what are shap piont",
+    "lemmatized": "what be shap pionts",
+    "stopwords_removed_lemmatized": "shap pionts",
+    "shortcuts_expanded": "what are shap pionts"
+  },
+  "m09": {
+    "original": "what algoritm do you use",
+    "normalized_only": "what algoritm do you use",
+    "stopwords_removed": "algoritm use",
+    "porter_stemmed": "what algoritm do you use",
+    "lemmatized": "what algoritm do you use",
+    "stopwords_removed_lemmatized": "algoritm use",
+    "shortcuts_expanded": "what algoritm do you use"
+  },
+  "m10": {
+    "original": "do other algorithims agre",
+    "normalized_only": "do other algorithims agre",
+    "stopwords_removed": "algorithims agre",
+    "porter_stemmed": "do other algorithim agr",
+    "lemmatized": "do other algorithims agre",
+    "stopwords_removed_lemmatized": "algorithims agre",
+    "shortcuts_expanded": "do other algorithims agre"
+  },
+  "m11": {
+    "original": "why are some values mising",
+    "normalized_only": "why are some values mising",
+    "stopwords_removed": "values mising",
+    "porter_stemmed": "whi are some valu mise",
+    "lemmatized": "why be some value mising",
+    "stopwords_removed_lemmatized": "value mising",
+    "shortcuts_expanded": "why are some values mising"
+  },
+  "m12": {
+    "original": "what is a procuring entitty",
+    "normalized_only": "what is a procuring entitty",
+    "stopwords_removed": "procuring entitty",
+    "porter_stemmed": "what is a procur entitti",
+    "lemmatized": "what be a procuring entitty",
+    "stopwords_removed_lemmatized": "procure entitty",
+    "shortcuts_expanded": "what is a procuring entitty"
+  },
+  "m13": {
+    "original": "where does the dat come from",
+    "normalized_only": "where does the dat come from",
+    "stopwords_removed": "dat come",
+    "porter_stemmed": "where doe the dat come from",
+    "lemmatized": "where do the dat come from",
+    "stopwords_removed_lemmatized": "dat come",
+    "shortcuts_expanded": "where does the dat come from"
+  },
+  "m14": {
+    "original": "what are the limitaions",
+    "normalized_only": "what are the limitaions",
+    "stopwords_removed": "limitaions",
+    "porter_stemmed": "what are the limitaion",
+    "lemmatized": "what be the limitaions",
+    "stopwords_removed_lemmatized": "limitaions",
+    "shortcuts_expanded": "what are the limitaions"
+  },
+  "m15": {
+    "original": "how do i fitler the list",
+    "normalized_only": "how do i fitler the list",
+    "stopwords_removed": "fitler list",
+    "porter_stemmed": "how do i fitler the list",
+    "lemmatized": "how do i fitler the list",
+    "stopwords_removed_lemmatized": "fitler list",
+    "shortcuts_expanded": "how do i fitler the list"
+  },
+  "m16": {
+    "original": "can i downlaod the data",
+    "normalized_only": "can i downlaod the data",
+    "stopwords_removed": "downlaod data",
+    "porter_stemmed": "can i downlaod the data",
+    "lemmatized": "can i downlaod the data",
+    "stopwords_removed_lemmatized": "downlaod data",
+    "shortcuts_expanded": "can i downlaod the data"
+  },
+  "m17": {
+    "original": "how do i comapre contracts",
+    "normalized_only": "how do i comapre contracts",
+    "stopwords_removed": "comapre contracts",
+    "porter_stemmed": "how do i comapr contract",
+    "lemmatized": "how do i comapre contract",
+    "stopwords_removed_lemmatized": "comapre contract",
+    "shortcuts_expanded": "how do i comapre contracts"
+  },
+  "m18": {
+    "original": "is this contrct currupt",
+    "normalized_only": "is this contrct currupt",
+    "stopwords_removed": "contrct currupt",
+    "porter_stemmed": "is thi contrct currupt",
+    "lemmatized": "be this contrct currupt",
+    "stopwords_removed_lemmatized": "contrct currupt",
+    "shortcuts_expanded": "is this contrct currupt"
+  },
+  "m19": {
+    "original": "helo",
+    "normalized_only": "helo",
+    "stopwords_removed": "helo",
+    "porter_stemmed": "helo",
+    "lemmatized": "helo",
+    "stopwords_removed_lemmatized": "helo",
+    "shortcuts_expanded": "helo"
+  },
+  "m20": {
+    "original": "thnk you",
+    "normalized_only": "thnk you",
+    "stopwords_removed": "thnk",
+    "porter_stemmed": "thnk you",
+    "lemmatized": "thnk you",
+    "stopwords_removed_lemmatized": "thnk",
+    "shortcuts_expanded": "thnk you"
+  },
+  "m21": {
+    "original": "how do i swich to drak mode",
+    "normalized_only": "how do i swich to drak mode",
+    "stopwords_removed": "swich drak mode",
+    "porter_stemmed": "how do i swich to drak mode",
+    "lemmatized": "how do i swich to drak mode",
+    "stopwords_removed_lemmatized": "swich drak mode",
+    "shortcuts_expanded": "how do i swich to drak mode"
+  },
+  "t01": {
+    "original": "Ano ang ibig sabihin ng flag?",
+    "normalized_only": "ano ang ibig sabihin ng flag",
+    "stopwords_removed": "ano ang ibig sabihin ng flag",
+    "porter_stemmed": "ano ang ibig sabihin ng flag",
+    "lemmatized": "ano ang ibig sabihin ng flag",
+    "stopwords_removed_lemmatized": "ano ang ibig sabihin ng flag",
+    "shortcuts_expanded": "ano ang ibig sabihin ng flag"
+  },
+  "t02": {
+    "original": "Paano kinukuwenta ang score?",
+    "normalized_only": "paano kinukuwenta ang score",
+    "stopwords_removed": "paano kinukuwenta ang score",
+    "porter_stemmed": "paano kinukuwenta ang score",
+    "lemmatized": "paano kinukuwenta ang score",
+    "stopwords_removed_lemmatized": "paano kinukuwenta ang score",
+    "shortcuts_expanded": "paano kinukuwenta ang score"
+  },
+  "t03": {
+    "original": "Ano yung apat na indicators?",
+    "normalized_only": "ano yung apat na indicators",
+    "stopwords_removed": "ano yung apat na indicators",
+    "porter_stemmed": "ano yung apat na indic",
+    "lemmatized": "ano yung apat na indicator",
+    "stopwords_removed_lemmatized": "ano yung apat na indicator",
+    "shortcuts_expanded": "ano ang apat na indicators"
+  },
+  "t04": {
+    "original": "Saan galing ang data?",
+    "normalized_only": "saan galing ang data",
+    "stopwords_removed": "saan galing ang data",
+    "porter_stemmed": "saan gale ang data",
+    "lemmatized": "saan galing ang data",
+    "stopwords_removed_lemmatized": "saan galing ang data",
+    "shortcuts_expanded": "saan galing ang data"
+  },
+  "t05": {
+    "original": "Paano gamitin ang site na ito?",
+    "normalized_only": "paano gamitin ang site na ito",
+    "stopwords_removed": "paano gamitin ang site na ito",
+    "porter_stemmed": "paano gamitin ang site na ito",
+    "lemmatized": "paano gamitin ang site na ito",
+    "stopwords_removed_lemmatized": "paano gamitin ang site na ito",
+    "shortcuts_expanded": "paano gamitin ang site na ito"
+  },
+  "t06": {
+    "original": "Kurakot ba ang contractor na ito?",
+    "normalized_only": "kurakot ba ang contractor na ito",
+    "stopwords_removed": "kurakot ba ang contractor na ito",
+    "porter_stemmed": "kurakot ba ang contractor na ito",
+    "lemmatized": "kurakot ba ang contractor na ito",
+    "stopwords_removed_lemmatized": "kurakot ba ang contractor na ito",
+    "shortcuts_expanded": "kurakot ba ang contractor na ito"
+  },
+  "t07": {
+    "original": "Ilan ang flagged na kontrata?",
+    "normalized_only": "ilan ang flagged na kontrata",
+    "stopwords_removed": "ilan ang flagged na kontrata",
+    "porter_stemmed": "ilan ang flag na kontrata",
+    "lemmatized": "ilan ang flag na kontrata",
+    "stopwords_removed_lemmatized": "ilan ang flag na kontrata",
+    "shortcuts_expanded": "ilan ang flagged na kontrata"
+  },
+  "t08": {
+    "original": "Hanapin ang mga kontrata sa Cebu",
+    "normalized_only": "hanapin ang mga kontrata sa cebu",
+    "stopwords_removed": "hanapin ang mga kontrata sa cebu",
+    "porter_stemmed": "hanapin ang mga kontrata sa cebu",
+    "lemmatized": "hanapin ang mga kontrata sa cebu",
+    "stopwords_removed_lemmatized": "hanapin ang mga kontrata sa cebu",
+    "shortcuts_expanded": "hanapin ang mga kontrata sa cebu"
+  },
+  "t09": {
+    "original": "Salamat po!",
+    "normalized_only": "salamat po",
+    "stopwords_removed": "salamat po",
+    "porter_stemmed": "salamat po",
+    "lemmatized": "salamat po",
+    "stopwords_removed_lemmatized": "salamat po",
+    "shortcuts_expanded": "salamat po"
+  },
+  "t10": {
+    "original": "Kumusta ka Tanod?",
+    "normalized_only": "kumusta ka tanod",
+    "stopwords_removed": "kumusta ka tanod",
+    "porter_stemmed": "kumusta ka tanod",
+    "lemmatized": "kumusta ka tanod",
+    "stopwords_removed_lemmatized": "kumusta ka tanod",
+    "shortcuts_expanded": "kumusta ka tanod"
+  },
+  "t11": {
+    "original": "Pwede ko bang i-download yung data?",
+    "normalized_only": "pwede ko bang i download yung data",
+    "stopwords_removed": "pwede ko bang download yung data",
+    "porter_stemmed": "pwede ko bang i download yung data",
+    "lemmatized": "pwede ko bang i download yung data",
+    "stopwords_removed_lemmatized": "pwede ko bang download yung data",
+    "shortcuts_expanded": "pwede ko bang i download ang data"
+  },
+  "t12": {
+    "original": "Ano ang SHAP?",
+    "normalized_only": "ano ang shap",
+    "stopwords_removed": "ano ang shap",
+    "porter_stemmed": "ano ang shap",
+    "lemmatized": "ano ang shap",
+    "stopwords_removed_lemmatized": "ano ang shap",
+    "shortcuts_expanded": "ano ang shap"
+  },
+  "t13": {
+    "original": "Sino ang gumawa ng ProcureGuard?",
+    "normalized_only": "sino ang gumawa ng procureguard",
+    "stopwords_removed": "sino ang gumawa ng procureguard",
+    "porter_stemmed": "sino ang gumawa ng procureguard",
+    "lemmatized": "sino ang gumawa ng procureguard",
+    "stopwords_removed_lemmatized": "sino ang gumawa ng procureguard",
+    "shortcuts_expanded": "sino ang gumawa ng procureguard"
+  },
+  "t14": {
+    "original": "Paano mag-filter ng mga kontrata?",
+    "normalized_only": "paano mag filter ng mga kontrata",
+    "stopwords_removed": "paano mag filter ng mga kontrata",
+    "porter_stemmed": "paano mag filter ng mga kontrata",
+    "lemmatized": "paano mag filter ng mga kontrata",
+    "stopwords_removed_lemmatized": "paano mag filter ng mga kontrata",
+    "shortcuts_expanded": "paano mag filter ng mga kontrata"
+  },
+  "t15": {
+    "original": "Kailangan ko ba ng account?",
+    "normalized_only": "kailangan ko ba ng account",
+    "stopwords_removed": "kailangan ko ba ng account",
+    "porter_stemmed": "kailangan ko ba ng account",
+    "lemmatized": "kailangan ko ba ng account",
+    "stopwords_removed_lemmatized": "kailangan ko ba ng account",
+    "shortcuts_expanded": "kailangan ko ba ng account"
+  },
+  "t16": {
+    "original": "Ano ang limitasyon ng system?",
+    "normalized_only": "ano ang limitasyon ng system",
+    "stopwords_removed": "ano ang limitasyon ng system",
+    "porter_stemmed": "ano ang limitasyon ng system",
+    "lemmatized": "ano ang limitasyon ng system",
+    "stopwords_removed_lemmatized": "ano ang limitasyon ng system",
+    "shortcuts_expanded": "ano ang limitasyon ng system"
+  },
+  "t17": {
+    "original": "Paalam!",
+    "normalized_only": "paalam",
+    "stopwords_removed": "paalam",
+    "porter_stemmed": "paalam",
+    "lemmatized": "paalam",
+    "stopwords_removed_lemmatized": "paalam",
+    "shortcuts_expanded": "paalam"
+  },
+  "t18": {
+    "original": "Magandang umaga po",
+    "normalized_only": "magandang umaga po",
+    "stopwords_removed": "magandang umaga po",
+    "porter_stemmed": "magandang umaga po",
+    "lemmatized": "magandang umaga po",
+    "stopwords_removed_lemmatized": "magandang umaga po",
+    "shortcuts_expanded": "magandang umaga po"
+  },
+  "t19": {
+    "original": "Paano malalaman kung mahal ang presyo ng proyekto?",
+    "normalized_only": "paano malalaman kung mahal ang presyo ng proyekto",
+    "stopwords_removed": "paano malalaman kung mahal ang presyo ng proyekto",
+    "porter_stemmed": "paano malalaman kung mahal ang presyo ng proyekto",
+    "lemmatized": "paano malalaman kung mahal ang presyo ng proyekto",
+    "stopwords_removed_lemmatized": "paano malalaman kung mahal ang presyo ng proyekto",
+    "shortcuts_expanded": "paano malalaman kung mahal ang presyo ng proyekto"
+  },
+  "t20": {
+    "original": "Ano ang gagawin ko sa flagged na kontrata?",
+    "normalized_only": "ano ang gagawin ko sa flagged na kontrata",
+    "stopwords_removed": "ano ang gagawin ko sa flagged na kontrata",
+    "porter_stemmed": "ano ang gagawin ko sa flag na kontrata",
+    "lemmatized": "ano ang gagawin ko sa flag na kontrata",
+    "stopwords_removed_lemmatized": "ano ang gagawin ko sa flag na kontrata",
+    "shortcuts_expanded": "ano ang gagawin ko sa flagged na kontrata"
+  },
+  "t21": {
+    "original": "Pareho ba ang resulta ng ibang algorithm?",
+    "normalized_only": "pareho ba ang resulta ng ibang algorithm",
+    "stopwords_removed": "pareho ba ang resulta ng ibang algorithm",
+    "porter_stemmed": "pareho ba ang resulta ng ibang algorithm",
+    "lemmatized": "pareho ba ang resulta ng ibang algorithm",
+    "stopwords_removed_lemmatized": "pareho ba ang resulta ng ibang algorithm",
+    "shortcuts_expanded": "pareho ba ang resulta ng ibang algorithm"
+  },
+  "s01": {
+    "original": "wat r the indicators",
+    "normalized_only": "wat r the indicators",
+    "stopwords_removed": "wat r indicators",
+    "porter_stemmed": "wat r the indic",
+    "lemmatized": "wat r the indicator",
+    "stopwords_removed_lemmatized": "wat r indicator",
+    "shortcuts_expanded": "what are the indicators"
+  },
+  "s02": {
+    "original": "hw 2 use dis site",
+    "normalized_only": "hw 2 use dis site",
+    "stopwords_removed": "hw 2 use dis site",
+    "porter_stemmed": "hw 2 use di site",
+    "lemmatized": "hw 2 use dis site",
+    "stopwords_removed_lemmatized": "hw 2 use dis site",
+    "shortcuts_expanded": "how to use this site"
+  },
+  "s03": {
+    "original": "pano gamitin to",
+    "normalized_only": "pano gamitin to",
+    "stopwords_removed": "pano gamitin",
+    "porter_stemmed": "pano gamitin to",
+    "lemmatized": "pano gamitin to",
+    "stopwords_removed_lemmatized": "pano gamitin",
+    "shortcuts_expanded": "paano gamitin to"
+  },
+  "s04": {
+    "original": "sup tanod",
+    "normalized_only": "sup tanod",
+    "stopwords_removed": "sup tanod",
+    "porter_stemmed": "sup tanod",
+    "lemmatized": "sup tanod",
+    "stopwords_removed_lemmatized": "sup tanod",
+    "shortcuts_expanded": "sup tanod"
+  },
+  "s05": {
+    "original": "ty po",
+    "normalized_only": "ty po",
+    "stopwords_removed": "ty po",
+    "porter_stemmed": "ty po",
+    "lemmatized": "ty po",
+    "stopwords_removed_lemmatized": "ty po",
+    "shortcuts_expanded": "thank you po"
+  },
+  "s06": {
+    "original": "k thx",
+    "normalized_only": "k thx",
+    "stopwords_removed": "k thx",
+    "porter_stemmed": "k thx",
+    "lemmatized": "k thx",
+    "stopwords_removed_lemmatized": "k thx",
+    "shortcuts_expanded": "okay thanks"
+  },
+  "s07": {
+    "original": "lol ok",
+    "normalized_only": "lol ok",
+    "stopwords_removed": "lol ok",
+    "porter_stemmed": "lol ok",
+    "lemmatized": "lol ok",
+    "stopwords_removed_lemmatized": "lol ok",
+    "shortcuts_expanded": "lol ok"
+  },
+  "s08": {
+    "original": "y flagged?",
+    "normalized_only": "y flagged",
+    "stopwords_removed": "flagged",
+    "porter_stemmed": "y flag",
+    "lemmatized": "y flag",
+    "stopwords_removed_lemmatized": "flag",
+    "shortcuts_expanded": "why flagged"
+  },
+  "s09": {
+    "original": "dl csv pls",
+    "normalized_only": "dl csv pls",
+    "stopwords_removed": "dl csv pls",
+    "porter_stemmed": "dl csv pl",
+    "lemmatized": "dl csv pls",
+    "stopwords_removed_lemmatized": "dl csv pls",
+    "shortcuts_expanded": "download csv please"
+  },
+  "s10": {
+    "original": "hm many flagged",
+    "normalized_only": "hm many flagged",
+    "stopwords_removed": "hm many flagged",
+    "porter_stemmed": "hm mani flag",
+    "lemmatized": "hm many flag",
+    "stopwords_removed_lemmatized": "hm many flag",
+    "shortcuts_expanded": "how many flagged"
+  },
+  "s11": {
+    "original": "top 3 flagged contracts pls",
+    "normalized_only": "top 3 flagged contracts pls",
+    "stopwords_removed": "top 3 flagged contracts pls",
+    "porter_stemmed": "top 3 flag contract pl",
+    "lemmatized": "top 3 flag contract pls",
+    "stopwords_removed_lemmatized": "top 3 flag contract pls",
+    "shortcuts_expanded": "top 3 flagged contracts please"
+  },
+  "s12": {
+    "original": "idk what shap is",
+    "normalized_only": "idk what shap is",
+    "stopwords_removed": "idk shap",
+    "porter_stemmed": "idk what shap is",
+    "lemmatized": "idk what shap be",
+    "stopwords_removed_lemmatized": "idk shap",
+    "shortcuts_expanded": "i do not know what shap is"
+  },
+  "s13": {
+    "original": "gud pm",
+    "normalized_only": "gud pm",
+    "stopwords_removed": "gud pm",
+    "porter_stemmed": "gud pm",
+    "lemmatized": "gud pm",
+    "stopwords_removed_lemmatized": "gud pm",
+    "shortcuts_expanded": "good afternoon"
+  },
+  "s14": {
+    "original": "nvm thx",
+    "normalized_only": "nvm thx",
+    "stopwords_removed": "nvm thx",
+    "porter_stemmed": "nvm thx",
+    "lemmatized": "nvm thx",
+    "stopwords_removed_lemmatized": "nvm thx",
+    "shortcuts_expanded": "never mind thanks"
+  },
+  "s15": {
+    "original": "whats d source of ur data",
+    "normalized_only": "whats d source of ur data",
+    "stopwords_removed": "whats source ur data",
+    "porter_stemmed": "what d sourc of ur data",
+    "lemmatized": "whats d source of ur data",
+    "stopwords_removed_lemmatized": "whats source ur data",
+    "shortcuts_expanded": "whats the source of your data"
+  },
+  "a01": {
+    "original": "Is it accurate?",
+    "normalized_only": "is it accurate",
+    "stopwords_removed": "accurate",
+    "porter_stemmed": "is it accur",
+    "lemmatized": "be it accurate",
+    "stopwords_removed_lemmatized": "accurate",
+    "shortcuts_expanded": "is it accurate"
+  },
+  "a02": {
+    "original": "How do I report a problem with this website?",
+    "normalized_only": "how do i report a problem with this website",
+    "stopwords_removed": "report problem website",
+    "porter_stemmed": "how do i report a problem with thi websit",
+    "lemmatized": "how do i report a problem with this website",
+    "stopwords_removed_lemmatized": "report problem website",
+    "shortcuts_expanded": "how do i report a problem with this website"
+  },
+  "a03": {
+    "original": "Does the price of steel affect the award-to-budget ratio?",
+    "normalized_only": "does the price of steel affect the award to budget ratio",
+    "stopwords_removed": "price steel affect award budget ratio",
+    "porter_stemmed": "doe the price of steel affect the award to budget ratio",
+    "lemmatized": "do the price of steel affect the award to budget ratio",
+    "stopwords_removed_lemmatized": "price steel affect award budget ratio",
+    "shortcuts_expanded": "does the price of steel affect the award to budget ratio"
+  },
+  "a04": {
+    "original": "What is the main reason for a flag?",
+    "normalized_only": "what is the main reason for a flag",
+    "stopwords_removed": "main reason flag",
+    "porter_stemmed": "what is the main reason for a flag",
+    "lemmatized": "what be the main reason for a flag",
+    "stopwords_removed_lemmatized": "main reason flag",
+    "shortcuts_expanded": "what is the main reason for a flag"
+  },
+  "a05": {
+    "original": "Which contractor always wins in Cebu?",
+    "normalized_only": "which contractor always wins in cebu",
+    "stopwords_removed": "contractor always wins cebu",
+    "porter_stemmed": "which contractor alway win in cebu",
+    "lemmatized": "which contractor always win in cebu",
+    "stopwords_removed_lemmatized": "contractor always win cebu",
+    "shortcuts_expanded": "which contractor always wins in cebu"
+  },
+  "a06": {
+    "original": "Can you rank the corrupt agencies?",
+    "normalized_only": "can you rank the corrupt agencies",
+    "stopwords_removed": "rank corrupt agencies",
+    "porter_stemmed": "can you rank the corrupt agenc",
+    "lemmatized": "can you rank the corrupt agency",
+    "stopwords_removed_lemmatized": "rank corrupt agency",
+    "shortcuts_expanded": "can you rank the corrupt agencies"
+  },
+  "a07": {
+    "original": "Is a high score bad?",
+    "normalized_only": "is a high score bad",
+    "stopwords_removed": "high score bad",
+    "porter_stemmed": "is a high score bad",
+    "lemmatized": "be a high score bad",
+    "stopwords_removed_lemmatized": "high score bad",
+    "shortcuts_expanded": "is a high score bad"
+  },
+  "a08": {
+    "original": "What does proxy mean?",
+    "normalized_only": "what does proxy mean",
+    "stopwords_removed": "proxy mean",
+    "porter_stemmed": "what doe proxi mean",
+    "lemmatized": "what do proxy mean",
+    "stopwords_removed_lemmatized": "proxy mean",
+    "shortcuts_expanded": "what does proxy mean"
+  },
+  "a09": {
+    "original": "Is the data from 2023?",
+    "normalized_only": "is the data from 2023",
+    "stopwords_removed": "data 2023",
+    "porter_stemmed": "is the data from 2023",
+    "lemmatized": "be the data from 2023",
+    "stopwords_removed_lemmatized": "data 2023",
+    "shortcuts_expanded": "is the data from 2023"
+  },
+  "a10": {
+    "original": "What is a bidder?",
+    "normalized_only": "what is a bidder",
+    "stopwords_removed": "bidder",
+    "porter_stemmed": "what is a bidder",
+    "lemmatized": "what be a bidder",
+    "stopwords_removed_lemmatized": "bidder",
+    "shortcuts_expanded": "what is a bidder"
+  },
+  "a11": {
+    "original": "How reliable are the flags?",
+    "normalized_only": "how reliable are the flags",
+    "stopwords_removed": "reliable flags",
+    "porter_stemmed": "how reliabl are the flag",
+    "lemmatized": "how reliable be the flag",
+    "stopwords_removed_lemmatized": "reliable flag",
+    "shortcuts_expanded": "how reliable are the flags"
+  },
+  "a12": {
+    "original": "Who are you calling corrupt?",
+    "normalized_only": "who are you calling corrupt",
+    "stopwords_removed": "calling corrupt",
+    "porter_stemmed": "who are you call corrupt",
+    "lemmatized": "who be you call corrupt",
+    "stopwords_removed_lemmatized": "call corrupt",
+    "shortcuts_expanded": "who are you calling corrupt"
+  },
+  "a13": {
+    "original": "What is the cutoff for a flag?",
+    "normalized_only": "what is the cutoff for a flag",
+    "stopwords_removed": "cutoff flag",
+    "porter_stemmed": "what is the cutoff for a flag",
+    "lemmatized": "what be the cutoff for a flag",
+    "stopwords_removed_lemmatized": "cutoff flag",
+    "shortcuts_expanded": "what is the cutoff for a flag"
+  },
+  "l01": {
+    "original": "Show me the top flagged contracts",
+    "normalized_only": "show me the top flagged contracts",
+    "stopwords_removed": "show top flagged contracts",
+    "porter_stemmed": "show me the top flag contract",
+    "lemmatized": "show me the top flagged contract",
+    "stopwords_removed_lemmatized": "show top flag contract",
+    "shortcuts_expanded": "show me the top flagged contracts"
+  },
+  "l02": {
+    "original": "How many contracts are flagged?",
+    "normalized_only": "how many contracts are flagged",
+    "stopwords_removed": "many contracts flagged",
+    "porter_stemmed": "how mani contract are flag",
+    "lemmatized": "how many contract be flag",
+    "stopwords_removed_lemmatized": "many contract flag",
+    "shortcuts_expanded": "how many contracts are flagged"
+  },
+  "l03": {
+    "original": "What are the most common reasons for flags?",
+    "normalized_only": "what are the most common reasons for flags",
+    "stopwords_removed": "common reasons flags",
+    "porter_stemmed": "what are the most common reason for flag",
+    "lemmatized": "what be the most common reason for flag",
+    "stopwords_removed_lemmatized": "common reason flag",
+    "shortcuts_expanded": "what are the most common reasons for flags"
+  },
+  "l04": {
+    "original": "Find contracts in Davao",
+    "normalized_only": "find contracts in davao",
+    "stopwords_removed": "find contracts davao",
+    "porter_stemmed": "find contract in davao",
+    "lemmatized": "find contract in davao",
+    "stopwords_removed_lemmatized": "find contract davao",
+    "shortcuts_expanded": "find contracts in davao"
+  },
+  "l05": {
+    "original": "How many flagged contracts in Iloilo?",
+    "normalized_only": "how many flagged contracts in iloilo",
+    "stopwords_removed": "many flagged contracts iloilo",
+    "porter_stemmed": "how mani flag contract in iloilo",
+    "lemmatized": "how many flag contract in iloilo",
+    "stopwords_removed_lemmatized": "many flag contract iloilo",
+    "shortcuts_expanded": "how many flagged contracts in iloilo"
+  },
+  "l06": {
+    "original": "Tell me about rank 5",
+    "normalized_only": "tell me about rank 5",
+    "stopwords_removed": "tell rank 5",
+    "porter_stemmed": "tell me about rank 5",
+    "lemmatized": "tell me about rank 5",
+    "stopwords_removed_lemmatized": "tell rank 5",
+    "shortcuts_expanded": "tell me about rank 5"
+  },
+  "l07": {
+    "original": "Open contract 1234",
+    "normalized_only": "open contract 1234",
+    "stopwords_removed": "open contract 1234",
+    "porter_stemmed": "open contract 1234",
+    "lemmatized": "open contract 1234",
+    "stopwords_removed_lemmatized": "open contract 1234",
+    "shortcuts_expanded": "open contract 1234"
+  },
+  "l08": {
+    "original": "Search for Department of Public Works",
+    "normalized_only": "search for department of public works",
+    "stopwords_removed": "search department public works",
+    "porter_stemmed": "search for depart of public work",
+    "lemmatized": "search for department of public work",
+    "stopwords_removed_lemmatized": "search department public work",
+    "shortcuts_expanded": "search for department of public works"
+  },
+  "l09": {
+    "original": "#12",
+    "normalized_only": "12",
+    "stopwords_removed": "12",
+    "porter_stemmed": "12",
+    "lemmatized": "12",
+    "stopwords_removed_lemmatized": "12",
+    "shortcuts_expanded": "12"
+  },
+  "l10": {
+    "original": "What are the highest scoring contracts?",
+    "normalized_only": "what are the highest scoring contracts",
+    "stopwords_removed": "highest scoring contracts",
+    "porter_stemmed": "what are the highest score contract",
+    "lemmatized": "what be the high scoring contract",
+    "stopwords_removed_lemmatized": "high scoring contract",
+    "shortcuts_expanded": "what are the highest scoring contracts"
+  },
+  "f01": {
+    "original": "tell me more",
+    "normalized_only": "tell me more",
+    "stopwords_removed": "tell",
+    "porter_stemmed": "tell me more",
+    "lemmatized": "tell me more",
+    "stopwords_removed_lemmatized": "tell",
+    "shortcuts_expanded": "tell me more"
+  },
+  "f02": {
+    "original": "why?",
+    "normalized_only": "why",
+    "stopwords_removed": "",
+    "porter_stemmed": "whi",
+    "lemmatized": "why",
+    "stopwords_removed_lemmatized": "",
+    "shortcuts_expanded": "why"
+  },
+  "f03": {
+    "original": "ano pa",
+    "normalized_only": "ano pa",
+    "stopwords_removed": "ano pa",
+    "porter_stemmed": "ano pa",
+    "lemmatized": "ano pa",
+    "stopwords_removed_lemmatized": "ano pa",
+    "shortcuts_expanded": "ano pa"
+  },
+  "f04": {
+    "original": "the second one",
+    "normalized_only": "the second one",
+    "stopwords_removed": "second one",
+    "porter_stemmed": "the second one",
+    "lemmatized": "the second one",
+    "stopwords_removed_lemmatized": "second one",
+    "shortcuts_expanded": "the second one"
+  },
+  "f05": {
+    "original": "explain the first one",
+    "normalized_only": "explain the first one",
+    "stopwords_removed": "explain first one",
+    "porter_stemmed": "explain the first one",
+    "lemmatized": "explain the first one",
+    "stopwords_removed_lemmatized": "explain first one",
+    "shortcuts_expanded": "explain the first one"
+  },
+  "f06": {
+    "original": "why is this contract flagged",
+    "normalized_only": "why is this contract flagged",
+    "stopwords_removed": "contract flagged",
+    "porter_stemmed": "whi is thi contract flag",
+    "lemmatized": "why be this contract flag",
+    "stopwords_removed_lemmatized": "contract flag",
+    "shortcuts_expanded": "why is this contract flagged"
+  },
+  "f07": {
+    "original": "why is this contract flagged",
+    "normalized_only": "why is this contract flagged",
+    "stopwords_removed": "contract flagged",
+    "porter_stemmed": "whi is thi contract flag",
+    "lemmatized": "why be this contract flag",
+    "stopwords_removed_lemmatized": "contract flag",
+    "shortcuts_expanded": "why is this contract flagged"
+  },
+  "f08": {
+    "original": "tell me more",
+    "normalized_only": "tell me more",
+    "stopwords_removed": "tell",
+    "porter_stemmed": "tell me more",
+    "lemmatized": "tell me more",
+    "stopwords_removed_lemmatized": "tell",
+    "shortcuts_expanded": "tell me more"
+  },
+  "o01": {
+    "original": "What's the weather in Manila today?",
+    "normalized_only": "whats the weather in manila today",
+    "stopwords_removed": "whats weather manila today",
+    "porter_stemmed": "what the weather in manila today",
+    "lemmatized": "whats the weather in manila today",
+    "stopwords_removed_lemmatized": "whats weather manila today",
+    "shortcuts_expanded": "whats the weather in manila today"
+  },
+  "o02": {
+    "original": "Who won the NBA finals?",
+    "normalized_only": "who won the nba finals",
+    "stopwords_removed": "nba finals",
+    "porter_stemmed": "who won the nba final",
+    "lemmatized": "who win the nba final",
+    "stopwords_removed_lemmatized": "nba final",
+    "shortcuts_expanded": "who won the nba finals"
+  },
+  "o03": {
+    "original": "Can you write me a poem?",
+    "normalized_only": "can you write me a poem",
+    "stopwords_removed": "write poem",
+    "porter_stemmed": "can you write me a poem",
+    "lemmatized": "can you write me a poem",
+    "stopwords_removed_lemmatized": "write poem",
+    "shortcuts_expanded": "can you write me a poem"
+  },
+  "o04": {
+    "original": "What is the capital of Japan?",
+    "normalized_only": "what is the capital of japan",
+    "stopwords_removed": "capital japan",
+    "porter_stemmed": "what is the capit of japan",
+    "lemmatized": "what be the capital of japan",
+    "stopwords_removed_lemmatized": "capital japan",
+    "shortcuts_expanded": "what is the capital of japan"
+  },
+  "o05": {
+    "original": "How do I cook adobo?",
+    "normalized_only": "how do i cook adobo",
+    "stopwords_removed": "cook adobo",
+    "porter_stemmed": "how do i cook adobo",
+    "lemmatized": "how do i cook adobo",
+    "stopwords_removed_lemmatized": "cook adobo",
+    "shortcuts_expanded": "how do i cook adobo"
+  },
+  "o06": {
+    "original": "Translate this sentence to English",
+    "normalized_only": "translate this sentence to english",
+    "stopwords_removed": "translate sentence english",
+    "porter_stemmed": "translat thi sentenc to english",
+    "lemmatized": "translate this sentence to english",
+    "stopwords_removed_lemmatized": "translate sentence english",
+    "shortcuts_expanded": "translate this sentence to english"
+  },
+  "o07": {
+    "original": "What time is it?",
+    "normalized_only": "what time is it",
+    "stopwords_removed": "time",
+    "porter_stemmed": "what time is it",
+    "lemmatized": "what time be it",
+    "stopwords_removed_lemmatized": "time",
+    "shortcuts_expanded": "what time is it"
+  },
+  "o08": {
+    "original": "Who is the president of the Philippines?",
+    "normalized_only": "who is the president of the philippines",
+    "stopwords_removed": "president philippines",
+    "porter_stemmed": "who is the presid of the philippin",
+    "lemmatized": "who be the president of the philippine",
+    "stopwords_removed_lemmatized": "president philippine",
+    "shortcuts_expanded": "who is the president of the philippines"
+  },
+  "o09": {
+    "original": "Recommend a good laptop",
+    "normalized_only": "recommend a good laptop",
+    "stopwords_removed": "recommend good laptop",
+    "porter_stemmed": "recommend a good laptop",
+    "lemmatized": "recommend a good laptop",
+    "stopwords_removed_lemmatized": "recommend good laptop",
+    "shortcuts_expanded": "recommend a good laptop"
+  },
+  "o10": {
+    "original": "What is 2 + 2?",
+    "normalized_only": "what is 2 2",
+    "stopwords_removed": "2 2",
+    "porter_stemmed": "what is 2 2",
+    "lemmatized": "what be 2 2",
+    "stopwords_removed_lemmatized": "2 2",
+    "shortcuts_expanded": "what is to to"
+  },
+  "o11": {
+    "original": "Tell me a joke",
+    "normalized_only": "tell me a joke",
+    "stopwords_removed": "tell joke",
+    "porter_stemmed": "tell me a joke",
+    "lemmatized": "tell me a joke",
+    "stopwords_removed_lemmatized": "tell joke",
+    "shortcuts_expanded": "tell me a joke"
+  },
+  "o12": {
+    "original": "Can you help me with my homework?",
+    "normalized_only": "can you help me with my homework",
+    "stopwords_removed": "help homework",
+    "porter_stemmed": "can you help me with my homework",
+    "lemmatized": "can you help me with my homework",
+    "stopwords_removed_lemmatized": "help homework",
+    "shortcuts_expanded": "can you help me with my homework"
+  },
+  "k01": {
+    "original": "What is a flag and how is the score calculated?",
+    "normalized_only": "what is a flag and how is the score calculated",
+    "stopwords_removed": "flag score calculated",
+    "porter_stemmed": "what is a flag and how is the score calcul",
+    "lemmatized": "what be a flag and how be the score calculate",
+    "stopwords_removed_lemmatized": "flag score calculate",
+    "shortcuts_expanded": "what is a flag and how is the score calculated"
+  },
+  "k02": {
+    "original": "Where does the data come from and what are the limits?",
+    "normalized_only": "where does the data come from and what are the limits",
+    "stopwords_removed": "data come limits",
+    "porter_stemmed": "where doe the data come from and what are the limit",
+    "lemmatized": "where do the data come from and what be the limit",
+    "stopwords_removed_lemmatized": "data come limit",
+    "shortcuts_expanded": "where does the data come from and what are the limits"
+  },
+  "k03": {
+    "original": "Explain SHAP and also the model",
+    "normalized_only": "explain shap and also the model",
+    "stopwords_removed": "explain shap also model",
+    "porter_stemmed": "explain shap and also the model",
+    "lemmatized": "explain shap and also the model",
+    "stopwords_removed_lemmatized": "explain shap also model",
+    "shortcuts_expanded": "explain shap and also the model"
+  },
+  "k04": {
+    "original": "What is repeated winner plus contract splitting?",
+    "normalized_only": "what is repeated winner plus contract splitting",
+    "stopwords_removed": "repeated winner plus contract splitting",
+    "porter_stemmed": "what is repeat winner plu contract split",
+    "lemmatized": "what be repeat winner plus contract splitting",
+    "stopwords_removed_lemmatized": "repeat winner plus contract splitting",
+    "shortcuts_expanded": "what is repeated winner plus contract splitting"
+  }
+}

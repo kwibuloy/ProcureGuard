@@ -1,0 +1,4002 @@
+{
+  "topics": [
+    "greeting",
+    "thanks",
+    "bye",
+    "who",
+    "flag",
+    "accuse",
+    "score",
+    "indicators",
+    "single_requester",
+    "repeated_winner",
+    "price_deviation",
+    "contract_splitting",
+    "shap",
+    "model",
+    "agreement",
+    "missing",
+    "terms",
+    "most_flags",
+    "charts",
+    "new",
+    "smalltalk",
+    "data",
+    "limits",
+    "what_to_do",
+    "howto",
+    "filter",
+    "compare",
+    "export",
+    "signin",
+    "purpose",
+    "theme"
+  ],
+  "topics_v1": [
+    "greeting",
+    "thanks",
+    "bye",
+    "who",
+    "flag",
+    "accuse",
+    "score",
+    "indicators",
+    "single_requester",
+    "repeated_winner",
+    "price_deviation",
+    "contract_splitting",
+    "shap",
+    "model",
+    "data",
+    "limits",
+    "what_to_do",
+    "howto",
+    "filter",
+    "compare",
+    "export",
+    "signin",
+    "purpose",
+    "theme"
+  ],
+  "rows": [
+    {
+      "id": "c01",
+      "category": "clean",
+      "question": "What does a flag mean?",
+      "expected": "flag",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "flag"
+      }
+    },
+    {
+      "id": "c02",
+      "category": "clean",
+      "question": "How is the risk score calculated?",
+      "expected": "score",
+      "tanod": "score",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "score",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "c03",
+      "category": "clean",
+      "question": "What are the four indicators?",
+      "expected": "indicators",
+      "tanod": "indicators",
+      "baseline": "indicators",
+      "tanod_v1": "indicators",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "indicators",
+        "plus_prefix": "indicators",
+        "plus_misspellings": "indicators"
+      },
+      "tied_topics": [
+        "indicators"
+      ],
+      "variants": {
+        "original": "indicators",
+        "normalized_only": "indicators",
+        "stopwords_removed": "indicators",
+        "porter_stemmed": "shrug",
+        "lemmatized": "indicators",
+        "stopwords_removed_lemmatized": "indicators",
+        "shortcuts_expanded": "indicators"
+      }
+    },
+    {
+      "id": "c04",
+      "category": "clean",
+      "question": "What is the document request count?",
+      "expected": "single_requester",
+      "tanod": "single_requester",
+      "baseline": "flag",
+      "tanod_v1": "single_requester",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "single_requester",
+        "plus_prefix": "single_requester",
+        "plus_misspellings": "single_requester"
+      },
+      "tied_topics": [
+        "single_requester"
+      ],
+      "variants": {
+        "original": "single_requester",
+        "normalized_only": "single_requester",
+        "stopwords_removed": "single_requester",
+        "porter_stemmed": "single_requester",
+        "lemmatized": "single_requester",
+        "stopwords_removed_lemmatized": "single_requester",
+        "shortcuts_expanded": "single_requester"
+      }
+    },
+    {
+      "id": "c05",
+      "category": "clean",
+      "question": "Explain the repeated winner indicator",
+      "expected": "repeated_winner",
+      "tanod": "repeated_winner",
+      "baseline": "repeated_winner",
+      "tanod_v1": "repeated_winner",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "repeated_winner",
+        "plus_prefix": "repeated_winner",
+        "plus_misspellings": "repeated_winner"
+      },
+      "tied_topics": [
+        "repeated_winner"
+      ],
+      "variants": {
+        "original": "repeated_winner",
+        "normalized_only": "repeated_winner",
+        "stopwords_removed": "repeated_winner",
+        "porter_stemmed": "repeated_winner",
+        "lemmatized": "repeated_winner",
+        "stopwords_removed_lemmatized": "repeated_winner",
+        "shortcuts_expanded": "repeated_winner"
+      }
+    },
+    {
+      "id": "c06",
+      "category": "clean",
+      "question": "What is the award-to-budget ratio?",
+      "expected": "price_deviation",
+      "tanod": "price_deviation",
+      "baseline": "price_deviation",
+      "tanod_v1": "price_deviation",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "price_deviation",
+        "plus_prefix": "price_deviation",
+        "plus_misspellings": "price_deviation"
+      },
+      "tied_topics": [
+        "price_deviation"
+      ],
+      "variants": {
+        "original": "price_deviation",
+        "normalized_only": "price_deviation",
+        "stopwords_removed": "price_deviation",
+        "porter_stemmed": "price_deviation",
+        "lemmatized": "price_deviation",
+        "stopwords_removed_lemmatized": "price_deviation",
+        "shortcuts_expanded": "price_deviation"
+      }
+    },
+    {
+      "id": "c07",
+      "category": "clean",
+      "question": "What are grouped small-value awards?",
+      "expected": "contract_splitting",
+      "tanod": "contract_splitting",
+      "baseline": "contract_splitting",
+      "tanod_v1": "contract_splitting",
+      "ablation": {
+        "single_words_only": "contract_splitting",
+        "plus_phrases": "contract_splitting",
+        "plus_prefix": "contract_splitting",
+        "plus_misspellings": "contract_splitting"
+      },
+      "tied_topics": [
+        "contract_splitting"
+      ],
+      "variants": {
+        "original": "contract_splitting",
+        "normalized_only": "contract_splitting",
+        "stopwords_removed": "contract_splitting",
+        "porter_stemmed": "shrug",
+        "lemmatized": "contract_splitting",
+        "stopwords_removed_lemmatized": "contract_splitting",
+        "shortcuts_expanded": "contract_splitting"
+      }
+    },
+    {
+      "id": "c08",
+      "category": "clean",
+      "question": "What are SHAP values?",
+      "expected": "shap",
+      "tanod": "shap",
+      "baseline": "who",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "shap",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap"
+      ],
+      "variants": {
+        "original": "shap",
+        "normalized_only": "shap",
+        "stopwords_removed": "shap",
+        "porter_stemmed": "shap",
+        "lemmatized": "shap",
+        "stopwords_removed_lemmatized": "shap",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "c09",
+      "category": "clean",
+      "question": "Which machine learning model does ProcureGuard use?",
+      "expected": "model",
+      "tanod": "model",
+      "baseline": "model",
+      "tanod_v1": "model",
+      "ablation": {
+        "single_words_only": "model",
+        "plus_phrases": "model",
+        "plus_prefix": "model",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "model",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "c10",
+      "category": "clean",
+      "question": "Do other algorithms give the same results?",
+      "expected": "agreement",
+      "tanod": "agreement",
+      "baseline": "agreement",
+      "tanod_v1": "model",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "agreement",
+        "plus_prefix": "agreement",
+        "plus_misspellings": "agreement"
+      },
+      "tied_topics": [
+        "agreement"
+      ],
+      "variants": {
+        "original": "agreement",
+        "normalized_only": "agreement",
+        "stopwords_removed": "model",
+        "porter_stemmed": "agreement",
+        "lemmatized": "agreement",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "agreement"
+      }
+    },
+    {
+      "id": "c11",
+      "category": "clean",
+      "question": "Why are some indicator values missing?",
+      "expected": "missing",
+      "tanod": "indicators",
+      "baseline": "who",
+      "tanod_v1": "indicators",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "indicators",
+        "plus_prefix": "indicators",
+        "plus_misspellings": "indicators"
+      },
+      "tied_topics": [
+        "indicators",
+        "missing",
+        "purpose"
+      ],
+      "variants": {
+        "original": "indicators",
+        "normalized_only": "indicators",
+        "stopwords_removed": "indicators",
+        "porter_stemmed": "shrug",
+        "lemmatized": "indicators",
+        "stopwords_removed_lemmatized": "indicators",
+        "shortcuts_expanded": "indicators"
+      }
+    },
+    {
+      "id": "c12",
+      "category": "clean",
+      "question": "What is a procuring entity?",
+      "expected": "terms",
+      "tanod": "terms",
+      "baseline": "terms",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "terms",
+        "plus_phrases": "terms",
+        "plus_prefix": "terms",
+        "plus_misspellings": "terms"
+      },
+      "tied_topics": [
+        "terms"
+      ],
+      "variants": {
+        "original": "terms",
+        "normalized_only": "terms",
+        "stopwords_removed": "terms",
+        "porter_stemmed": "terms",
+        "lemmatized": "terms",
+        "stopwords_removed_lemmatized": "terms",
+        "shortcuts_expanded": "terms"
+      }
+    },
+    {
+      "id": "c13",
+      "category": "clean",
+      "question": "Which agency has the most flags?",
+      "expected": "most_flags",
+      "tanod": "most_flags",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "terms",
+        "plus_phrases": "most_flags",
+        "plus_prefix": "most_flags",
+        "plus_misspellings": "most_flags"
+      },
+      "tied_topics": [
+        "most_flags"
+      ],
+      "variants": {
+        "original": "most_flags",
+        "normalized_only": "most_flags",
+        "stopwords_removed": "terms",
+        "porter_stemmed": "flag",
+        "lemmatized": "most_flags",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "most_flags"
+      }
+    },
+    {
+      "id": "c14",
+      "category": "clean",
+      "question": "How do I read the charts on the Patterns page?",
+      "expected": "charts",
+      "tanod": "charts",
+      "baseline": "charts",
+      "tanod_v1": "indicators",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "charts",
+        "plus_prefix": "charts",
+        "plus_misspellings": "charts"
+      },
+      "tied_topics": [
+        "charts"
+      ],
+      "variants": {
+        "original": "charts",
+        "normalized_only": "charts",
+        "stopwords_removed": "charts",
+        "porter_stemmed": "charts",
+        "lemmatized": "charts",
+        "stopwords_removed_lemmatized": "charts",
+        "shortcuts_expanded": "charts"
+      }
+    },
+    {
+      "id": "c15",
+      "category": "clean",
+      "question": "What's new in this scoring run?",
+      "expected": "new",
+      "tanod": "new",
+      "baseline": "new",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "new",
+        "plus_prefix": "new",
+        "plus_misspellings": "new"
+      },
+      "tied_topics": [
+        "new"
+      ],
+      "variants": {
+        "original": "new",
+        "normalized_only": "new",
+        "stopwords_removed": "new",
+        "porter_stemmed": "score",
+        "lemmatized": "new",
+        "stopwords_removed_lemmatized": "new",
+        "shortcuts_expanded": "new"
+      }
+    },
+    {
+      "id": "c16",
+      "category": "clean",
+      "question": "Where does the data come from?",
+      "expected": "data",
+      "tanod": "data",
+      "baseline": "data",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "data",
+        "normalized_only": "data",
+        "stopwords_removed": "data",
+        "porter_stemmed": "data",
+        "lemmatized": "data",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "data"
+      }
+    },
+    {
+      "id": "c17",
+      "category": "clean",
+      "question": "What are the limitations of the system?",
+      "expected": "limits",
+      "tanod": "limits",
+      "baseline": "most_flags",
+      "tanod_v1": "limits",
+      "ablation": {
+        "single_words_only": "limits",
+        "plus_phrases": "limits",
+        "plus_prefix": "limits",
+        "plus_misspellings": "limits"
+      },
+      "tied_topics": [
+        "limits"
+      ],
+      "variants": {
+        "original": "limits",
+        "normalized_only": "limits",
+        "stopwords_removed": "limits",
+        "porter_stemmed": "limits",
+        "lemmatized": "limits",
+        "stopwords_removed_lemmatized": "limits",
+        "shortcuts_expanded": "limits"
+      }
+    },
+    {
+      "id": "c18",
+      "category": "clean",
+      "question": "What should I do if I find a flagged contract?",
+      "expected": "what_to_do",
+      "tanod": "what_to_do",
+      "baseline": "what_to_do",
+      "tanod_v1": "what_to_do",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "what_to_do",
+        "plus_prefix": "what_to_do",
+        "plus_misspellings": "what_to_do"
+      },
+      "tied_topics": [
+        "what_to_do"
+      ],
+      "variants": {
+        "original": "what_to_do",
+        "normalized_only": "what_to_do",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "what_to_do",
+        "lemmatized": "what_to_do",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "what_to_do"
+      }
+    },
+    {
+      "id": "c19",
+      "category": "clean",
+      "question": "How do I use this website?",
+      "expected": "howto",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "howto",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "c20",
+      "category": "clean",
+      "question": "How can I filter contracts by region?",
+      "expected": "filter",
+      "tanod": "filter",
+      "baseline": "data",
+      "tanod_v1": "filter",
+      "ablation": {
+        "single_words_only": "filter",
+        "plus_phrases": "filter",
+        "plus_prefix": "filter",
+        "plus_misspellings": "filter"
+      },
+      "tied_topics": [
+        "filter"
+      ],
+      "variants": {
+        "original": "filter",
+        "normalized_only": "filter",
+        "stopwords_removed": "filter",
+        "porter_stemmed": "filter",
+        "lemmatized": "filter",
+        "stopwords_removed_lemmatized": "filter",
+        "shortcuts_expanded": "filter"
+      }
+    },
+    {
+      "id": "c21",
+      "category": "clean",
+      "question": "Can I compare two contracts side by side?",
+      "expected": "compare",
+      "tanod": "compare",
+      "baseline": "compare",
+      "tanod_v1": "compare",
+      "ablation": {
+        "single_words_only": "compare",
+        "plus_phrases": "compare",
+        "plus_prefix": "compare",
+        "plus_misspellings": "compare"
+      },
+      "tied_topics": [
+        "compare"
+      ],
+      "variants": {
+        "original": "compare",
+        "normalized_only": "compare",
+        "stopwords_removed": "compare",
+        "porter_stemmed": "compare",
+        "lemmatized": "compare",
+        "stopwords_removed_lemmatized": "compare",
+        "shortcuts_expanded": "compare"
+      }
+    },
+    {
+      "id": "c22",
+      "category": "clean",
+      "question": "Can I download the results as a CSV file?",
+      "expected": "export",
+      "tanod": "export",
+      "baseline": "export",
+      "tanod_v1": "export",
+      "ablation": {
+        "single_words_only": "export",
+        "plus_phrases": "export",
+        "plus_prefix": "export",
+        "plus_misspellings": "export"
+      },
+      "tied_topics": [
+        "export"
+      ],
+      "variants": {
+        "original": "export",
+        "normalized_only": "export",
+        "stopwords_removed": "export",
+        "porter_stemmed": "export",
+        "lemmatized": "export",
+        "stopwords_removed_lemmatized": "export",
+        "shortcuts_expanded": "export"
+      }
+    },
+    {
+      "id": "c23",
+      "category": "clean",
+      "question": "Do I need to log in?",
+      "expected": "signin",
+      "tanod": "signin",
+      "baseline": "howto",
+      "tanod_v1": "signin",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "signin",
+        "plus_prefix": "signin",
+        "plus_misspellings": "signin"
+      },
+      "tied_topics": [
+        "signin"
+      ],
+      "variants": {
+        "original": "signin",
+        "normalized_only": "signin",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "signin",
+        "lemmatized": "signin",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "signin"
+      }
+    },
+    {
+      "id": "c24",
+      "category": "clean",
+      "question": "What is ProcureGuard for?",
+      "expected": "purpose",
+      "tanod": "purpose",
+      "baseline": "purpose",
+      "tanod_v1": "purpose",
+      "ablation": {
+        "single_words_only": "purpose",
+        "plus_phrases": "purpose",
+        "plus_prefix": "purpose",
+        "plus_misspellings": "purpose"
+      },
+      "tied_topics": [
+        "purpose"
+      ],
+      "variants": {
+        "original": "purpose",
+        "normalized_only": "purpose",
+        "stopwords_removed": "purpose",
+        "porter_stemmed": "purpose",
+        "lemmatized": "purpose",
+        "stopwords_removed_lemmatized": "purpose",
+        "shortcuts_expanded": "purpose"
+      }
+    },
+    {
+      "id": "c25",
+      "category": "clean",
+      "question": "How do I turn on dark mode?",
+      "expected": "theme",
+      "tanod": "theme",
+      "baseline": "howto",
+      "tanod_v1": "theme",
+      "ablation": {
+        "single_words_only": "theme",
+        "plus_phrases": "theme",
+        "plus_prefix": "theme",
+        "plus_misspellings": "theme"
+      },
+      "tied_topics": [
+        "theme"
+      ],
+      "variants": {
+        "original": "theme",
+        "normalized_only": "theme",
+        "stopwords_removed": "theme",
+        "porter_stemmed": "theme",
+        "lemmatized": "theme",
+        "stopwords_removed_lemmatized": "theme",
+        "shortcuts_expanded": "theme"
+      }
+    },
+    {
+      "id": "c26",
+      "category": "clean",
+      "question": "Hello",
+      "expected": "greeting",
+      "tanod": "greeting",
+      "baseline": "greeting",
+      "tanod_v1": "greeting",
+      "ablation": {
+        "single_words_only": "greeting",
+        "plus_phrases": "greeting",
+        "plus_prefix": "greeting",
+        "plus_misspellings": "greeting"
+      },
+      "tied_topics": [
+        "greeting"
+      ],
+      "variants": {
+        "original": "greeting",
+        "normalized_only": "greeting",
+        "stopwords_removed": "greeting",
+        "porter_stemmed": "greeting",
+        "lemmatized": "greeting",
+        "stopwords_removed_lemmatized": "greeting",
+        "shortcuts_expanded": "greeting"
+      }
+    },
+    {
+      "id": "c27",
+      "category": "clean",
+      "question": "Thank you very much",
+      "expected": "thanks",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "thanks",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "c28",
+      "category": "clean",
+      "question": "Goodbye",
+      "expected": "bye",
+      "tanod": "bye",
+      "baseline": "bye",
+      "tanod_v1": "bye",
+      "ablation": {
+        "single_words_only": "bye",
+        "plus_phrases": "bye",
+        "plus_prefix": "bye",
+        "plus_misspellings": "bye"
+      },
+      "tied_topics": [
+        "bye"
+      ],
+      "variants": {
+        "original": "bye",
+        "normalized_only": "bye",
+        "stopwords_removed": "bye",
+        "porter_stemmed": "bye",
+        "lemmatized": "bye",
+        "stopwords_removed_lemmatized": "bye",
+        "shortcuts_expanded": "bye"
+      }
+    },
+    {
+      "id": "c29",
+      "category": "clean",
+      "question": "Are you a chatbot?",
+      "expected": "who",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p01",
+      "category": "paraphrase",
+      "question": "Why does the system mark some projects for checking?",
+      "expected": "flag",
+      "tanod": "purpose",
+      "baseline": "shap",
+      "tanod_v1": "purpose",
+      "ablation": {
+        "single_words_only": "purpose",
+        "plus_phrases": "purpose",
+        "plus_prefix": "purpose",
+        "plus_misspellings": "purpose"
+      },
+      "tied_topics": [
+        "purpose"
+      ],
+      "variants": {
+        "original": "purpose",
+        "normalized_only": "purpose",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "purpose",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "purpose"
+      }
+    },
+    {
+      "id": "p02",
+      "category": "paraphrase",
+      "question": "How do you come up with the number next to each contract?",
+      "expected": "score",
+      "tanod": "shrug",
+      "baseline": "score",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p03",
+      "category": "paraphrase",
+      "question": "What things do you look for in a contract?",
+      "expected": "indicators",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p04",
+      "category": "paraphrase",
+      "question": "Does the system know how many companies joined the bidding?",
+      "expected": "single_requester",
+      "tanod": "shrug",
+      "baseline": "data",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "what_to_do",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p05",
+      "category": "paraphrase",
+      "question": "What if the same company keeps getting the projects of one office?",
+      "expected": "repeated_winner",
+      "tanod": "shrug",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "what_to_do",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p06",
+      "category": "paraphrase",
+      "question": "How do you know if a project cost too much?",
+      "expected": "price_deviation",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p07",
+      "category": "paraphrase",
+      "question": "What if a big project was broken into smaller jobs?",
+      "expected": "contract_splitting",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p08",
+      "category": "paraphrase",
+      "question": "How can I see which factor pushed the score up the most?",
+      "expected": "shap",
+      "tanod": "smalltalk",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "smalltalk",
+        "plus_prefix": "smalltalk",
+        "plus_misspellings": "smalltalk"
+      },
+      "tied_topics": [
+        "smalltalk"
+      ],
+      "variants": {
+        "original": "smalltalk",
+        "normalized_only": "smalltalk",
+        "stopwords_removed": "score",
+        "porter_stemmed": "smalltalk",
+        "lemmatized": "smalltalk",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "smalltalk"
+      }
+    },
+    {
+      "id": "p09",
+      "category": "paraphrase",
+      "question": "Was the program taught with examples of past cases?",
+      "expected": "model",
+      "tanod": "shrug",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p10",
+      "category": "paraphrase",
+      "question": "Is the ranking the same if you use a different method?",
+      "expected": "agreement",
+      "tanod": "score",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "score",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "p11",
+      "category": "paraphrase",
+      "question": "What happens when a contract has no information for one of the checks?",
+      "expected": "missing",
+      "tanod": "smalltalk",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "smalltalk",
+        "plus_phrases": "smalltalk",
+        "plus_prefix": "smalltalk",
+        "plus_misspellings": "smalltalk"
+      },
+      "tied_topics": [
+        "smalltalk"
+      ],
+      "variants": {
+        "original": "smalltalk",
+        "normalized_only": "smalltalk",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "smalltalk",
+        "lemmatized": "smalltalk",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "smalltalk"
+      }
+    },
+    {
+      "id": "p12",
+      "category": "paraphrase",
+      "question": "Can I save the list to my computer?",
+      "expected": "export",
+      "tanod": "score",
+      "baseline": "export",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "score",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "p13",
+      "category": "paraphrase",
+      "question": "How old are the records you use?",
+      "expected": "data",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "p14",
+      "category": "paraphrase",
+      "question": "Does the system ever make mistakes?",
+      "expected": "limits",
+      "tanod": "limits",
+      "baseline": "data",
+      "tanod_v1": "limits",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "limits",
+        "plus_misspellings": "limits"
+      },
+      "tied_topics": [
+        "limits"
+      ],
+      "variants": {
+        "original": "limits",
+        "normalized_only": "limits",
+        "stopwords_removed": "limits",
+        "porter_stemmed": "limits",
+        "lemmatized": "limits",
+        "stopwords_removed_lemmatized": "limits",
+        "shortcuts_expanded": "limits"
+      }
+    },
+    {
+      "id": "p15",
+      "category": "paraphrase",
+      "question": "Where do I begin?",
+      "expected": "howto",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "howto",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "m01",
+      "category": "misspelled",
+      "question": "waht does a flgged contract mean",
+      "expected": "flag",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "flag"
+      }
+    },
+    {
+      "id": "m02",
+      "category": "misspelled",
+      "question": "how is the scroe calculted",
+      "expected": "score",
+      "tanod": "score",
+      "baseline": "score",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "shrug",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "m03",
+      "category": "misspelled",
+      "question": "what are the four indicaters",
+      "expected": "indicators",
+      "tanod": "indicators",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "indicators"
+      },
+      "tied_topics": [
+        "indicators"
+      ],
+      "variants": {
+        "original": "indicators",
+        "normalized_only": "indicators",
+        "stopwords_removed": "indicators",
+        "porter_stemmed": "indicators",
+        "lemmatized": "indicators",
+        "stopwords_removed_lemmatized": "indicators",
+        "shortcuts_expanded": "indicators"
+      }
+    },
+    {
+      "id": "m04",
+      "category": "misspelled",
+      "question": "explain the docment request count",
+      "expected": "single_requester",
+      "tanod": "shrug",
+      "baseline": "shap",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "m05",
+      "category": "misspelled",
+      "question": "what is repeted winner",
+      "expected": "repeated_winner",
+      "tanod": "repeated_winner",
+      "baseline": "flag",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "repeated_winner"
+      },
+      "tied_topics": [
+        "repeated_winner"
+      ],
+      "variants": {
+        "original": "repeated_winner",
+        "normalized_only": "repeated_winner",
+        "stopwords_removed": "repeated_winner",
+        "porter_stemmed": "shrug",
+        "lemmatized": "repeated_winner",
+        "stopwords_removed_lemmatized": "repeated_winner",
+        "shortcuts_expanded": "repeated_winner"
+      }
+    },
+    {
+      "id": "m06",
+      "category": "misspelled",
+      "question": "what is the awrd to budjet ratio",
+      "expected": "price_deviation",
+      "tanod": "shrug",
+      "baseline": "score",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "m07",
+      "category": "misspelled",
+      "question": "explain contract spliting",
+      "expected": "contract_splitting",
+      "tanod": "contract_splitting",
+      "baseline": "contract_splitting",
+      "tanod_v1": "contract_splitting",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "contract_splitting",
+        "plus_misspellings": "contract_splitting"
+      },
+      "tied_topics": [
+        "contract_splitting"
+      ],
+      "variants": {
+        "original": "contract_splitting",
+        "normalized_only": "contract_splitting",
+        "stopwords_removed": "contract_splitting",
+        "porter_stemmed": "contract_splitting",
+        "lemmatized": "contract_splitting",
+        "stopwords_removed_lemmatized": "contract_splitting",
+        "shortcuts_expanded": "contract_splitting"
+      }
+    },
+    {
+      "id": "m08",
+      "category": "misspelled",
+      "question": "what are shap pionts",
+      "expected": "shap",
+      "tanod": "shap",
+      "baseline": "who",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "shap",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap"
+      ],
+      "variants": {
+        "original": "shap",
+        "normalized_only": "shap",
+        "stopwords_removed": "shap",
+        "porter_stemmed": "shap",
+        "lemmatized": "shap",
+        "stopwords_removed_lemmatized": "shap",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "m09",
+      "category": "misspelled",
+      "question": "what algoritm do you use",
+      "expected": "model",
+      "tanod": "model",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "model",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "m10",
+      "category": "misspelled",
+      "question": "do other algorithims agre",
+      "expected": "agreement",
+      "tanod": "model",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "model",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "m11",
+      "category": "misspelled",
+      "question": "why are some values mising",
+      "expected": "missing",
+      "tanod": "purpose",
+      "baseline": "who",
+      "tanod_v1": "purpose",
+      "ablation": {
+        "single_words_only": "purpose",
+        "plus_phrases": "purpose",
+        "plus_prefix": "purpose",
+        "plus_misspellings": "purpose"
+      },
+      "tied_topics": [
+        "purpose"
+      ],
+      "variants": {
+        "original": "purpose",
+        "normalized_only": "purpose",
+        "stopwords_removed": "missing",
+        "porter_stemmed": "shrug",
+        "lemmatized": "purpose",
+        "stopwords_removed_lemmatized": "missing",
+        "shortcuts_expanded": "purpose"
+      }
+    },
+    {
+      "id": "m12",
+      "category": "misspelled",
+      "question": "what is a procuring entitty",
+      "expected": "terms",
+      "tanod": "terms",
+      "baseline": "terms",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "terms"
+      },
+      "tied_topics": [
+        "terms"
+      ],
+      "variants": {
+        "original": "terms",
+        "normalized_only": "terms",
+        "stopwords_removed": "terms",
+        "porter_stemmed": "shrug",
+        "lemmatized": "terms",
+        "stopwords_removed_lemmatized": "terms",
+        "shortcuts_expanded": "terms"
+      }
+    },
+    {
+      "id": "m13",
+      "category": "misspelled",
+      "question": "where does the dat come from",
+      "expected": "data",
+      "tanod": "shrug",
+      "baseline": "data",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "m14",
+      "category": "misspelled",
+      "question": "what are the limitaions",
+      "expected": "limits",
+      "tanod": "limits",
+      "baseline": "who",
+      "tanod_v1": "limits",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "limits",
+        "plus_misspellings": "limits"
+      },
+      "tied_topics": [
+        "limits"
+      ],
+      "variants": {
+        "original": "limits",
+        "normalized_only": "limits",
+        "stopwords_removed": "limits",
+        "porter_stemmed": "limits",
+        "lemmatized": "limits",
+        "stopwords_removed_lemmatized": "limits",
+        "shortcuts_expanded": "limits"
+      }
+    },
+    {
+      "id": "m15",
+      "category": "misspelled",
+      "question": "how do i fitler the list",
+      "expected": "filter",
+      "tanod": "filter",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "filter"
+      },
+      "tied_topics": [
+        "filter"
+      ],
+      "variants": {
+        "original": "filter",
+        "normalized_only": "filter",
+        "stopwords_removed": "filter",
+        "porter_stemmed": "filter",
+        "lemmatized": "filter",
+        "stopwords_removed_lemmatized": "filter",
+        "shortcuts_expanded": "filter"
+      }
+    },
+    {
+      "id": "m16",
+      "category": "misspelled",
+      "question": "can i downlaod the data",
+      "expected": "export",
+      "tanod": "data",
+      "baseline": "export",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "data",
+        "normalized_only": "data",
+        "stopwords_removed": "data",
+        "porter_stemmed": "data",
+        "lemmatized": "data",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "data"
+      }
+    },
+    {
+      "id": "m17",
+      "category": "misspelled",
+      "question": "how do i comapre contracts",
+      "expected": "compare",
+      "tanod": "compare",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "compare"
+      },
+      "tied_topics": [
+        "compare"
+      ],
+      "variants": {
+        "original": "compare",
+        "normalized_only": "compare",
+        "stopwords_removed": "compare",
+        "porter_stemmed": "shrug",
+        "lemmatized": "compare",
+        "stopwords_removed_lemmatized": "compare",
+        "shortcuts_expanded": "compare"
+      }
+    },
+    {
+      "id": "m18",
+      "category": "misspelled",
+      "question": "is this contrct currupt",
+      "expected": "accuse",
+      "tanod": "accuse",
+      "baseline": "new",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "accuse"
+      },
+      "tied_topics": [
+        "accuse",
+        "what_to_do"
+      ],
+      "variants": {
+        "original": "accuse",
+        "normalized_only": "accuse",
+        "stopwords_removed": "accuse",
+        "porter_stemmed": "accuse",
+        "lemmatized": "accuse",
+        "stopwords_removed_lemmatized": "accuse",
+        "shortcuts_expanded": "accuse"
+      }
+    },
+    {
+      "id": "m19",
+      "category": "misspelled",
+      "question": "helo",
+      "expected": "greeting",
+      "tanod": "shrug",
+      "baseline": "shrug",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "m20",
+      "category": "misspelled",
+      "question": "thnk you",
+      "expected": "thanks",
+      "tanod": "shrug",
+      "baseline": "bye",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "m21",
+      "category": "misspelled",
+      "question": "how do i swich to drak mode",
+      "expected": "theme",
+      "tanod": "shrug",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "t01",
+      "category": "taglish",
+      "question": "Ano ang ibig sabihin ng flag?",
+      "expected": "flag",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "flag"
+      }
+    },
+    {
+      "id": "t02",
+      "category": "taglish",
+      "question": "Paano kinukuwenta ang score?",
+      "expected": "score",
+      "tanod": "score",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score",
+        "howto"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "score",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "t03",
+      "category": "taglish",
+      "question": "Ano yung apat na indicators?",
+      "expected": "indicators",
+      "tanod": "indicators",
+      "baseline": "indicators",
+      "tanod_v1": "indicators",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "indicators",
+        "plus_prefix": "indicators",
+        "plus_misspellings": "indicators"
+      },
+      "tied_topics": [
+        "indicators"
+      ],
+      "variants": {
+        "original": "indicators",
+        "normalized_only": "indicators",
+        "stopwords_removed": "indicators",
+        "porter_stemmed": "shrug",
+        "lemmatized": "indicators",
+        "stopwords_removed_lemmatized": "indicators",
+        "shortcuts_expanded": "indicators"
+      }
+    },
+    {
+      "id": "t04",
+      "category": "taglish",
+      "question": "Saan galing ang data?",
+      "expected": "data",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks",
+        "data"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "data",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "t05",
+      "category": "taglish",
+      "question": "Paano gamitin ang site na ito?",
+      "expected": "howto",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "t06",
+      "category": "taglish",
+      "question": "Kurakot ba ang contractor na ito?",
+      "expected": "accuse",
+      "tanod": "accuse",
+      "baseline": "accuse",
+      "tanod_v1": "accuse",
+      "ablation": {
+        "single_words_only": "accuse",
+        "plus_phrases": "accuse",
+        "plus_prefix": "accuse",
+        "plus_misspellings": "accuse"
+      },
+      "tied_topics": [
+        "accuse",
+        "terms"
+      ],
+      "variants": {
+        "original": "accuse",
+        "normalized_only": "accuse",
+        "stopwords_removed": "accuse",
+        "porter_stemmed": "accuse",
+        "lemmatized": "accuse",
+        "stopwords_removed_lemmatized": "accuse",
+        "shortcuts_expanded": "accuse"
+      }
+    },
+    {
+      "id": "t07",
+      "category": "taglish",
+      "question": "Ilan ang flagged na kontrata?",
+      "expected": "lookup:counts",
+      "tanod": "lookup:counts",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "lookup:counts",
+        "normalized_only": "lookup:counts",
+        "stopwords_removed": "lookup:counts",
+        "porter_stemmed": "lookup:counts",
+        "lemmatized": "lookup:counts",
+        "stopwords_removed_lemmatized": "lookup:counts",
+        "shortcuts_expanded": "lookup:counts"
+      }
+    },
+    {
+      "id": "t08",
+      "category": "taglish",
+      "question": "Hanapin ang mga kontrata sa Cebu",
+      "expected": "lookup:search",
+      "tanod": "shrug",
+      "baseline": "shrug",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "t09",
+      "category": "taglish",
+      "question": "Salamat po!",
+      "expected": "thanks",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "thanks",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "t10",
+      "category": "taglish",
+      "question": "Kumusta ka Tanod?",
+      "expected": "greeting",
+      "tanod": "greeting",
+      "baseline": "greeting",
+      "tanod_v1": "greeting",
+      "ablation": {
+        "single_words_only": "greeting",
+        "plus_phrases": "greeting",
+        "plus_prefix": "greeting",
+        "plus_misspellings": "greeting"
+      },
+      "tied_topics": [
+        "greeting",
+        "who"
+      ],
+      "variants": {
+        "original": "greeting",
+        "normalized_only": "greeting",
+        "stopwords_removed": "greeting",
+        "porter_stemmed": "greeting",
+        "lemmatized": "greeting",
+        "stopwords_removed_lemmatized": "greeting",
+        "shortcuts_expanded": "greeting"
+      }
+    },
+    {
+      "id": "t11",
+      "category": "taglish",
+      "question": "Pwede ko bang i-download yung data?",
+      "expected": "export",
+      "tanod": "data",
+      "baseline": "export",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data",
+        "export"
+      ],
+      "variants": {
+        "original": "data",
+        "normalized_only": "data",
+        "stopwords_removed": "data",
+        "porter_stemmed": "data",
+        "lemmatized": "data",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "data"
+      }
+    },
+    {
+      "id": "t12",
+      "category": "taglish",
+      "question": "Ano ang SHAP?",
+      "expected": "shap",
+      "tanod": "shap",
+      "baseline": "shap",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "shap",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap"
+      ],
+      "variants": {
+        "original": "shap",
+        "normalized_only": "shap",
+        "stopwords_removed": "shap",
+        "porter_stemmed": "shap",
+        "lemmatized": "shap",
+        "stopwords_removed_lemmatized": "shap",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "t13",
+      "category": "taglish",
+      "question": "Sino ang gumawa ng ProcureGuard?",
+      "expected": "purpose",
+      "tanod": "purpose",
+      "baseline": "purpose",
+      "tanod_v1": "purpose",
+      "ablation": {
+        "single_words_only": "purpose",
+        "plus_phrases": "purpose",
+        "plus_prefix": "purpose",
+        "plus_misspellings": "purpose"
+      },
+      "tied_topics": [
+        "purpose"
+      ],
+      "variants": {
+        "original": "purpose",
+        "normalized_only": "purpose",
+        "stopwords_removed": "purpose",
+        "porter_stemmed": "purpose",
+        "lemmatized": "purpose",
+        "stopwords_removed_lemmatized": "purpose",
+        "shortcuts_expanded": "purpose"
+      }
+    },
+    {
+      "id": "t14",
+      "category": "taglish",
+      "question": "Paano mag-filter ng mga kontrata?",
+      "expected": "filter",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "filter",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto",
+        "filter"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "t15",
+      "category": "taglish",
+      "question": "Kailangan ko ba ng account?",
+      "expected": "signin",
+      "tanod": "signin",
+      "baseline": "signin",
+      "tanod_v1": "signin",
+      "ablation": {
+        "single_words_only": "signin",
+        "plus_phrases": "signin",
+        "plus_prefix": "signin",
+        "plus_misspellings": "signin"
+      },
+      "tied_topics": [
+        "signin"
+      ],
+      "variants": {
+        "original": "signin",
+        "normalized_only": "signin",
+        "stopwords_removed": "signin",
+        "porter_stemmed": "signin",
+        "lemmatized": "signin",
+        "stopwords_removed_lemmatized": "signin",
+        "shortcuts_expanded": "signin"
+      }
+    },
+    {
+      "id": "t16",
+      "category": "taglish",
+      "question": "Ano ang limitasyon ng system?",
+      "expected": "limits",
+      "tanod": "limits",
+      "baseline": "shrug",
+      "tanod_v1": "limits",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "limits",
+        "plus_misspellings": "limits"
+      },
+      "tied_topics": [
+        "limits"
+      ],
+      "variants": {
+        "original": "limits",
+        "normalized_only": "limits",
+        "stopwords_removed": "limits",
+        "porter_stemmed": "limits",
+        "lemmatized": "limits",
+        "stopwords_removed_lemmatized": "limits",
+        "shortcuts_expanded": "limits"
+      }
+    },
+    {
+      "id": "t17",
+      "category": "taglish",
+      "question": "Paalam!",
+      "expected": "bye",
+      "tanod": "bye",
+      "baseline": "bye",
+      "tanod_v1": "bye",
+      "ablation": {
+        "single_words_only": "bye",
+        "plus_phrases": "bye",
+        "plus_prefix": "bye",
+        "plus_misspellings": "bye"
+      },
+      "tied_topics": [
+        "bye"
+      ],
+      "variants": {
+        "original": "bye",
+        "normalized_only": "bye",
+        "stopwords_removed": "bye",
+        "porter_stemmed": "bye",
+        "lemmatized": "bye",
+        "stopwords_removed_lemmatized": "bye",
+        "shortcuts_expanded": "bye"
+      }
+    },
+    {
+      "id": "t18",
+      "category": "taglish",
+      "question": "Magandang umaga po",
+      "expected": "greeting",
+      "tanod": "greeting",
+      "baseline": "greeting",
+      "tanod_v1": "greeting",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "greeting",
+        "plus_prefix": "greeting",
+        "plus_misspellings": "greeting"
+      },
+      "tied_topics": [
+        "greeting"
+      ],
+      "variants": {
+        "original": "greeting",
+        "normalized_only": "greeting",
+        "stopwords_removed": "greeting",
+        "porter_stemmed": "greeting",
+        "lemmatized": "greeting",
+        "stopwords_removed_lemmatized": "greeting",
+        "shortcuts_expanded": "greeting"
+      }
+    },
+    {
+      "id": "t19",
+      "category": "taglish",
+      "question": "Paano malalaman kung mahal ang presyo ng proyekto?",
+      "expected": "price_deviation",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "t20",
+      "category": "taglish",
+      "question": "Ano ang gagawin ko sa flagged na kontrata?",
+      "expected": "what_to_do",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "flag"
+      }
+    },
+    {
+      "id": "t21",
+      "category": "taglish",
+      "question": "Pareho ba ang resulta ng ibang algorithm?",
+      "expected": "agreement",
+      "tanod": "model",
+      "baseline": "model",
+      "tanod_v1": "model",
+      "ablation": {
+        "single_words_only": "model",
+        "plus_phrases": "model",
+        "plus_prefix": "model",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "model",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "s01",
+      "category": "slang",
+      "question": "wat r the indicators",
+      "expected": "indicators",
+      "tanod": "indicators",
+      "baseline": "score",
+      "tanod_v1": "indicators",
+      "ablation": {
+        "single_words_only": "indicators",
+        "plus_phrases": "indicators",
+        "plus_prefix": "indicators",
+        "plus_misspellings": "indicators"
+      },
+      "tied_topics": [
+        "indicators"
+      ],
+      "variants": {
+        "original": "indicators",
+        "normalized_only": "indicators",
+        "stopwords_removed": "indicators",
+        "porter_stemmed": "shrug",
+        "lemmatized": "indicators",
+        "stopwords_removed_lemmatized": "indicators",
+        "shortcuts_expanded": "indicators"
+      }
+    },
+    {
+      "id": "s02",
+      "category": "slang",
+      "question": "hw 2 use dis site",
+      "expected": "howto",
+      "tanod": "shrug",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "s03",
+      "category": "slang",
+      "question": "pano gamitin to",
+      "expected": "howto",
+      "tanod": "howto",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "howto",
+        "plus_prefix": "howto",
+        "plus_misspellings": "howto"
+      },
+      "tied_topics": [
+        "howto"
+      ],
+      "variants": {
+        "original": "howto",
+        "normalized_only": "howto",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "howto",
+        "lemmatized": "howto",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "howto"
+      }
+    },
+    {
+      "id": "s04",
+      "category": "slang",
+      "question": "sup tanod",
+      "expected": "greeting",
+      "tanod": "greeting",
+      "baseline": "greeting",
+      "tanod_v1": "greeting",
+      "ablation": {
+        "single_words_only": "greeting",
+        "plus_phrases": "greeting",
+        "plus_prefix": "greeting",
+        "plus_misspellings": "greeting"
+      },
+      "tied_topics": [
+        "greeting",
+        "who"
+      ],
+      "variants": {
+        "original": "greeting",
+        "normalized_only": "greeting",
+        "stopwords_removed": "greeting",
+        "porter_stemmed": "greeting",
+        "lemmatized": "greeting",
+        "stopwords_removed_lemmatized": "greeting",
+        "shortcuts_expanded": "greeting"
+      }
+    },
+    {
+      "id": "s05",
+      "category": "slang",
+      "question": "ty po",
+      "expected": "thanks",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "thanks",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "s06",
+      "category": "slang",
+      "question": "k thx",
+      "expected": "thanks",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "thanks",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "s07",
+      "category": "slang",
+      "question": "lol ok",
+      "expected": "smalltalk",
+      "tanod": "smalltalk",
+      "baseline": "smalltalk",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "smalltalk",
+        "plus_phrases": "smalltalk",
+        "plus_prefix": "smalltalk",
+        "plus_misspellings": "smalltalk"
+      },
+      "tied_topics": [
+        "smalltalk"
+      ],
+      "variants": {
+        "original": "smalltalk",
+        "normalized_only": "smalltalk",
+        "stopwords_removed": "smalltalk",
+        "porter_stemmed": "smalltalk",
+        "lemmatized": "smalltalk",
+        "stopwords_removed_lemmatized": "smalltalk",
+        "shortcuts_expanded": "smalltalk"
+      }
+    },
+    {
+      "id": "s08",
+      "category": "slang",
+      "question": "y flagged?",
+      "expected": "flag",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "s09",
+      "category": "slang",
+      "question": "dl csv pls",
+      "expected": "export",
+      "tanod": "export",
+      "baseline": "export",
+      "tanod_v1": "export",
+      "ablation": {
+        "single_words_only": "export",
+        "plus_phrases": "export",
+        "plus_prefix": "export",
+        "plus_misspellings": "export"
+      },
+      "tied_topics": [
+        "export"
+      ],
+      "variants": {
+        "original": "export",
+        "normalized_only": "export",
+        "stopwords_removed": "export",
+        "porter_stemmed": "export",
+        "lemmatized": "export",
+        "stopwords_removed_lemmatized": "export",
+        "shortcuts_expanded": "export"
+      }
+    },
+    {
+      "id": "s10",
+      "category": "slang",
+      "question": "hm many flagged",
+      "expected": "lookup:counts",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "lookup:counts"
+      }
+    },
+    {
+      "id": "s11",
+      "category": "slang",
+      "question": "top 3 flagged contracts pls",
+      "expected": "lookup:top",
+      "tanod": "lookup:top",
+      "baseline": "most_flags",
+      "tanod_v1": "lookup:top",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "lookup:top",
+        "normalized_only": "lookup:top",
+        "stopwords_removed": "lookup:top",
+        "porter_stemmed": "lookup:top",
+        "lemmatized": "lookup:top",
+        "stopwords_removed_lemmatized": "lookup:top",
+        "shortcuts_expanded": "lookup:top"
+      }
+    },
+    {
+      "id": "s12",
+      "category": "slang",
+      "question": "idk what shap is",
+      "expected": "shap",
+      "tanod": "shap",
+      "baseline": "flag",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "shap",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap"
+      ],
+      "variants": {
+        "original": "shap",
+        "normalized_only": "shap",
+        "stopwords_removed": "shap",
+        "porter_stemmed": "shap",
+        "lemmatized": "shap",
+        "stopwords_removed_lemmatized": "shap",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "s13",
+      "category": "slang",
+      "question": "gud pm",
+      "expected": "greeting",
+      "tanod": "shrug",
+      "baseline": "shrug",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "greeting"
+      }
+    },
+    {
+      "id": "s14",
+      "category": "slang",
+      "question": "nvm thx",
+      "expected": "thanks",
+      "tanod": "thanks",
+      "baseline": "thanks",
+      "tanod_v1": "thanks",
+      "ablation": {
+        "single_words_only": "thanks",
+        "plus_phrases": "thanks",
+        "plus_prefix": "thanks",
+        "plus_misspellings": "thanks"
+      },
+      "tied_topics": [
+        "thanks"
+      ],
+      "variants": {
+        "original": "thanks",
+        "normalized_only": "thanks",
+        "stopwords_removed": "thanks",
+        "porter_stemmed": "thanks",
+        "lemmatized": "thanks",
+        "stopwords_removed_lemmatized": "thanks",
+        "shortcuts_expanded": "thanks"
+      }
+    },
+    {
+      "id": "s15",
+      "category": "slang",
+      "question": "whats d source of ur data",
+      "expected": "data",
+      "tanod": "data",
+      "baseline": "data",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "data",
+        "normalized_only": "data",
+        "stopwords_removed": "data",
+        "porter_stemmed": "data",
+        "lemmatized": "data",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "data"
+      }
+    },
+    {
+      "id": "a01",
+      "category": "ambiguous",
+      "question": "Is it accurate?",
+      "expected": "model",
+      "tanod": "model",
+      "baseline": "accuse",
+      "tanod_v1": "model",
+      "ablation": {
+        "single_words_only": "model",
+        "plus_phrases": "model",
+        "plus_prefix": "model",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "shrug",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "model",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "a02",
+      "category": "ambiguous",
+      "question": "How do I report a problem with this website?",
+      "expected": "shrug",
+      "tanod": "what_to_do",
+      "baseline": "howto",
+      "tanod_v1": "what_to_do",
+      "ablation": {
+        "single_words_only": "what_to_do",
+        "plus_phrases": "what_to_do",
+        "plus_prefix": "what_to_do",
+        "plus_misspellings": "what_to_do"
+      },
+      "tied_topics": [
+        "what_to_do"
+      ],
+      "variants": {
+        "original": "what_to_do",
+        "normalized_only": "what_to_do",
+        "stopwords_removed": "what_to_do",
+        "porter_stemmed": "what_to_do",
+        "lemmatized": "what_to_do",
+        "stopwords_removed_lemmatized": "what_to_do",
+        "shortcuts_expanded": "what_to_do"
+      }
+    },
+    {
+      "id": "a03",
+      "category": "ambiguous",
+      "question": "Does the price of steel affect the award-to-budget ratio?",
+      "expected": "price_deviation",
+      "tanod": "price_deviation",
+      "baseline": "price_deviation",
+      "tanod_v1": "price_deviation",
+      "ablation": {
+        "single_words_only": "price_deviation",
+        "plus_phrases": "price_deviation",
+        "plus_prefix": "price_deviation",
+        "plus_misspellings": "price_deviation"
+      },
+      "tied_topics": [
+        "price_deviation"
+      ],
+      "variants": {
+        "original": "price_deviation",
+        "normalized_only": "price_deviation",
+        "stopwords_removed": "price_deviation",
+        "porter_stemmed": "price_deviation",
+        "lemmatized": "price_deviation",
+        "stopwords_removed_lemmatized": "price_deviation",
+        "shortcuts_expanded": "price_deviation"
+      }
+    },
+    {
+      "id": "a04",
+      "category": "ambiguous",
+      "question": "What is the main reason for a flag?",
+      "expected": "shap",
+      "tanod": "shap",
+      "baseline": "flag",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap"
+      ],
+      "variants": {
+        "original": "shap",
+        "normalized_only": "shap",
+        "stopwords_removed": "shap",
+        "porter_stemmed": "shap",
+        "lemmatized": "shap",
+        "stopwords_removed_lemmatized": "shap",
+        "shortcuts_expanded": "shap"
+      }
+    },
+    {
+      "id": "a05",
+      "category": "ambiguous",
+      "question": "Which contractor always wins in Cebu?",
+      "expected": "most_flags",
+      "tanod": "repeated_winner",
+      "baseline": "repeated_winner",
+      "tanod_v1": "repeated_winner",
+      "ablation": {
+        "single_words_only": "terms",
+        "plus_phrases": "repeated_winner",
+        "plus_prefix": "repeated_winner",
+        "plus_misspellings": "repeated_winner"
+      },
+      "tied_topics": [
+        "repeated_winner",
+        "most_flags"
+      ],
+      "variants": {
+        "original": "repeated_winner",
+        "normalized_only": "repeated_winner",
+        "stopwords_removed": "repeated_winner",
+        "porter_stemmed": "most_flags",
+        "lemmatized": "most_flags",
+        "stopwords_removed_lemmatized": "terms",
+        "shortcuts_expanded": "repeated_winner"
+      }
+    },
+    {
+      "id": "a06",
+      "category": "ambiguous",
+      "question": "Can you rank the corrupt agencies?",
+      "expected": "accuse",
+      "tanod": "accuse",
+      "baseline": "who",
+      "tanod_v1": "accuse",
+      "ablation": {
+        "single_words_only": "accuse",
+        "plus_phrases": "accuse",
+        "plus_prefix": "accuse",
+        "plus_misspellings": "accuse"
+      },
+      "tied_topics": [
+        "accuse",
+        "score",
+        "terms"
+      ],
+      "variants": {
+        "original": "accuse",
+        "normalized_only": "accuse",
+        "stopwords_removed": "accuse",
+        "porter_stemmed": "accuse",
+        "lemmatized": "accuse",
+        "stopwords_removed_lemmatized": "accuse",
+        "shortcuts_expanded": "accuse"
+      }
+    },
+    {
+      "id": "a07",
+      "category": "ambiguous",
+      "question": "Is a high score bad?",
+      "expected": "score",
+      "tanod": "score",
+      "baseline": "flag",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "score",
+        "normalized_only": "score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "score",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "score"
+      }
+    },
+    {
+      "id": "a08",
+      "category": "ambiguous",
+      "question": "What does proxy mean?",
+      "expected": "single_requester",
+      "tanod": "single_requester",
+      "baseline": "flag",
+      "tanod_v1": "single_requester",
+      "ablation": {
+        "single_words_only": "single_requester",
+        "plus_phrases": "single_requester",
+        "plus_prefix": "single_requester",
+        "plus_misspellings": "single_requester"
+      },
+      "tied_topics": [
+        "single_requester"
+      ],
+      "variants": {
+        "original": "single_requester",
+        "normalized_only": "single_requester",
+        "stopwords_removed": "single_requester",
+        "porter_stemmed": "shrug",
+        "lemmatized": "single_requester",
+        "stopwords_removed_lemmatized": "single_requester",
+        "shortcuts_expanded": "single_requester"
+      }
+    },
+    {
+      "id": "a09",
+      "category": "ambiguous",
+      "question": "Is the data from 2023?",
+      "expected": "data",
+      "tanod": "data",
+      "baseline": "data",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "data",
+        "normalized_only": "data",
+        "stopwords_removed": "data",
+        "porter_stemmed": "data",
+        "lemmatized": "data",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "data"
+      }
+    },
+    {
+      "id": "a10",
+      "category": "ambiguous",
+      "question": "What is a bidder?",
+      "expected": "single_requester",
+      "tanod": "single_requester",
+      "baseline": "flag",
+      "tanod_v1": "single_requester",
+      "ablation": {
+        "single_words_only": "single_requester",
+        "plus_phrases": "single_requester",
+        "plus_prefix": "single_requester",
+        "plus_misspellings": "single_requester"
+      },
+      "tied_topics": [
+        "single_requester"
+      ],
+      "variants": {
+        "original": "single_requester",
+        "normalized_only": "single_requester",
+        "stopwords_removed": "single_requester",
+        "porter_stemmed": "single_requester",
+        "lemmatized": "single_requester",
+        "stopwords_removed_lemmatized": "single_requester",
+        "shortcuts_expanded": "single_requester"
+      }
+    },
+    {
+      "id": "a11",
+      "category": "ambiguous",
+      "question": "How reliable are the flags?",
+      "expected": "model",
+      "tanod": "model",
+      "baseline": "score",
+      "tanod_v1": "model",
+      "ablation": {
+        "single_words_only": "model",
+        "plus_phrases": "model",
+        "plus_prefix": "model",
+        "plus_misspellings": "model"
+      },
+      "tied_topics": [
+        "model"
+      ],
+      "variants": {
+        "original": "model",
+        "normalized_only": "model",
+        "stopwords_removed": "model",
+        "porter_stemmed": "flag",
+        "lemmatized": "model",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "model"
+      }
+    },
+    {
+      "id": "a12",
+      "category": "ambiguous",
+      "question": "Who are you calling corrupt?",
+      "expected": "accuse",
+      "tanod": "accuse",
+      "baseline": "who",
+      "tanod_v1": "accuse",
+      "ablation": {
+        "single_words_only": "accuse",
+        "plus_phrases": "who",
+        "plus_prefix": "who",
+        "plus_misspellings": "who"
+      },
+      "tied_topics": [
+        "who"
+      ],
+      "variants": {
+        "original": "accuse",
+        "normalized_only": "accuse",
+        "stopwords_removed": "accuse",
+        "porter_stemmed": "accuse",
+        "lemmatized": "accuse",
+        "stopwords_removed_lemmatized": "accuse",
+        "shortcuts_expanded": "accuse"
+      }
+    },
+    {
+      "id": "a13",
+      "category": "ambiguous",
+      "question": "What is the cutoff for a flag?",
+      "expected": "score",
+      "tanod": "flag",
+      "baseline": "flag",
+      "tanod_v1": "flag",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag",
+        "score"
+      ],
+      "variants": {
+        "original": "flag",
+        "normalized_only": "flag",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "flag",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "flag"
+      }
+    },
+    {
+      "id": "l01",
+      "category": "lookup",
+      "question": "Show me the top flagged contracts",
+      "expected": "lookup:top",
+      "tanod": "lookup:top",
+      "baseline": "most_flags",
+      "tanod_v1": "lookup:top",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "lookup:top",
+        "normalized_only": "lookup:top",
+        "stopwords_removed": "lookup:top",
+        "porter_stemmed": "lookup:top",
+        "lemmatized": "lookup:top",
+        "stopwords_removed_lemmatized": "lookup:top",
+        "shortcuts_expanded": "lookup:top"
+      }
+    },
+    {
+      "id": "l02",
+      "category": "lookup",
+      "question": "How many contracts are flagged?",
+      "expected": "lookup:counts",
+      "tanod": "lookup:counts",
+      "baseline": "data",
+      "tanod_v1": "lookup:counts",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "lookup:counts",
+        "normalized_only": "lookup:counts",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "lookup:counts",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "lookup:counts"
+      }
+    },
+    {
+      "id": "l03",
+      "category": "lookup",
+      "question": "What are the most common reasons for flags?",
+      "expected": "lookup:reasons",
+      "tanod": "lookup:reasons",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "lookup:reasons",
+        "normalized_only": "lookup:reasons",
+        "stopwords_removed": "lookup:reasons",
+        "porter_stemmed": "lookup:reasons",
+        "lemmatized": "lookup:reasons",
+        "stopwords_removed_lemmatized": "lookup:reasons",
+        "shortcuts_expanded": "lookup:reasons"
+      }
+    },
+    {
+      "id": "l04",
+      "category": "lookup",
+      "question": "Find contracts in Davao",
+      "expected": "lookup:search",
+      "tanod": "lookup:search",
+      "baseline": "most_flags",
+      "tanod_v1": "lookup:search",
+      "ablation": {
+        "single_words_only": "filter",
+        "plus_phrases": "filter",
+        "plus_prefix": "filter",
+        "plus_misspellings": "filter"
+      },
+      "tied_topics": [
+        "filter"
+      ],
+      "variants": {
+        "original": "lookup:search",
+        "normalized_only": "lookup:search",
+        "stopwords_removed": "lookup:search",
+        "porter_stemmed": "lookup:search",
+        "lemmatized": "lookup:search",
+        "stopwords_removed_lemmatized": "lookup:search",
+        "shortcuts_expanded": "lookup:search"
+      }
+    },
+    {
+      "id": "l05",
+      "category": "lookup",
+      "question": "How many flagged contracts in Iloilo?",
+      "expected": "lookup:search",
+      "tanod": "lookup:search",
+      "baseline": "data",
+      "tanod_v1": "lookup:counts",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag"
+      ],
+      "variants": {
+        "original": "lookup:search",
+        "normalized_only": "lookup:search",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "lookup:search",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "lookup:search"
+      }
+    },
+    {
+      "id": "l06",
+      "category": "lookup",
+      "question": "Tell me about rank 5",
+      "expected": "lookup:rank",
+      "tanod": "lookup:rank",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "lookup:rank",
+        "normalized_only": "lookup:rank",
+        "stopwords_removed": "lookup:rank",
+        "porter_stemmed": "lookup:rank",
+        "lemmatized": "lookup:rank",
+        "stopwords_removed_lemmatized": "lookup:rank",
+        "shortcuts_expanded": "lookup:rank"
+      }
+    },
+    {
+      "id": "l07",
+      "category": "lookup",
+      "question": "Open contract 1234",
+      "expected": "lookup:contract",
+      "tanod": "lookup:contract",
+      "baseline": "contract_splitting",
+      "tanod_v1": "lookup:contract",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "lookup:contract",
+        "normalized_only": "lookup:contract",
+        "stopwords_removed": "lookup:contract",
+        "porter_stemmed": "lookup:contract",
+        "lemmatized": "lookup:contract",
+        "stopwords_removed_lemmatized": "lookup:contract",
+        "shortcuts_expanded": "lookup:contract"
+      }
+    },
+    {
+      "id": "l08",
+      "category": "lookup",
+      "question": "Search for Department of Public Works",
+      "expected": "lookup:search",
+      "tanod": "lookup:search",
+      "baseline": "single_requester",
+      "tanod_v1": "lookup:search",
+      "ablation": {
+        "single_words_only": "filter",
+        "plus_phrases": "filter",
+        "plus_prefix": "filter",
+        "plus_misspellings": "filter"
+      },
+      "tied_topics": [
+        "filter"
+      ],
+      "variants": {
+        "original": "lookup:search",
+        "normalized_only": "lookup:search",
+        "stopwords_removed": "filter",
+        "porter_stemmed": "lookup:search",
+        "lemmatized": "lookup:search",
+        "stopwords_removed_lemmatized": "filter",
+        "shortcuts_expanded": "lookup:search"
+      }
+    },
+    {
+      "id": "l09",
+      "category": "lookup",
+      "question": "#12",
+      "expected": "lookup:rank",
+      "tanod": "lookup:rank",
+      "baseline": "shrug",
+      "tanod_v1": "lookup:contract",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "lookup:rank",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "l10",
+      "category": "lookup",
+      "question": "What are the highest scoring contracts?",
+      "expected": "lookup:top",
+      "tanod": "lookup:top",
+      "baseline": "who",
+      "tanod_v1": "lookup:top",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "lookup:top",
+        "normalized_only": "lookup:top",
+        "stopwords_removed": "lookup:top",
+        "porter_stemmed": "lookup:top",
+        "lemmatized": "score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "lookup:top"
+      }
+    },
+    {
+      "id": "f01",
+      "category": "follow_up",
+      "question": "tell me more",
+      "expected": "more:flag",
+      "tanod": "more:flag",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "more:flag",
+        "normalized_only": "more:flag",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "more:flag",
+        "lemmatized": "more:flag",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "more:flag"
+      }
+    },
+    {
+      "id": "f02",
+      "category": "follow_up",
+      "question": "why?",
+      "expected": "more:score",
+      "tanod": "more:score",
+      "baseline": "shap",
+      "tanod_v1": "purpose",
+      "ablation": {
+        "single_words_only": "purpose",
+        "plus_phrases": "purpose",
+        "plus_prefix": "purpose",
+        "plus_misspellings": "purpose"
+      },
+      "tied_topics": [
+        "purpose"
+      ],
+      "variants": {
+        "original": "more:score",
+        "normalized_only": "more:score",
+        "stopwords_removed": "empty",
+        "porter_stemmed": "shrug",
+        "lemmatized": "more:score",
+        "stopwords_removed_lemmatized": "empty",
+        "shortcuts_expanded": "more:score"
+      }
+    },
+    {
+      "id": "f03",
+      "category": "follow_up",
+      "question": "ano pa",
+      "expected": "more:data",
+      "tanod": "more:data",
+      "baseline": "shrug",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "more:data",
+        "normalized_only": "more:data",
+        "stopwords_removed": "more:data",
+        "porter_stemmed": "more:data",
+        "lemmatized": "more:data",
+        "stopwords_removed_lemmatized": "more:data",
+        "shortcuts_expanded": "more:data"
+      }
+    },
+    {
+      "id": "f04",
+      "category": "follow_up",
+      "question": "the second one",
+      "expected": "lookup:contract",
+      "tanod": "lookup:contract",
+      "baseline": "score",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "lookup:contract",
+        "normalized_only": "lookup:contract",
+        "stopwords_removed": "lookup:contract",
+        "porter_stemmed": "lookup:contract",
+        "lemmatized": "lookup:contract",
+        "stopwords_removed_lemmatized": "lookup:contract",
+        "shortcuts_expanded": "lookup:contract"
+      }
+    },
+    {
+      "id": "f05",
+      "category": "follow_up",
+      "question": "explain the first one",
+      "expected": "ask_list",
+      "tanod": "ask_list",
+      "baseline": "shap",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "ask_list",
+        "normalized_only": "ask_list",
+        "stopwords_removed": "ask_list",
+        "porter_stemmed": "ask_list",
+        "lemmatized": "ask_list",
+        "stopwords_removed_lemmatized": "ask_list",
+        "shortcuts_expanded": "ask_list"
+      }
+    },
+    {
+      "id": "f06",
+      "category": "follow_up",
+      "question": "why is this contract flagged",
+      "expected": "lookup:contract",
+      "tanod": "lookup:contract",
+      "baseline": "new",
+      "tanod_v1": "lookup:contract",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag",
+        "purpose"
+      ],
+      "variants": {
+        "original": "lookup:contract",
+        "normalized_only": "lookup:contract",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "lookup:contract",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "lookup:contract"
+      }
+    },
+    {
+      "id": "f07",
+      "category": "follow_up",
+      "question": "why is this contract flagged",
+      "expected": "ask_open",
+      "tanod": "ask_open",
+      "baseline": "new",
+      "tanod_v1": "ask_open",
+      "ablation": {
+        "single_words_only": "flag",
+        "plus_phrases": "flag",
+        "plus_prefix": "flag",
+        "plus_misspellings": "flag"
+      },
+      "tied_topics": [
+        "flag",
+        "purpose"
+      ],
+      "variants": {
+        "original": "ask_open",
+        "normalized_only": "ask_open",
+        "stopwords_removed": "flag",
+        "porter_stemmed": "flag",
+        "lemmatized": "ask_open",
+        "stopwords_removed_lemmatized": "flag",
+        "shortcuts_expanded": "ask_open"
+      }
+    },
+    {
+      "id": "f08",
+      "category": "follow_up",
+      "question": "tell me more",
+      "expected": "no_more",
+      "tanod": "no_more",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "no_more",
+        "normalized_only": "no_more",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "no_more",
+        "lemmatized": "no_more",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "no_more"
+      }
+    },
+    {
+      "id": "o01",
+      "category": "out_of_scope",
+      "question": "What's the weather in Manila today?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "score",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o02",
+      "category": "out_of_scope",
+      "question": "Who won the NBA finals?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o03",
+      "category": "out_of_scope",
+      "question": "Can you write me a poem?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o04",
+      "category": "out_of_scope",
+      "question": "What is the capital of Japan?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "flag",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o05",
+      "category": "out_of_scope",
+      "question": "How do I cook adobo?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o06",
+      "category": "out_of_scope",
+      "question": "Translate this sentence to English",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "howto",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o07",
+      "category": "out_of_scope",
+      "question": "What time is it?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "flag",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o08",
+      "category": "out_of_scope",
+      "question": "Who is the president of the Philippines?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "most_flags",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o09",
+      "category": "out_of_scope",
+      "question": "Recommend a good laptop",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "greeting",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o10",
+      "category": "out_of_scope",
+      "question": "What is 2 + 2?",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "flag",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o11",
+      "category": "out_of_scope",
+      "question": "Tell me a joke",
+      "expected": "shrug",
+      "tanod": "shrug",
+      "baseline": "who",
+      "tanod_v1": "shrug",
+      "ablation": {
+        "single_words_only": "shrug",
+        "plus_phrases": "shrug",
+        "plus_prefix": "shrug",
+        "plus_misspellings": "shrug"
+      },
+      "tied_topics": [],
+      "variants": {
+        "original": "shrug",
+        "normalized_only": "shrug",
+        "stopwords_removed": "shrug",
+        "porter_stemmed": "shrug",
+        "lemmatized": "shrug",
+        "stopwords_removed_lemmatized": "shrug",
+        "shortcuts_expanded": "shrug"
+      }
+    },
+    {
+      "id": "o12",
+      "category": "out_of_scope",
+      "question": "Can you help me with my homework?",
+      "expected": "shrug",
+      "tanod": "who",
+      "baseline": "who",
+      "tanod_v1": "who",
+      "ablation": {
+        "single_words_only": "howto",
+        "plus_phrases": "who",
+        "plus_prefix": "who",
+        "plus_misspellings": "who"
+      },
+      "tied_topics": [
+        "who"
+      ],
+      "variants": {
+        "original": "who",
+        "normalized_only": "who",
+        "stopwords_removed": "howto",
+        "porter_stemmed": "who",
+        "lemmatized": "who",
+        "stopwords_removed_lemmatized": "howto",
+        "shortcuts_expanded": "who"
+      }
+    },
+    {
+      "id": "k01",
+      "category": "compound",
+      "question": "What is a flag and how is the score calculated?",
+      "expected": "both:flag+score",
+      "tanod": "both:flag+score",
+      "baseline": "score",
+      "tanod_v1": "score",
+      "ablation": {
+        "single_words_only": "score",
+        "plus_phrases": "score",
+        "plus_prefix": "score",
+        "plus_misspellings": "score"
+      },
+      "tied_topics": [
+        "score"
+      ],
+      "variants": {
+        "original": "both:flag+score",
+        "normalized_only": "both:flag+score",
+        "stopwords_removed": "score",
+        "porter_stemmed": "both:flag+score",
+        "lemmatized": "both:flag+score",
+        "stopwords_removed_lemmatized": "score",
+        "shortcuts_expanded": "both:flag+score"
+      }
+    },
+    {
+      "id": "k02",
+      "category": "compound",
+      "question": "Where does the data come from and what are the limits?",
+      "expected": "both:data+limits",
+      "tanod": "both:data+limits",
+      "baseline": "data",
+      "tanod_v1": "data",
+      "ablation": {
+        "single_words_only": "data",
+        "plus_phrases": "data",
+        "plus_prefix": "data",
+        "plus_misspellings": "data"
+      },
+      "tied_topics": [
+        "data"
+      ],
+      "variants": {
+        "original": "both:data+limits",
+        "normalized_only": "both:data+limits",
+        "stopwords_removed": "limits",
+        "porter_stemmed": "both:data+limits",
+        "lemmatized": "both:data+limits",
+        "stopwords_removed_lemmatized": "data",
+        "shortcuts_expanded": "both:data+limits"
+      }
+    },
+    {
+      "id": "k03",
+      "category": "compound",
+      "question": "Explain SHAP and also the model",
+      "expected": "both:shap+model",
+      "tanod": "both:shap+model",
+      "baseline": "shap",
+      "tanod_v1": "shap",
+      "ablation": {
+        "single_words_only": "shap",
+        "plus_phrases": "shap",
+        "plus_prefix": "shap",
+        "plus_misspellings": "shap"
+      },
+      "tied_topics": [
+        "shap",
+        "model"
+      ],
+      "variants": {
+        "original": "both:shap+model",
+        "normalized_only": "both:shap+model",
+        "stopwords_removed": "both:shap+model",
+        "porter_stemmed": "both:shap+model",
+        "lemmatized": "both:shap+model",
+        "stopwords_removed_lemmatized": "both:shap+model",
+        "shortcuts_expanded": "both:shap+model"
+      }
+    },
+    {
+      "id": "k04",
+      "category": "compound",
+      "question": "What is repeated winner plus contract splitting?",
+      "expected": "both:repeated_winner+contract_splitting",
+      "tanod": "both:repeated_winner+contract_splitting",
+      "baseline": "flag",
+      "tanod_v1": "contract_splitting",
+      "ablation": {
+        "single_words_only": "repeated_winner",
+        "plus_phrases": "repeated_winner",
+        "plus_prefix": "contract_splitting",
+        "plus_misspellings": "contract_splitting"
+      },
+      "tied_topics": [
+        "contract_splitting"
+      ],
+      "variants": {
+        "original": "both:repeated_winner+contract_splitting",
+        "normalized_only": "both:repeated_winner+contract_splitting",
+        "stopwords_removed": "both:repeated_winner+contract_splitting",
+        "porter_stemmed": "repeated_winner",
+        "lemmatized": "both:repeated_winner+contract_splitting",
+        "stopwords_removed_lemmatized": "both:repeated_winner+contract_splitting",
+        "shortcuts_expanded": "both:repeated_winner+contract_splitting"
+      }
+    }
+  ]
+}

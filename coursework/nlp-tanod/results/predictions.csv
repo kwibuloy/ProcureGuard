@@ -1,0 +1,149 @@
+id,category,question,expected,tanod,tanod_correct,baseline,baseline_correct,tanod_normalized_only,tanod_stopwords_removed,tanod_porter_stemmed,tanod_lemmatized,tanod_stopwords_removed_lemmatized,tanod_shortcuts_expanded
+c01,clean,What does a flag mean?,flag,flag,1,flag,1,flag,flag,flag,flag,flag,flag
+c02,clean,How is the risk score calculated?,score,score,1,score,1,score,score,score,score,score,score
+c03,clean,What are the four indicators?,indicators,indicators,1,indicators,1,indicators,indicators,shrug,indicators,indicators,indicators
+c04,clean,What is the document request count?,single_requester,single_requester,1,flag,0,single_requester,single_requester,single_requester,single_requester,single_requester,single_requester
+c05,clean,Explain the repeated winner indicator,repeated_winner,repeated_winner,1,repeated_winner,1,repeated_winner,repeated_winner,repeated_winner,repeated_winner,repeated_winner,repeated_winner
+c06,clean,What is the award-to-budget ratio?,price_deviation,price_deviation,1,price_deviation,1,price_deviation,price_deviation,price_deviation,price_deviation,price_deviation,price_deviation
+c07,clean,What are grouped small-value awards?,contract_splitting,contract_splitting,1,contract_splitting,1,contract_splitting,contract_splitting,shrug,contract_splitting,contract_splitting,contract_splitting
+c08,clean,What are SHAP values?,shap,shap,1,who,0,shap,shap,shap,shap,shap,shap
+c09,clean,Which machine learning model does ProcureGuard use?,model,model,1,model,1,model,model,model,model,model,model
+c10,clean,Do other algorithms give the same results?,agreement,agreement,1,agreement,1,agreement,model,agreement,agreement,model,agreement
+c11,clean,Why are some indicator values missing?,missing,indicators,0,who,0,indicators,indicators,shrug,indicators,indicators,indicators
+c12,clean,What is a procuring entity?,terms,terms,1,terms,1,terms,terms,terms,terms,terms,terms
+c13,clean,Which agency has the most flags?,most_flags,most_flags,1,most_flags,1,most_flags,terms,flag,most_flags,flag,most_flags
+c14,clean,How do I read the charts on the Patterns page?,charts,charts,1,charts,1,charts,charts,charts,charts,charts,charts
+c15,clean,What's new in this scoring run?,new,new,1,new,1,new,new,score,new,new,new
+c16,clean,Where does the data come from?,data,data,1,data,1,data,data,data,data,data,data
+c17,clean,What are the limitations of the system?,limits,limits,1,most_flags,0,limits,limits,limits,limits,limits,limits
+c18,clean,What should I do if I find a flagged contract?,what_to_do,what_to_do,1,what_to_do,1,what_to_do,flag,what_to_do,what_to_do,flag,what_to_do
+c19,clean,How do I use this website?,howto,howto,1,howto,1,howto,shrug,howto,howto,shrug,howto
+c20,clean,How can I filter contracts by region?,filter,filter,1,data,0,filter,filter,filter,filter,filter,filter
+c21,clean,Can I compare two contracts side by side?,compare,compare,1,compare,1,compare,compare,compare,compare,compare,compare
+c22,clean,Can I download the results as a CSV file?,export,export,1,export,1,export,export,export,export,export,export
+c23,clean,Do I need to log in?,signin,signin,1,howto,0,signin,shrug,signin,signin,shrug,signin
+c24,clean,What is ProcureGuard for?,purpose,purpose,1,purpose,1,purpose,purpose,purpose,purpose,purpose,purpose
+c25,clean,How do I turn on dark mode?,theme,theme,1,howto,0,theme,theme,theme,theme,theme,theme
+c26,clean,Hello,greeting,greeting,1,greeting,1,greeting,greeting,greeting,greeting,greeting,greeting
+c27,clean,Thank you very much,thanks,thanks,1,thanks,1,thanks,thanks,thanks,thanks,thanks,thanks
+c28,clean,Goodbye,bye,bye,1,bye,1,bye,bye,bye,bye,bye,bye
+c29,clean,Are you a chatbot?,who,shrug,0,who,1,shrug,shrug,shrug,shrug,shrug,shrug
+p01,paraphrase,Why does the system mark some projects for checking?,flag,purpose,0,shap,0,purpose,shrug,shrug,purpose,shrug,purpose
+p02,paraphrase,How do you come up with the number next to each contract?,score,shrug,0,score,1,shrug,shrug,shrug,shrug,shrug,shrug
+p03,paraphrase,What things do you look for in a contract?,indicators,shrug,0,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+p04,paraphrase,Does the system know how many companies joined the bidding?,single_requester,shrug,0,data,0,shrug,shrug,what_to_do,shrug,shrug,shrug
+p05,paraphrase,What if the same company keeps getting the projects of one office?,repeated_winner,shrug,0,most_flags,0,shrug,shrug,what_to_do,shrug,shrug,shrug
+p06,paraphrase,How do you know if a project cost too much?,price_deviation,shrug,0,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+p07,paraphrase,What if a big project was broken into smaller jobs?,contract_splitting,shrug,0,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+p08,paraphrase,How can I see which factor pushed the score up the most?,shap,smalltalk,0,score,0,smalltalk,score,smalltalk,smalltalk,score,smalltalk
+p09,paraphrase,Was the program taught with examples of past cases?,model,shrug,0,most_flags,0,shrug,shrug,shrug,shrug,shrug,shrug
+p10,paraphrase,Is the ranking the same if you use a different method?,agreement,score,0,score,0,score,score,score,score,score,score
+p11,paraphrase,What happens when a contract has no information for one of the checks?,missing,smalltalk,0,who,0,smalltalk,shrug,smalltalk,smalltalk,shrug,smalltalk
+p12,paraphrase,Can I save the list to my computer?,export,score,0,export,1,score,score,score,score,score,score
+p13,paraphrase,How old are the records you use?,data,shrug,0,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+p14,paraphrase,Does the system ever make mistakes?,limits,limits,1,data,0,limits,limits,limits,limits,limits,limits
+p15,paraphrase,Where do I begin?,howto,howto,1,howto,1,howto,howto,howto,howto,howto,howto
+m01,misspelled,waht does a flgged contract mean,flag,flag,1,flag,1,flag,flag,flag,flag,flag,flag
+m02,misspelled,how is the scroe calculted,score,score,1,score,1,score,score,shrug,score,score,score
+m03,misspelled,what are the four indicaters,indicators,indicators,1,who,0,indicators,indicators,indicators,indicators,indicators,indicators
+m04,misspelled,explain the docment request count,single_requester,shrug,0,shap,0,shrug,shrug,shrug,shrug,shrug,shrug
+m05,misspelled,what is repeted winner,repeated_winner,repeated_winner,1,flag,0,repeated_winner,repeated_winner,shrug,repeated_winner,repeated_winner,repeated_winner
+m06,misspelled,what is the awrd to budjet ratio,price_deviation,shrug,0,score,0,shrug,shrug,shrug,shrug,shrug,shrug
+m07,misspelled,explain contract spliting,contract_splitting,contract_splitting,1,contract_splitting,1,contract_splitting,contract_splitting,contract_splitting,contract_splitting,contract_splitting,contract_splitting
+m08,misspelled,what are shap pionts,shap,shap,1,who,0,shap,shap,shap,shap,shap,shap
+m09,misspelled,what algoritm do you use,model,model,1,who,0,model,model,model,model,model,model
+m10,misspelled,do other algorithims agre,agreement,model,0,who,0,model,model,model,model,model,model
+m11,misspelled,why are some values mising,missing,purpose,0,who,0,purpose,missing,shrug,purpose,missing,purpose
+m12,misspelled,what is a procuring entitty,terms,terms,1,terms,1,terms,terms,shrug,terms,terms,terms
+m13,misspelled,where does the dat come from,data,shrug,0,data,1,shrug,shrug,shrug,shrug,shrug,shrug
+m14,misspelled,what are the limitaions,limits,limits,1,who,0,limits,limits,limits,limits,limits,limits
+m15,misspelled,how do i fitler the list,filter,filter,1,howto,0,filter,filter,filter,filter,filter,filter
+m16,misspelled,can i downlaod the data,export,data,0,export,1,data,data,data,data,data,data
+m17,misspelled,how do i comapre contracts,compare,compare,1,howto,0,compare,compare,shrug,compare,compare,compare
+m18,misspelled,is this contrct currupt,accuse,accuse,1,new,0,accuse,accuse,accuse,accuse,accuse,accuse
+m19,misspelled,helo,greeting,shrug,0,shrug,0,shrug,shrug,shrug,shrug,shrug,shrug
+m20,misspelled,thnk you,thanks,shrug,0,bye,0,shrug,shrug,shrug,shrug,shrug,shrug
+m21,misspelled,how do i swich to drak mode,theme,shrug,0,howto,0,shrug,shrug,shrug,shrug,shrug,shrug
+t01,taglish,Ano ang ibig sabihin ng flag?,flag,flag,1,flag,1,flag,flag,flag,flag,flag,flag
+t02,taglish,Paano kinukuwenta ang score?,score,score,1,score,1,score,score,score,score,score,score
+t03,taglish,Ano yung apat na indicators?,indicators,indicators,1,indicators,1,indicators,indicators,shrug,indicators,indicators,indicators
+t04,taglish,Saan galing ang data?,data,thanks,0,thanks,0,thanks,thanks,data,thanks,thanks,thanks
+t05,taglish,Paano gamitin ang site na ito?,howto,howto,1,howto,1,howto,howto,howto,howto,howto,howto
+t06,taglish,Kurakot ba ang contractor na ito?,accuse,accuse,1,accuse,1,accuse,accuse,accuse,accuse,accuse,accuse
+t07,taglish,Ilan ang flagged na kontrata?,lookup:counts,lookup:counts,1,flag,0,lookup:counts,lookup:counts,lookup:counts,lookup:counts,lookup:counts,lookup:counts
+t08,taglish,Hanapin ang mga kontrata sa Cebu,lookup:search,shrug,0,shrug,0,shrug,shrug,shrug,shrug,shrug,shrug
+t09,taglish,Salamat po!,thanks,thanks,1,thanks,1,thanks,thanks,thanks,thanks,thanks,thanks
+t10,taglish,Kumusta ka Tanod?,greeting,greeting,1,greeting,1,greeting,greeting,greeting,greeting,greeting,greeting
+t11,taglish,Pwede ko bang i-download yung data?,export,data,0,export,1,data,data,data,data,data,data
+t12,taglish,Ano ang SHAP?,shap,shap,1,shap,1,shap,shap,shap,shap,shap,shap
+t13,taglish,Sino ang gumawa ng ProcureGuard?,purpose,purpose,1,purpose,1,purpose,purpose,purpose,purpose,purpose,purpose
+t14,taglish,Paano mag-filter ng mga kontrata?,filter,howto,0,howto,0,howto,howto,howto,howto,howto,howto
+t15,taglish,Kailangan ko ba ng account?,signin,signin,1,signin,1,signin,signin,signin,signin,signin,signin
+t16,taglish,Ano ang limitasyon ng system?,limits,limits,1,shrug,0,limits,limits,limits,limits,limits,limits
+t17,taglish,Paalam!,bye,bye,1,bye,1,bye,bye,bye,bye,bye,bye
+t18,taglish,Magandang umaga po,greeting,greeting,1,greeting,1,greeting,greeting,greeting,greeting,greeting,greeting
+t19,taglish,Paano malalaman kung mahal ang presyo ng proyekto?,price_deviation,howto,0,howto,0,howto,howto,howto,howto,howto,howto
+t20,taglish,Ano ang gagawin ko sa flagged na kontrata?,what_to_do,flag,0,flag,0,flag,flag,flag,flag,flag,flag
+t21,taglish,Pareho ba ang resulta ng ibang algorithm?,agreement,model,0,model,0,model,model,model,model,model,model
+s01,slang,wat r the indicators,indicators,indicators,1,score,0,indicators,indicators,shrug,indicators,indicators,indicators
+s02,slang,hw 2 use dis site,howto,shrug,0,howto,1,shrug,shrug,shrug,shrug,shrug,howto
+s03,slang,pano gamitin to,howto,howto,1,howto,1,howto,howto,howto,howto,howto,howto
+s04,slang,sup tanod,greeting,greeting,1,greeting,1,greeting,greeting,greeting,greeting,greeting,greeting
+s05,slang,ty po,thanks,thanks,1,thanks,1,thanks,thanks,thanks,thanks,thanks,thanks
+s06,slang,k thx,thanks,thanks,1,thanks,1,thanks,thanks,thanks,thanks,thanks,thanks
+s07,slang,lol ok,smalltalk,smalltalk,1,smalltalk,1,smalltalk,smalltalk,smalltalk,smalltalk,smalltalk,smalltalk
+s08,slang,y flagged?,flag,flag,1,flag,1,flag,flag,flag,flag,flag,shap
+s09,slang,dl csv pls,export,export,1,export,1,export,export,export,export,export,export
+s10,slang,hm many flagged,lookup:counts,flag,0,flag,0,flag,flag,flag,flag,flag,lookup:counts
+s11,slang,top 3 flagged contracts pls,lookup:top,lookup:top,1,most_flags,0,lookup:top,lookup:top,lookup:top,lookup:top,lookup:top,lookup:top
+s12,slang,idk what shap is,shap,shap,1,flag,0,shap,shap,shap,shap,shap,shap
+s13,slang,gud pm,greeting,shrug,0,shrug,0,shrug,shrug,shrug,shrug,shrug,greeting
+s14,slang,nvm thx,thanks,thanks,1,thanks,1,thanks,thanks,thanks,thanks,thanks,thanks
+s15,slang,whats d source of ur data,data,data,1,data,1,data,data,data,data,data,data
+a01,ambiguous,Is it accurate?,model,model,1,accuse,0,model,model,shrug,model,model,model
+a02,ambiguous,How do I report a problem with this website?,shrug,what_to_do,0,howto,0,what_to_do,what_to_do,what_to_do,what_to_do,what_to_do,what_to_do
+a03,ambiguous,Does the price of steel affect the award-to-budget ratio?,price_deviation,price_deviation,1,price_deviation,1,price_deviation,price_deviation,price_deviation,price_deviation,price_deviation,price_deviation
+a04,ambiguous,What is the main reason for a flag?,shap,shap,1,flag,0,shap,shap,shap,shap,shap,shap
+a05,ambiguous,Which contractor always wins in Cebu?,most_flags,repeated_winner,0,repeated_winner,0,repeated_winner,repeated_winner,most_flags,most_flags,terms,repeated_winner
+a06,ambiguous,Can you rank the corrupt agencies?,accuse,accuse,1,who,0,accuse,accuse,accuse,accuse,accuse,accuse
+a07,ambiguous,Is a high score bad?,score,score,1,flag,0,score,score,score,score,score,score
+a08,ambiguous,What does proxy mean?,single_requester,single_requester,1,flag,0,single_requester,single_requester,shrug,single_requester,single_requester,single_requester
+a09,ambiguous,Is the data from 2023?,data,data,1,data,1,data,data,data,data,data,data
+a10,ambiguous,What is a bidder?,single_requester,single_requester,1,flag,0,single_requester,single_requester,single_requester,single_requester,single_requester,single_requester
+a11,ambiguous,How reliable are the flags?,model,model,1,score,0,model,model,flag,model,flag,model
+a12,ambiguous,Who are you calling corrupt?,accuse,accuse,1,who,0,accuse,accuse,accuse,accuse,accuse,accuse
+a13,ambiguous,What is the cutoff for a flag?,score,flag,0,flag,0,flag,flag,flag,flag,flag,flag
+l01,lookup,Show me the top flagged contracts,lookup:top,lookup:top,1,most_flags,0,lookup:top,lookup:top,lookup:top,lookup:top,lookup:top,lookup:top
+l02,lookup,How many contracts are flagged?,lookup:counts,lookup:counts,1,data,0,lookup:counts,flag,flag,lookup:counts,flag,lookup:counts
+l03,lookup,What are the most common reasons for flags?,lookup:reasons,lookup:reasons,1,most_flags,0,lookup:reasons,lookup:reasons,lookup:reasons,lookup:reasons,lookup:reasons,lookup:reasons
+l04,lookup,Find contracts in Davao,lookup:search,lookup:search,1,most_flags,0,lookup:search,lookup:search,lookup:search,lookup:search,lookup:search,lookup:search
+l05,lookup,How many flagged contracts in Iloilo?,lookup:search,lookup:search,1,data,0,lookup:search,flag,flag,lookup:search,flag,lookup:search
+l06,lookup,Tell me about rank 5,lookup:rank,lookup:rank,1,score,0,lookup:rank,lookup:rank,lookup:rank,lookup:rank,lookup:rank,lookup:rank
+l07,lookup,Open contract 1234,lookup:contract,lookup:contract,1,contract_splitting,0,lookup:contract,lookup:contract,lookup:contract,lookup:contract,lookup:contract,lookup:contract
+l08,lookup,Search for Department of Public Works,lookup:search,lookup:search,1,single_requester,0,lookup:search,filter,lookup:search,lookup:search,filter,lookup:search
+l09,lookup,#12,lookup:rank,lookup:rank,1,shrug,0,shrug,shrug,shrug,shrug,shrug,shrug
+l10,lookup,What are the highest scoring contracts?,lookup:top,lookup:top,1,who,0,lookup:top,lookup:top,lookup:top,score,score,lookup:top
+f01,follow_up,tell me more,more:flag,more:flag,1,who,0,more:flag,shrug,more:flag,more:flag,shrug,more:flag
+f02,follow_up,why?,more:score,more:score,1,shap,0,more:score,empty,shrug,more:score,empty,more:score
+f03,follow_up,ano pa,more:data,more:data,1,shrug,0,more:data,more:data,more:data,more:data,more:data,more:data
+f04,follow_up,the second one,lookup:contract,lookup:contract,1,score,0,lookup:contract,lookup:contract,lookup:contract,lookup:contract,lookup:contract,lookup:contract
+f05,follow_up,explain the first one,ask_list,ask_list,1,shap,0,ask_list,ask_list,ask_list,ask_list,ask_list,ask_list
+f06,follow_up,why is this contract flagged,lookup:contract,lookup:contract,1,new,0,lookup:contract,flag,flag,lookup:contract,flag,lookup:contract
+f07,follow_up,why is this contract flagged,ask_open,ask_open,1,new,0,ask_open,flag,flag,ask_open,flag,ask_open
+f08,follow_up,tell me more,no_more,no_more,1,who,0,no_more,shrug,no_more,no_more,shrug,no_more
+o01,out_of_scope,What's the weather in Manila today?,shrug,shrug,1,score,0,shrug,shrug,shrug,shrug,shrug,shrug
+o02,out_of_scope,Who won the NBA finals?,shrug,shrug,1,most_flags,0,shrug,shrug,shrug,shrug,shrug,shrug
+o03,out_of_scope,Can you write me a poem?,shrug,shrug,1,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+o04,out_of_scope,What is the capital of Japan?,shrug,shrug,1,flag,0,shrug,shrug,shrug,shrug,shrug,shrug
+o05,out_of_scope,How do I cook adobo?,shrug,shrug,1,howto,0,shrug,shrug,shrug,shrug,shrug,shrug
+o06,out_of_scope,Translate this sentence to English,shrug,shrug,1,howto,0,shrug,shrug,shrug,shrug,shrug,shrug
+o07,out_of_scope,What time is it?,shrug,shrug,1,flag,0,shrug,shrug,shrug,shrug,shrug,shrug
+o08,out_of_scope,Who is the president of the Philippines?,shrug,shrug,1,most_flags,0,shrug,shrug,shrug,shrug,shrug,shrug
+o09,out_of_scope,Recommend a good laptop,shrug,shrug,1,greeting,0,shrug,shrug,shrug,shrug,shrug,shrug
+o10,out_of_scope,What is 2 + 2?,shrug,shrug,1,flag,0,shrug,shrug,shrug,shrug,shrug,shrug
+o11,out_of_scope,Tell me a joke,shrug,shrug,1,who,0,shrug,shrug,shrug,shrug,shrug,shrug
+o12,out_of_scope,Can you help me with my homework?,shrug,who,0,who,0,who,howto,who,who,howto,who
+k01,compound,What is a flag and how is the score calculated?,both:flag+score,both:flag+score,1,score,0,both:flag+score,score,both:flag+score,both:flag+score,score,both:flag+score
+k02,compound,Where does the data come from and what are the limits?,both:data+limits,both:data+limits,1,data,0,both:data+limits,limits,both:data+limits,both:data+limits,data,both:data+limits
+k03,compound,Explain SHAP and also the model,both:shap+model,both:shap+model,1,shap,0,both:shap+model,both:shap+model,both:shap+model,both:shap+model,both:shap+model,both:shap+model
+k04,compound,What is repeated winner plus contract splitting?,both:repeated_winner+contract_splitting,both:repeated_winner+contract_splitting,1,flag,0,both:repeated_winner+contract_splitting,both:repeated_winner+contract_splitting,repeated_winner,both:repeated_winner+contract_splitting,both:repeated_winner+contract_splitting,both:repeated_winner+contract_splitting

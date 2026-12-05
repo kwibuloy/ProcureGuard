@@ -1,0 +1,2 @@
+# Extra packages for the NLP course project, on top of the root requirements.txt.
+nltk==3.9.1

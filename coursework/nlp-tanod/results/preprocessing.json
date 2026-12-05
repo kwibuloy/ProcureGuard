@@ -1,0 +1,1525 @@
+{
+  "n_questions": 148,
+  "categories": {
+    "clean": 29,
+    "paraphrase": 15,
+    "misspelled": 21,
+    "taglish": 21,
+    "slang": 15,
+    "ambiguous": 13,
+    "lookup": 10,
+    "follow_up": 8,
+    "out_of_scope": 12,
+    "compound": 4
+  },
+  "n_tokens": 814,
+  "n_types": 333,
+  "mean_tokens_per_question": 5.5,
+  "top_tokens": [
+    [
+      "the",
+      58
+    ],
+    [
+      "what",
+      34
+    ],
+    [
+      "is",
+      27
+    ],
+    [
+      "a",
+      21
+    ],
+    [
+      "how",
+      20
+    ],
+    [
+      "i",
+      19
+    ],
+    [
+      "are",
+      17
+    ],
+    [
+      "do",
+      17
+    ],
+    [
+      "you",
+      13
+    ],
+    [
+      "ang",
+      13
+    ],
+    [
+      "does",
+      11
+    ],
+    [
+      "flagged",
+      11
+    ],
+    [
+      "contract",
+      10
+    ],
+    [
+      "to",
+      9
+    ],
+    [
+      "of",
+      9
+    ],
+    [
+      "can",
+      9
+    ],
+    [
+      "contracts",
+      9
+    ],
+    [
+      "for",
+      8
+    ],
+    [
+      "in",
+      7
+    ],
+    [
+      "this",
+      7
+    ],
+    [
+      "data",
+      7
+    ],
+    [
+      "ng",
+      7
+    ],
+    [
+      "me",
+      7
+    ],
+    [
+      "use",
+      6
+    ],
+    [
+      "why",
+      6
+    ]
+  ],
+  "nltk_stopword_list_size": 198,
+  "stopword_tokens_in_questions": 365,
+  "content_tokens_after_removal": 449,
+  "top_stopwords": [
+    [
+      "the",
+      58
+    ],
+    [
+      "what",
+      34
+    ],
+    [
+      "is",
+      27
+    ],
+    [
+      "a",
+      21
+    ],
+    [
+      "how",
+      20
+    ],
+    [
+      "i",
+      19
+    ],
+    [
+      "are",
+      17
+    ],
+    [
+      "do",
+      17
+    ],
+    [
+      "you",
+      13
+    ],
+    [
+      "does",
+      11
+    ],
+    [
+      "to",
+      9
+    ],
+    [
+      "of",
+      9
+    ],
+    [
+      "can",
+      9
+    ],
+    [
+      "for",
+      8
+    ],
+    [
+      "in",
+      7
+    ]
+  ],
+  "meaningful_stopwords_present": [
+    "and",
+    "do",
+    "how",
+    "i",
+    "more",
+    "most",
+    "no",
+    "other",
+    "same",
+    "what",
+    "where",
+    "which",
+    "who",
+    "why",
+    "you"
+  ],
+  "not_in_english_wordlist": [
+    "adobo",
+    "agencies",
+    "algorithims",
+    "algorithms",
+    "algoritm",
+    "ang",
+    "ano",
+    "apat",
+    "awards",
+    "awrd",
+    "budjet",
+    "calculted",
+    "cases",
+    "cebu",
+    "charts",
+    "chatbot",
+    "checking",
+    "checks",
+    "comapre",
+    "companies",
+    "contracts",
+    "contrct",
+    "csv",
+    "currupt",
+    "dat",
+    "davao",
+    "dl",
+    "docment",
+    "downlaod",
+    "download",
+    "drak",
+    "entitty",
+    "examples",
+    "finals",
+    "fitler",
+    "flagged",
+    "flags",
+    "flgged",
+    "gagawin",
+    "galing",
+    "gamitin",
+    "goodbye",
+    "gumawa",
+    "hanapin",
+    "happens",
+    "has",
+    "helo",
+    "hm",
+    "hw",
+    "ibang",
+    "ibig",
+    "idk",
+    "ilan",
+    "iloilo",
+    "indicaters",
+    "indicators",
+    "jobs",
+    "joined",
+    "kailangan",
+    "keeps",
+    "kinukuwenta",
+    "kontrata",
+    "kumusta",
+    "kurakot",
+    "laptop",
+    "limitaions",
+    "limitasyon",
+    "limitations",
+    "limits",
+    "lol",
+    "magandang",
+    "mahal",
+    "malalaman",
+    "mga",
+    "mising",
+    "mistakes",
+    "nba",
+    "ng",
+    "nvm",
+    "paalam",
+    "paano",
+    "pano",
+    "pareho",
+    "patterns",
+    "pionts",
+    "pls",
+    "pm",
+    "presyo",
+    "procureguard",
+    "procuring",
+    "projects",
+    "proyekto",
+    "pushed",
+    "pwede",
+    "ranking",
+    "reasons",
+    "records",
+    "repeted",
+    "resulta",
+    "results",
+    "sabihin",
+    "salamat",
+    "scroe",
+    "sino",
+    "spliting",
+    "swich",
+    "tanod",
+    "things",
+    "thnk",
+    "thx",
+    "ty",
+    "umaga",
+    "values",
+    "waht",
+    "website",
+    "wins",
+    "yung"
+  ],
+  "tokenizers": [
+    {
+      "text": "What's the award-to-budget ratio?",
+      "whitespace": [
+        "What's",
+        "the",
+        "award-to-budget",
+        "ratio?"
+      ],
+      "nltk_word": [
+        "What",
+        "'s",
+        "the",
+        "award-to-budget",
+        "ratio",
+        "?"
+      ],
+      "tweet": [
+        "what's",
+        "the",
+        "award-to-budget",
+        "ratio",
+        "?"
+      ],
+      "tanod": [
+        "whats",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ],
+      "char_3grams": [
+        "_wh",
+        "wha",
+        "hat",
+        "ats",
+        "ts_",
+        "_th",
+        "the",
+        "he_",
+        "_aw",
+        "awa",
+        "war",
+        "ard",
+        "rd_",
+        "_to",
+        "to_",
+        "_bu"
+      ]
+    },
+    {
+      "text": "hw 2 use dis site",
+      "whitespace": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "nltk_word": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "tweet": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "tanod": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "char_3grams": [
+        "_hw",
+        "hw_",
+        "_2_",
+        "_us",
+        "use",
+        "se_",
+        "_di",
+        "dis",
+        "is_",
+        "_si",
+        "sit",
+        "ite",
+        "te_"
+      ]
+    },
+    {
+      "text": "Pwede ko bang i-download yung data?",
+      "whitespace": [
+        "Pwede",
+        "ko",
+        "bang",
+        "i-download",
+        "yung",
+        "data?"
+      ],
+      "nltk_word": [
+        "Pwede",
+        "ko",
+        "bang",
+        "i-download",
+        "yung",
+        "data",
+        "?"
+      ],
+      "tweet": [
+        "pwede",
+        "ko",
+        "bang",
+        "i-download",
+        "yung",
+        "data",
+        "?"
+      ],
+      "tanod": [
+        "pwede",
+        "ko",
+        "bang",
+        "i",
+        "download",
+        "yung",
+        "data"
+      ],
+      "char_3grams": [
+        "_pw",
+        "pwe",
+        "wed",
+        "ede",
+        "de_",
+        "_ko",
+        "ko_",
+        "_ba",
+        "ban",
+        "ang",
+        "ng_",
+        "_i_",
+        "_do",
+        "dow",
+        "own",
+        "wnl"
+      ]
+    }
+  ],
+  "sentence_example": {
+    "text": "Tanod, what is a flag? Also, how is the score calculated.",
+    "sentences": [
+      "Tanod, what is a flag?",
+      "Also, how is the score calculated."
+    ]
+  },
+  "stem_table": [
+    {
+      "word": "flagged",
+      "porter": "flag",
+      "lancaster": "flag",
+      "lemma_noun": "flagged",
+      "lemma_pos": "flag",
+      "lemma_verb": "flag"
+    },
+    {
+      "word": "flags",
+      "porter": "flag",
+      "lancaster": "flag",
+      "lemma_noun": "flag",
+      "lemma_pos": "flag",
+      "lemma_verb": "flag"
+    },
+    {
+      "word": "indicators",
+      "porter": "indic",
+      "lancaster": "ind",
+      "lemma_noun": "indicator",
+      "lemma_pos": "indicator",
+      "lemma_verb": "indicators"
+    },
+    {
+      "word": "calculated",
+      "porter": "calcul",
+      "lancaster": "calc",
+      "lemma_noun": "calculated",
+      "lemma_pos": "calculate",
+      "lemma_verb": "calculate"
+    },
+    {
+      "word": "scoring",
+      "porter": "score",
+      "lancaster": "scor",
+      "lemma_noun": "scoring",
+      "lemma_pos": "score",
+      "lemma_verb": "score"
+    },
+    {
+      "word": "contracts",
+      "porter": "contract",
+      "lancaster": "contract",
+      "lemma_noun": "contract",
+      "lemma_pos": "contract",
+      "lemma_verb": "contract"
+    },
+    {
+      "word": "agencies",
+      "porter": "agenc",
+      "lancaster": "ag",
+      "lemma_noun": "agency",
+      "lemma_pos": "agency",
+      "lemma_verb": "agencies"
+    },
+    {
+      "word": "algorithms",
+      "porter": "algorithm",
+      "lancaster": "algorithm",
+      "lemma_noun": "algorithm",
+      "lemma_pos": "algorithm",
+      "lemma_verb": "algorithms"
+    },
+    {
+      "word": "limitations",
+      "porter": "limit",
+      "lancaster": "limit",
+      "lemma_noun": "limitation",
+      "lemma_pos": "limitation",
+      "lemma_verb": "limitations"
+    },
+    {
+      "word": "missing",
+      "porter": "miss",
+      "lancaster": "miss",
+      "lemma_noun": "missing",
+      "lemma_pos": "miss",
+      "lemma_verb": "miss"
+    },
+    {
+      "word": "repeated",
+      "porter": "repeat",
+      "lancaster": "rep",
+      "lemma_noun": "repeated",
+      "lemma_pos": "repeat",
+      "lemma_verb": "repeat"
+    },
+    {
+      "word": "splitting",
+      "porter": "split",
+      "lancaster": "splitting",
+      "lemma_noun": "splitting",
+      "lemma_pos": "splitting",
+      "lemma_verb": "split"
+    },
+    {
+      "word": "computed",
+      "porter": "comput",
+      "lancaster": "comput",
+      "lemma_noun": "computed",
+      "lemma_pos": "compute",
+      "lemma_verb": "compute"
+    },
+    {
+      "word": "downloading",
+      "porter": "download",
+      "lancaster": "download",
+      "lemma_noun": "downloading",
+      "lemma_pos": "download",
+      "lemma_verb": "download"
+    },
+    {
+      "word": "was",
+      "porter": "wa",
+      "lancaster": "was",
+      "lemma_noun": "wa",
+      "lemma_pos": "be",
+      "lemma_verb": "be"
+    },
+    {
+      "word": "better",
+      "porter": "better",
+      "lancaster": "bet",
+      "lemma_noun": "better",
+      "lemma_pos": "well",
+      "lemma_verb": "better"
+    }
+  ],
+  "before_after": [
+    {
+      "id": "c02",
+      "category": "clean",
+      "original": "How is the risk score calculated?",
+      "normalized": "how is the risk score calculated",
+      "tokens": [
+        "how",
+        "is",
+        "the",
+        "risk",
+        "score",
+        "calculated"
+      ],
+      "pos": [
+        "how/WRB",
+        "is/VBZ",
+        "the/DT",
+        "risk/NN",
+        "score/NN",
+        "calculated/VBD"
+      ],
+      "stopwords_removed": [
+        "risk",
+        "score",
+        "calculated"
+      ],
+      "porter": [
+        "how",
+        "is",
+        "the",
+        "risk",
+        "score",
+        "calcul"
+      ],
+      "lancaster": [
+        "how",
+        "is",
+        "the",
+        "risk",
+        "scor",
+        "calc"
+      ],
+      "lemmas": [
+        "how",
+        "be",
+        "the",
+        "risk",
+        "score",
+        "calculate"
+      ],
+      "stop_lemmas": [
+        "risk",
+        "score",
+        "calculate"
+      ],
+      "shortcuts_expanded": [
+        "how",
+        "is",
+        "the",
+        "risk",
+        "score",
+        "calculated"
+      ]
+    },
+    {
+      "id": "c09",
+      "category": "clean",
+      "original": "Which machine learning model does ProcureGuard use?",
+      "normalized": "which machine learning model does procureguard use",
+      "tokens": [
+        "which",
+        "machine",
+        "learning",
+        "model",
+        "does",
+        "procureguard",
+        "use"
+      ],
+      "pos": [
+        "which/WDT",
+        "machine/NN",
+        "learning/VBG",
+        "model/NN",
+        "does/VBZ",
+        "procureguard/RB",
+        "use/VB"
+      ],
+      "stopwords_removed": [
+        "machine",
+        "learning",
+        "model",
+        "procureguard",
+        "use"
+      ],
+      "porter": [
+        "which",
+        "machin",
+        "learn",
+        "model",
+        "doe",
+        "procureguard",
+        "use"
+      ],
+      "lancaster": [
+        "which",
+        "machin",
+        "learn",
+        "model",
+        "doe",
+        "procureguard",
+        "us"
+      ],
+      "lemmas": [
+        "which",
+        "machine",
+        "learn",
+        "model",
+        "do",
+        "procureguard",
+        "use"
+      ],
+      "stop_lemmas": [
+        "machine",
+        "learn",
+        "model",
+        "procureguard",
+        "use"
+      ],
+      "shortcuts_expanded": [
+        "which",
+        "machine",
+        "learning",
+        "model",
+        "does",
+        "procureguard",
+        "use"
+      ]
+    },
+    {
+      "id": "c17",
+      "category": "clean",
+      "original": "What are the limitations of the system?",
+      "normalized": "what are the limitations of the system",
+      "tokens": [
+        "what",
+        "are",
+        "the",
+        "limitations",
+        "of",
+        "the",
+        "system"
+      ],
+      "pos": [
+        "what/WDT",
+        "are/VBP",
+        "the/DT",
+        "limitations/NNS",
+        "of/IN",
+        "the/DT",
+        "system/NN"
+      ],
+      "stopwords_removed": [
+        "limitations",
+        "system"
+      ],
+      "porter": [
+        "what",
+        "are",
+        "the",
+        "limit",
+        "of",
+        "the",
+        "system"
+      ],
+      "lancaster": [
+        "what",
+        "ar",
+        "the",
+        "limit",
+        "of",
+        "the",
+        "system"
+      ],
+      "lemmas": [
+        "what",
+        "be",
+        "the",
+        "limitation",
+        "of",
+        "the",
+        "system"
+      ],
+      "stop_lemmas": [
+        "limitation",
+        "system"
+      ],
+      "shortcuts_expanded": [
+        "what",
+        "are",
+        "the",
+        "limitations",
+        "of",
+        "the",
+        "system"
+      ]
+    },
+    {
+      "id": "p04",
+      "category": "paraphrase",
+      "original": "Does the system know how many companies joined the bidding?",
+      "normalized": "does the system know how many companies joined the bidding",
+      "tokens": [
+        "does",
+        "the",
+        "system",
+        "know",
+        "how",
+        "many",
+        "companies",
+        "joined",
+        "the",
+        "bidding"
+      ],
+      "pos": [
+        "does/VBZ",
+        "the/DT",
+        "system/NN",
+        "know/VB",
+        "how/WRB",
+        "many/JJ",
+        "companies/NNS",
+        "joined/VBD",
+        "the/DT",
+        "bidding/NN"
+      ],
+      "stopwords_removed": [
+        "system",
+        "know",
+        "many",
+        "companies",
+        "joined",
+        "bidding"
+      ],
+      "porter": [
+        "doe",
+        "the",
+        "system",
+        "know",
+        "how",
+        "mani",
+        "compani",
+        "join",
+        "the",
+        "bid"
+      ],
+      "lancaster": [
+        "doe",
+        "the",
+        "system",
+        "know",
+        "how",
+        "many",
+        "company",
+        "join",
+        "the",
+        "bid"
+      ],
+      "lemmas": [
+        "do",
+        "the",
+        "system",
+        "know",
+        "how",
+        "many",
+        "company",
+        "join",
+        "the",
+        "bidding"
+      ],
+      "stop_lemmas": [
+        "system",
+        "know",
+        "many",
+        "company",
+        "join",
+        "bidding"
+      ],
+      "shortcuts_expanded": [
+        "does",
+        "the",
+        "system",
+        "know",
+        "how",
+        "many",
+        "companies",
+        "joined",
+        "the",
+        "bidding"
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "misspelled",
+      "original": "how is the scroe calculted",
+      "normalized": "how is the scroe calculted",
+      "tokens": [
+        "how",
+        "is",
+        "the",
+        "scroe",
+        "calculted"
+      ],
+      "pos": [
+        "how/WRB",
+        "is/VBZ",
+        "the/DT",
+        "scroe/NN",
+        "calculted/VBD"
+      ],
+      "stopwords_removed": [
+        "scroe",
+        "calculted"
+      ],
+      "porter": [
+        "how",
+        "is",
+        "the",
+        "scroe",
+        "calcult"
+      ],
+      "lancaster": [
+        "how",
+        "is",
+        "the",
+        "scroe",
+        "calcult"
+      ],
+      "lemmas": [
+        "how",
+        "be",
+        "the",
+        "scroe",
+        "calculted"
+      ],
+      "stop_lemmas": [
+        "scroe",
+        "calculted"
+      ],
+      "shortcuts_expanded": [
+        "how",
+        "is",
+        "the",
+        "scroe",
+        "calculted"
+      ]
+    },
+    {
+      "id": "m10",
+      "category": "misspelled",
+      "original": "do other algorithims agre",
+      "normalized": "do other algorithims agre",
+      "tokens": [
+        "do",
+        "other",
+        "algorithims",
+        "agre"
+      ],
+      "pos": [
+        "do/VB",
+        "other/JJ",
+        "algorithims/NNS",
+        "agre/VBP"
+      ],
+      "stopwords_removed": [
+        "algorithims",
+        "agre"
+      ],
+      "porter": [
+        "do",
+        "other",
+        "algorithim",
+        "agr"
+      ],
+      "lancaster": [
+        "do",
+        "oth",
+        "algorithim",
+        "agr"
+      ],
+      "lemmas": [
+        "do",
+        "other",
+        "algorithims",
+        "agre"
+      ],
+      "stop_lemmas": [
+        "algorithims",
+        "agre"
+      ],
+      "shortcuts_expanded": [
+        "do",
+        "other",
+        "algorithims",
+        "agre"
+      ]
+    },
+    {
+      "id": "t02",
+      "category": "taglish",
+      "original": "Paano kinukuwenta ang score?",
+      "normalized": "paano kinukuwenta ang score",
+      "tokens": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ],
+      "pos": [
+        "paano/NN",
+        "kinukuwenta/NNS",
+        "ang/VBD",
+        "score/NN"
+      ],
+      "stopwords_removed": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ],
+      "porter": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ],
+      "lancaster": [
+        "paano",
+        "kinukuwent",
+        "ang",
+        "scor"
+      ],
+      "lemmas": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ],
+      "stop_lemmas": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ],
+      "shortcuts_expanded": [
+        "paano",
+        "kinukuwenta",
+        "ang",
+        "score"
+      ]
+    },
+    {
+      "id": "t19",
+      "category": "taglish",
+      "original": "Paano malalaman kung mahal ang presyo ng proyekto?",
+      "normalized": "paano malalaman kung mahal ang presyo ng proyekto",
+      "tokens": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "pos": [
+        "paano/NN",
+        "malalaman/NN",
+        "kung/VBD",
+        "mahal/JJ",
+        "ang/NN",
+        "presyo/NN",
+        "ng/NN",
+        "proyekto/NN"
+      ],
+      "stopwords_removed": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "porter": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "lancaster": [
+        "paano",
+        "malalam",
+        "kung",
+        "mah",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "lemmas": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "stop_lemmas": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ],
+      "shortcuts_expanded": [
+        "paano",
+        "malalaman",
+        "kung",
+        "mahal",
+        "ang",
+        "presyo",
+        "ng",
+        "proyekto"
+      ]
+    },
+    {
+      "id": "s02",
+      "category": "slang",
+      "original": "hw 2 use dis site",
+      "normalized": "hw 2 use dis site",
+      "tokens": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "pos": [
+        "hw/NN",
+        "2/CD",
+        "use/NN",
+        "dis/NN",
+        "site/NN"
+      ],
+      "stopwords_removed": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "porter": [
+        "hw",
+        "2",
+        "use",
+        "di",
+        "site"
+      ],
+      "lancaster": [
+        "hw",
+        "2",
+        "us",
+        "dis",
+        "sit"
+      ],
+      "lemmas": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "stop_lemmas": [
+        "hw",
+        "2",
+        "use",
+        "dis",
+        "site"
+      ],
+      "shortcuts_expanded": [
+        "how",
+        "to",
+        "use",
+        "this",
+        "site"
+      ]
+    },
+    {
+      "id": "s15",
+      "category": "slang",
+      "original": "whats d source of ur data",
+      "normalized": "whats d source of ur data",
+      "tokens": [
+        "whats",
+        "d",
+        "source",
+        "of",
+        "ur",
+        "data"
+      ],
+      "pos": [
+        "whats/NNS",
+        "d/VBP",
+        "source/NN",
+        "of/IN",
+        "ur/JJ",
+        "data/NNS"
+      ],
+      "stopwords_removed": [
+        "whats",
+        "source",
+        "ur",
+        "data"
+      ],
+      "porter": [
+        "what",
+        "d",
+        "sourc",
+        "of",
+        "ur",
+        "data"
+      ],
+      "lancaster": [
+        "what",
+        "d",
+        "sourc",
+        "of",
+        "ur",
+        "dat"
+      ],
+      "lemmas": [
+        "whats",
+        "d",
+        "source",
+        "of",
+        "ur",
+        "data"
+      ],
+      "stop_lemmas": [
+        "whats",
+        "source",
+        "ur",
+        "data"
+      ],
+      "shortcuts_expanded": [
+        "whats",
+        "the",
+        "source",
+        "of",
+        "your",
+        "data"
+      ]
+    },
+    {
+      "id": "a03",
+      "category": "ambiguous",
+      "original": "Does the price of steel affect the award-to-budget ratio?",
+      "normalized": "does the price of steel affect the award to budget ratio",
+      "tokens": [
+        "does",
+        "the",
+        "price",
+        "of",
+        "steel",
+        "affect",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ],
+      "pos": [
+        "does/VBZ",
+        "the/DT",
+        "price/NN",
+        "of/IN",
+        "steel/NN",
+        "affect/VBP",
+        "the/DT",
+        "award/NN",
+        "to/TO",
+        "budget/NN",
+        "ratio/NN"
+      ],
+      "stopwords_removed": [
+        "price",
+        "steel",
+        "affect",
+        "award",
+        "budget",
+        "ratio"
+      ],
+      "porter": [
+        "doe",
+        "the",
+        "price",
+        "of",
+        "steel",
+        "affect",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ],
+      "lancaster": [
+        "doe",
+        "the",
+        "pric",
+        "of",
+        "steel",
+        "affect",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ],
+      "lemmas": [
+        "do",
+        "the",
+        "price",
+        "of",
+        "steel",
+        "affect",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ],
+      "stop_lemmas": [
+        "price",
+        "steel",
+        "affect",
+        "award",
+        "budget",
+        "ratio"
+      ],
+      "shortcuts_expanded": [
+        "does",
+        "the",
+        "price",
+        "of",
+        "steel",
+        "affect",
+        "the",
+        "award",
+        "to",
+        "budget",
+        "ratio"
+      ]
+    },
+    {
+      "id": "k01",
+      "category": "compound",
+      "original": "What is a flag and how is the score calculated?",
+      "normalized": "what is a flag and how is the score calculated",
+      "tokens": [
+        "what",
+        "is",
+        "a",
+        "flag",
+        "and",
+        "how",
+        "is",
+        "the",
+        "score",
+        "calculated"
+      ],
+      "pos": [
+        "what/WP",
+        "is/VBZ",
+        "a/DT",
+        "flag/NN",
+        "and/CC",
+        "how/WRB",
+        "is/VBZ",
+        "the/DT",
+        "score/NN",
+        "calculated/VBD"
+      ],
+      "stopwords_removed": [
+        "flag",
+        "score",
+        "calculated"
+      ],
+      "porter": [
+        "what",
+        "is",
+        "a",
+        "flag",
+        "and",
+        "how",
+        "is",
+        "the",
+        "score",
+        "calcul"
+      ],
+      "lancaster": [
+        "what",
+        "is",
+        "a",
+        "flag",
+        "and",
+        "how",
+        "is",
+        "the",
+        "scor",
+        "calc"
+      ],
+      "lemmas": [
+        "what",
+        "be",
+        "a",
+        "flag",
+        "and",
+        "how",
+        "be",
+        "the",
+        "score",
+        "calculate"
+      ],
+      "stop_lemmas": [
+        "flag",
+        "score",
+        "calculate"
+      ],
+      "shortcuts_expanded": [
+        "what",
+        "is",
+        "a",
+        "flag",
+        "and",
+        "how",
+        "is",
+        "the",
+        "score",
+        "calculated"
+      ]
+    },
+    {
+      "id": "f02",
+      "category": "follow_up",
+      "original": "why?",
+      "normalized": "why",
+      "tokens": [
+        "why"
+      ],
+      "pos": [
+        "why/WRB"
+      ],
+      "stopwords_removed": [],
+      "porter": [
+        "whi"
+      ],
+      "lancaster": [
+        "why"
+      ],
+      "lemmas": [
+        "why"
+      ],
+      "stop_lemmas": [],
+      "shortcuts_expanded": [
+        "why"
+      ]
+    }
+  ],
+  "shortcuts": {
+    "u": "you",
+    "ur": "your",
+    "r": "are",
+    "y": "why",
+    "wat": "what",
+    "hw": "how",
+    "2": "to",
+    "dis": "this",
+    "d": "the",
+    "pls": "please",
+    "thx": "thanks",
+    "ty": "thank you",
+    "dl": "download",
+    "idk": "i do not know",
+    "nvm": "never mind",
+    "hm": "how",
+    "gud": "good",
+    "pm": "afternoon",
+    "k": "okay",
+    "pano": "paano",
+    "yung": "ang"
+  }
+}

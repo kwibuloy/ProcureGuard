@@ -1,0 +1,2022 @@
+{
+  "n_questions": 148,
+  "n_topics": 31,
+  "categories": {
+    "clean": 29,
+    "paraphrase": 15,
+    "misspelled": 21,
+    "taglish": 21,
+    "slang": 15,
+    "ambiguous": 13,
+    "lookup": 10,
+    "follow_up": 8,
+    "out_of_scope": 12,
+    "compound": 4
+  },
+  "overall": {
+    "tanod": {
+      "correct": 110,
+      "n": 148,
+      "accuracy": 0.7432432432432432,
+      "wilson95": [
+        0.6673328160460555,
+        0.8068455382389362
+      ],
+      "bootstrap95": [
+        0.668918918918919,
+        0.8108108108108109
+      ]
+    },
+    "baseline": {
+      "correct": 56,
+      "n": 148,
+      "accuracy": 0.3783783783783784,
+      "wilson95": [
+        0.30425277698958925,
+        0.458658045867915
+      ],
+      "bootstrap95": [
+        0.30405405405405406,
+        0.4594594594594595
+      ]
+    },
+    "tanod_original": {
+      "correct": 110,
+      "n": 148,
+      "accuracy": 0.7432432432432432,
+      "wilson95": [
+        0.6673328160460555,
+        0.8068455382389362
+      ],
+      "bootstrap95": [
+        0.668918918918919,
+        0.8108108108108109
+      ]
+    },
+    "tanod_normalized_only": {
+      "correct": 109,
+      "n": 148,
+      "accuracy": 0.7364864864864865,
+      "wilson95": [
+        0.6601763937497572,
+        0.8008303395828736
+      ],
+      "bootstrap95": [
+        0.668918918918919,
+        0.8040540540540541
+      ]
+    },
+    "tanod_stopwords_removed": {
+      "correct": 95,
+      "n": 148,
+      "accuracy": 0.6418918918918919,
+      "wilson95": [
+        0.5619572372893419,
+        0.7146468027102367
+      ],
+      "bootstrap95": [
+        0.5675675675675675,
+        0.722972972972973
+      ]
+    },
+    "tanod_porter_stemmed": {
+      "correct": 92,
+      "n": 148,
+      "accuracy": 0.6216216216216216,
+      "wilson95": [
+        0.5413419541320851,
+        0.6957472230104108
+      ],
+      "bootstrap95": [
+        0.5405405405405406,
+        0.7027027027027027
+      ]
+    },
+    "tanod_lemmatized": {
+      "correct": 109,
+      "n": 148,
+      "accuracy": 0.7364864864864865,
+      "wilson95": [
+        0.6601763937497572,
+        0.8008303395828736
+      ],
+      "bootstrap95": [
+        0.6621621621621622,
+        0.8040540540540541
+      ]
+    },
+    "tanod_stopwords_removed_lemmatized": {
+      "correct": 93,
+      "n": 148,
+      "accuracy": 0.6283783783783784,
+      "wilson95": [
+        0.5481980168436767,
+        0.70206278125118
+      ],
+      "bootstrap95": [
+        0.5472972972972973,
+        0.7094594594594594
+      ]
+    },
+    "tanod_shortcuts_expanded": {
+      "correct": 111,
+      "n": 148,
+      "accuracy": 0.75,
+      "wilson95": [
+        0.6745102200876807,
+        0.812839755149672
+      ],
+      "bootstrap95": [
+        0.6824324324324325,
+        0.8175675675675675
+      ]
+    }
+  },
+  "by_category": {
+    "clean": {
+      "n": 29,
+      "tanod": {
+        "correct": 27,
+        "accuracy": 0.9310344827586207,
+        "wilson95": [
+          0.7803505240414808,
+          0.9808791359020055
+        ]
+      },
+      "baseline": {
+        "correct": 22,
+        "accuracy": 0.7586206896551724,
+        "wilson95": [
+          0.578920477816713,
+          0.8778173181493787
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 27,
+        "accuracy": 0.9310344827586207,
+        "wilson95": [
+          0.7803505240414808,
+          0.9808791359020055
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 22,
+        "accuracy": 0.7586206896551724,
+        "wilson95": [
+          0.578920477816713,
+          0.8778173181493787
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 23,
+        "accuracy": 0.7931034482758621,
+        "wilson95": [
+          0.6160955339174228,
+          0.9015406348441479
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 27,
+        "accuracy": 0.9310344827586207,
+        "wilson95": [
+          0.7803505240414808,
+          0.9808791359020055
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 22,
+        "accuracy": 0.7586206896551724,
+        "wilson95": [
+          0.578920477816713,
+          0.8778173181493787
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 27,
+        "accuracy": 0.9310344827586207,
+        "wilson95": [
+          0.7803505240414808,
+          0.9808791359020055
+        ]
+      }
+    },
+    "paraphrase": {
+      "n": 15,
+      "tanod": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "baseline": {
+        "correct": 3,
+        "accuracy": 0.2,
+        "wilson95": [
+          0.07047420643610414,
+          0.4518593533465045
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 2,
+        "accuracy": 0.13333333333333333,
+        "wilson95": [
+          0.0373604698913593,
+          0.3788249920651624
+        ]
+      }
+    },
+    "misspelled": {
+      "n": 21,
+      "tanod": {
+        "correct": 12,
+        "accuracy": 0.5714285714285714,
+        "wilson95": [
+          0.3654621629703244,
+          0.7553030051347894
+        ]
+      },
+      "baseline": {
+        "correct": 6,
+        "accuracy": 0.2857142857142857,
+        "wilson95": [
+          0.13813675745628204,
+          0.49956773822837586
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 12,
+        "accuracy": 0.5714285714285714,
+        "wilson95": [
+          0.3654621629703244,
+          0.7553030051347894
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 13,
+        "accuracy": 0.6190476190476191,
+        "wilson95": [
+          0.40878295815501514,
+          0.7924923220201749
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 8,
+        "accuracy": 0.38095238095238093,
+        "wilson95": [
+          0.20750767797982506,
+          0.5912170418449848
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 12,
+        "accuracy": 0.5714285714285714,
+        "wilson95": [
+          0.3654621629703244,
+          0.7553030051347894
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 13,
+        "accuracy": 0.6190476190476191,
+        "wilson95": [
+          0.40878295815501514,
+          0.7924923220201749
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 12,
+        "accuracy": 0.5714285714285714,
+        "wilson95": [
+          0.3654621629703244,
+          0.7553030051347894
+        ]
+      }
+    },
+    "taglish": {
+      "n": 21,
+      "tanod": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "baseline": {
+        "correct": 13,
+        "accuracy": 0.6190476190476191,
+        "wilson95": [
+          0.40878295815501514,
+          0.7924923220201749
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 14,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.45373075657210293,
+          0.8280546356731631
+        ]
+      }
+    },
+    "slang": {
+      "n": 15,
+      "tanod": {
+        "correct": 12,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.5481406466534955,
+          0.9295257935638959
+        ]
+      },
+      "baseline": {
+        "correct": 10,
+        "accuracy": 0.6666666666666666,
+        "wilson95": [
+          0.41713125151212976,
+          0.8482389930530876
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 12,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.5481406466534955,
+          0.9295257935638959
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 12,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.5481406466534955,
+          0.9295257935638959
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 11,
+        "accuracy": 0.7333333333333333,
+        "wilson95": [
+          0.4804911034231324,
+          0.8910272389681718
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 12,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.5481406466534955,
+          0.9295257935638959
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 12,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.5481406466534955,
+          0.9295257935638959
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 14,
+        "accuracy": 0.9333333333333333,
+        "wilson95": [
+          0.7018292244757601,
+          0.9881334113938051
+        ]
+      }
+    },
+    "ambiguous": {
+      "n": 13,
+      "tanod": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "wilson95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      },
+      "baseline": {
+        "correct": 2,
+        "accuracy": 0.15384615384615385,
+        "wilson95": [
+          0.04325726318273798,
+          0.4223517050863101
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "wilson95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "wilson95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 8,
+        "accuracy": 0.6153846153846154,
+        "wilson95": [
+          0.35522480972268555,
+          0.8229055341876319
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 11,
+        "accuracy": 0.8461538461538461,
+        "wilson95": [
+          0.5776482949136899,
+          0.9567427368172621
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 9,
+        "accuracy": 0.6923076923076923,
+        "wilson95": [
+          0.4236888781333764,
+          0.8731950283838191
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "wilson95": [
+          0.49743126004873084,
+          0.918206209075343
+        ]
+      }
+    },
+    "lookup": {
+      "n": 10,
+      "tanod": {
+        "correct": 10,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.7224598312333834,
+          1.0
+        ]
+      },
+      "baseline": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775401687666166
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 9,
+        "accuracy": 0.9,
+        "wilson95": [
+          0.5958436145024278,
+          0.9821242504842788
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 6,
+        "accuracy": 0.6,
+        "wilson95": [
+          0.3126695474501864,
+          0.8318224187964902
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 7,
+        "accuracy": 0.7,
+        "wilson95": [
+          0.39677321997956516,
+          0.892210712513788
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 8,
+        "accuracy": 0.8,
+        "wilson95": [
+          0.49015684672072335,
+          0.9433190520193067
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 5,
+        "accuracy": 0.5,
+        "wilson95": [
+          0.23658959361548731,
+          0.7634104063845126
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 9,
+        "accuracy": 0.9,
+        "wilson95": [
+          0.5958436145024278,
+          0.9821242504842788
+        ]
+      }
+    },
+    "follow_up": {
+      "n": 8,
+      "tanod": {
+        "correct": 8,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.6755843804891231,
+          1.0
+        ]
+      },
+      "baseline": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.3244156195108769
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 8,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.6755843804891231,
+          1.0
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 3,
+        "accuracy": 0.375,
+        "wilson95": [
+          0.13684175946152105,
+          0.6942621454161981
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 5,
+        "accuracy": 0.625,
+        "wilson95": [
+          0.30573785458380187,
+          0.863158240538479
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 8,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.6755843804891231,
+          1.0
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 3,
+        "accuracy": 0.375,
+        "wilson95": [
+          0.13684175946152105,
+          0.6942621454161981
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 8,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.6755843804891231,
+          1.0
+        ]
+      }
+    },
+    "out_of_scope": {
+      "n": 12,
+      "tanod": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "baseline": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.2425007574992425
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 11,
+        "accuracy": 0.9166666666666666,
+        "wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      }
+    },
+    "compound": {
+      "n": 4,
+      "tanod": {
+        "correct": 4,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "baseline": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson95": [
+          0.0,
+          0.48990002040399916
+        ]
+      },
+      "tanod_normalized_only": {
+        "correct": 4,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "tanod_stopwords_removed": {
+        "correct": 2,
+        "accuracy": 0.5,
+        "wilson95": [
+          0.15003570882017148,
+          0.8499642911798285
+        ]
+      },
+      "tanod_porter_stemmed": {
+        "correct": 3,
+        "accuracy": 0.75,
+        "wilson95": [
+          0.3006360524426366,
+          0.9544139373553637
+        ]
+      },
+      "tanod_lemmatized": {
+        "correct": 4,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      },
+      "tanod_stopwords_removed_lemmatized": {
+        "correct": 2,
+        "accuracy": 0.5,
+        "wilson95": [
+          0.15003570882017148,
+          0.8499642911798285
+        ]
+      },
+      "tanod_shortcuts_expanded": {
+        "correct": 4,
+        "accuracy": 1.0,
+        "wilson95": [
+          0.5100999795960008,
+          1.0
+        ]
+      }
+    }
+  },
+  "topic_questions_only": {
+    "tanod": {
+      "correct": 86,
+      "n": 122,
+      "accuracy": 0.7049180327868853,
+      "wilson95": [
+        0.6187308107303047,
+        0.7785940802437452
+      ]
+    },
+    "baseline": {
+      "correct": 56,
+      "n": 122,
+      "accuracy": 0.45901639344262296,
+      "wilson95": [
+        0.3731922187986254,
+        0.5473428030065647
+      ]
+    },
+    "paired": {
+      "difference": 0.2459016393442623,
+      "ci95": [
+        0.14754098360655743,
+        0.3442622950819672
+      ],
+      "right_only_first": 37,
+      "right_only_second": 7,
+      "mcnemar_p": 5.299581744111492e-06
+    }
+  },
+  "comparisons": {
+    "tanod_vs_baseline": {
+      "difference": 0.3648648648648648,
+      "ci95": [
+        0.2702702702702703,
+        0.45945945945945943
+      ],
+      "right_only_first": 61,
+      "right_only_second": 7,
+      "mcnemar_p": 7.387402755493211e-12
+    },
+    "normalized_only_vs_original": {
+      "difference": -0.006756756756756688,
+      "ci95": [
+        -0.020270270270270285,
+        0.0
+      ],
+      "right_only_first": 0,
+      "right_only_second": 1,
+      "mcnemar_p": 1.0
+    },
+    "stopwords_removed_vs_original": {
+      "difference": -0.10135135135135132,
+      "ci95": [
+        -0.15540540540540537,
+        -0.05405405405405406
+      ],
+      "right_only_first": 1,
+      "right_only_second": 16,
+      "mcnemar_p": 0.000274658203125
+    },
+    "porter_stemmed_vs_original": {
+      "difference": -0.1216216216216216,
+      "ci95": [
+        -0.18243243243243246,
+        -0.060810810810810856
+      ],
+      "right_only_first": 2,
+      "right_only_second": 20,
+      "mcnemar_p": 0.00012111663818359375
+    },
+    "lemmatized_vs_original": {
+      "difference": -0.006756756756756688,
+      "ci95": [
+        -0.03378378378378377,
+        0.013513513513513598
+      ],
+      "right_only_first": 1,
+      "right_only_second": 2,
+      "mcnemar_p": 1.0
+    },
+    "stopwords_removed_lemmatized_vs_original": {
+      "difference": -0.1148648648648648,
+      "ci95": [
+        -0.16891891891891897,
+        -0.060810810810810856
+      ],
+      "right_only_first": 1,
+      "right_only_second": 18,
+      "mcnemar_p": 7.62939453125e-05
+    },
+    "shortcuts_expanded_vs_original": {
+      "difference": 0.006756756756756799,
+      "ci95": [
+        -0.020270270270270285,
+        0.03378378378378377
+      ],
+      "right_only_first": 3,
+      "right_only_second": 2,
+      "mcnemar_p": 1.0
+    }
+  },
+  "development": {
+    "v1_topics": 24,
+    "v1": {
+      "correct": 79,
+      "n": 148,
+      "accuracy": 0.5337837837837838,
+      "wilson95": [
+        0.45357625226530063,
+        0.6122818524965037
+      ]
+    },
+    "current_vs_v1": {
+      "difference": 0.20945945945945943,
+      "ci95": [
+        0.14189189189189189,
+        0.2770270270270271
+      ],
+      "right_only_first": 32,
+      "right_only_second": 1,
+      "mcnemar_p": 7.916241884231567e-09
+    },
+    "by_category": {
+      "clean": {
+        "n": 29,
+        "v1": 22,
+        "current": 27
+      },
+      "paraphrase": {
+        "n": 15,
+        "v1": 2,
+        "current": 2
+      },
+      "misspelled": {
+        "n": 21,
+        "v1": 3,
+        "current": 12
+      },
+      "taglish": {
+        "n": 21,
+        "v1": 13,
+        "current": 14
+      },
+      "slang": {
+        "n": 15,
+        "v1": 10,
+        "current": 12
+      },
+      "ambiguous": {
+        "n": 13,
+        "v1": 10,
+        "current": 10
+      },
+      "lookup": {
+        "n": 10,
+        "v1": 6,
+        "current": 10
+      },
+      "follow_up": {
+        "n": 8,
+        "v1": 2,
+        "current": 8
+      },
+      "out_of_scope": {
+        "n": 12,
+        "v1": 11,
+        "current": 11
+      },
+      "compound": {
+        "n": 4,
+        "v1": 0,
+        "current": 4
+      }
+    }
+  },
+  "ablation": {
+    "n": 122,
+    "steps": {
+      "single_words_only": {
+        "correct": 61,
+        "accuracy": 0.5,
+        "wilson95": [
+          0.41263973153756023,
+          0.5873602684624397
+        ]
+      },
+      "plus_phrases": {
+        "correct": 72,
+        "accuracy": 0.5901639344262295,
+        "wilson95": [
+          0.5014392708932518,
+          0.6733836811353302
+        ]
+      },
+      "plus_prefix": {
+        "correct": 76,
+        "accuracy": 0.6229508196721312,
+        "wilson95": [
+          0.534436471496458,
+          0.703958463087972
+        ]
+      },
+      "plus_misspellings": {
+        "correct": 85,
+        "accuracy": 0.6967213114754098,
+        "wilson95": [
+          0.610177150456982,
+          0.771254744878106
+        ]
+      },
+      "deployed_tanod": {
+        "correct": 86,
+        "accuracy": 0.7049180327868853,
+        "wilson95": [
+          0.6187308107303047,
+          0.7785940802437452
+        ]
+      }
+    },
+    "step_changes": {
+      "plus_phrases": {
+        "difference": 0.0901639344262295,
+        "ci95": [
+          0.040983606557376984,
+          0.14754098360655743
+        ],
+        "right_only_first": 12,
+        "right_only_second": 1,
+        "mcnemar_p": 0.00341796875
+      },
+      "plus_prefix": {
+        "difference": 0.032786885245901676,
+        "ci95": [
+          0.008196721311475419,
+          0.06557377049180335
+        ],
+        "right_only_first": 4,
+        "right_only_second": 0,
+        "mcnemar_p": 0.125
+      },
+      "plus_misspellings": {
+        "difference": 0.07377049180327866,
+        "ci95": [
+          0.032786885245901565,
+          0.12295081967213117
+        ],
+        "right_only_first": 9,
+        "right_only_second": 0,
+        "mcnemar_p": 0.00390625
+      },
+      "deployed_tanod": {
+        "difference": 0.008196721311475419,
+        "ci95": [
+          0.0,
+          0.024590163934426257
+        ],
+        "right_only_first": 1,
+        "right_only_second": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "fidelity": {
+      "questions_answered_by_a_topic_or_decline": 124,
+      "full_scorer_agrees": 123,
+      "disagreements": [
+        {
+          "id": "a12",
+          "question": "Who are you calling corrupt?",
+          "tanod": "accuse",
+          "scorer": "who"
+        }
+      ]
+    }
+  },
+  "tie_errors": [
+    {
+      "id": "c11",
+      "question": "Why are some indicator values missing?",
+      "expected": "missing",
+      "tanod": "indicators",
+      "tied": [
+        "indicators",
+        "missing",
+        "purpose"
+      ]
+    },
+    {
+      "id": "t04",
+      "question": "Saan galing ang data?",
+      "expected": "data",
+      "tanod": "thanks",
+      "tied": [
+        "thanks",
+        "data"
+      ]
+    },
+    {
+      "id": "t11",
+      "question": "Pwede ko bang i-download yung data?",
+      "expected": "export",
+      "tanod": "data",
+      "tied": [
+        "data",
+        "export"
+      ]
+    },
+    {
+      "id": "t14",
+      "question": "Paano mag-filter ng mga kontrata?",
+      "expected": "filter",
+      "tanod": "howto",
+      "tied": [
+        "howto",
+        "filter"
+      ]
+    },
+    {
+      "id": "a05",
+      "question": "Which contractor always wins in Cebu?",
+      "expected": "most_flags",
+      "tanod": "repeated_winner",
+      "tied": [
+        "repeated_winner",
+        "most_flags"
+      ]
+    },
+    {
+      "id": "a13",
+      "question": "What is the cutoff for a flag?",
+      "expected": "score",
+      "tanod": "flag",
+      "tied": [
+        "flag",
+        "score"
+      ]
+    }
+  ],
+  "out_of_scope": {
+    "expected": 13,
+    "given": 29,
+    "both": 11,
+    "precision": 0.3793103448275862,
+    "recall": 0.8461538461538461
+  },
+  "error_kinds_tanod": {
+    "correct": 110,
+    "gave a different answer": 18,
+    "said it did not understand": 18,
+    "answered an out-of-scope question": 2
+  },
+  "error_kinds_baseline": {
+    "correct": 56,
+    "gave a different answer": 73,
+    "said it did not understand": 6,
+    "answered an out-of-scope question": 13
+  },
+  "variant_changes": {
+    "porter_stemmed": [
+      {
+        "id": "c03",
+        "question": "What are the four indicators?",
+        "expected": "indicators",
+        "original": "indicators",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "c07",
+        "question": "What are grouped small-value awards?",
+        "expected": "contract_splitting",
+        "original": "contract_splitting",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "c13",
+        "question": "Which agency has the most flags?",
+        "expected": "most_flags",
+        "original": "most_flags",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "c15",
+        "question": "What's new in this scoring run?",
+        "expected": "new",
+        "original": "new",
+        "variant": "score",
+        "now": "broken"
+      },
+      {
+        "id": "m02",
+        "question": "how is the scroe calculted",
+        "expected": "score",
+        "original": "score",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "m05",
+        "question": "what is repeted winner",
+        "expected": "repeated_winner",
+        "original": "repeated_winner",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "m12",
+        "question": "what is a procuring entitty",
+        "expected": "terms",
+        "original": "terms",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "m17",
+        "question": "how do i comapre contracts",
+        "expected": "compare",
+        "original": "compare",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "t03",
+        "question": "Ano yung apat na indicators?",
+        "expected": "indicators",
+        "original": "indicators",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "t04",
+        "question": "Saan galing ang data?",
+        "expected": "data",
+        "original": "thanks",
+        "variant": "data",
+        "now": "fixed"
+      },
+      {
+        "id": "s01",
+        "question": "wat r the indicators",
+        "expected": "indicators",
+        "original": "indicators",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "a01",
+        "question": "Is it accurate?",
+        "expected": "model",
+        "original": "model",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "a05",
+        "question": "Which contractor always wins in Cebu?",
+        "expected": "most_flags",
+        "original": "repeated_winner",
+        "variant": "most_flags",
+        "now": "fixed"
+      },
+      {
+        "id": "a08",
+        "question": "What does proxy mean?",
+        "expected": "single_requester",
+        "original": "single_requester",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "a11",
+        "question": "How reliable are the flags?",
+        "expected": "model",
+        "original": "model",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l02",
+        "question": "How many contracts are flagged?",
+        "expected": "lookup:counts",
+        "original": "lookup:counts",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l05",
+        "question": "How many flagged contracts in Iloilo?",
+        "expected": "lookup:search",
+        "original": "lookup:search",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "f02",
+        "question": "why?",
+        "expected": "more:score",
+        "original": "more:score",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "f06",
+        "question": "why is this contract flagged",
+        "expected": "lookup:contract",
+        "original": "lookup:contract",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "f07",
+        "question": "why is this contract flagged",
+        "expected": "ask_open",
+        "original": "ask_open",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "k04",
+        "question": "What is repeated winner plus contract splitting?",
+        "expected": "both:repeated_winner+contract_splitting",
+        "original": "both:repeated_winner+contract_splitting",
+        "variant": "repeated_winner",
+        "now": "broken"
+      }
+    ],
+    "stopwords_removed": [
+      {
+        "id": "c10",
+        "question": "Do other algorithms give the same results?",
+        "expected": "agreement",
+        "original": "agreement",
+        "variant": "model",
+        "now": "broken"
+      },
+      {
+        "id": "c13",
+        "question": "Which agency has the most flags?",
+        "expected": "most_flags",
+        "original": "most_flags",
+        "variant": "terms",
+        "now": "broken"
+      },
+      {
+        "id": "c18",
+        "question": "What should I do if I find a flagged contract?",
+        "expected": "what_to_do",
+        "original": "what_to_do",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "c19",
+        "question": "How do I use this website?",
+        "expected": "howto",
+        "original": "howto",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "c23",
+        "question": "Do I need to log in?",
+        "expected": "signin",
+        "original": "signin",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "m11",
+        "question": "why are some values mising",
+        "expected": "missing",
+        "original": "purpose",
+        "variant": "missing",
+        "now": "fixed"
+      },
+      {
+        "id": "l02",
+        "question": "How many contracts are flagged?",
+        "expected": "lookup:counts",
+        "original": "lookup:counts",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l05",
+        "question": "How many flagged contracts in Iloilo?",
+        "expected": "lookup:search",
+        "original": "lookup:search",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l08",
+        "question": "Search for Department of Public Works",
+        "expected": "lookup:search",
+        "original": "lookup:search",
+        "variant": "filter",
+        "now": "broken"
+      },
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "f01",
+        "question": "tell me more",
+        "expected": "more:flag",
+        "original": "more:flag",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "f02",
+        "question": "why?",
+        "expected": "more:score",
+        "original": "more:score",
+        "variant": "empty",
+        "now": "broken"
+      },
+      {
+        "id": "f06",
+        "question": "why is this contract flagged",
+        "expected": "lookup:contract",
+        "original": "lookup:contract",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "f07",
+        "question": "why is this contract flagged",
+        "expected": "ask_open",
+        "original": "ask_open",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "f08",
+        "question": "tell me more",
+        "expected": "no_more",
+        "original": "no_more",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "k01",
+        "question": "What is a flag and how is the score calculated?",
+        "expected": "both:flag+score",
+        "original": "both:flag+score",
+        "variant": "score",
+        "now": "broken"
+      },
+      {
+        "id": "k02",
+        "question": "Where does the data come from and what are the limits?",
+        "expected": "both:data+limits",
+        "original": "both:data+limits",
+        "variant": "limits",
+        "now": "broken"
+      }
+    ],
+    "stopwords_removed_lemmatized": [
+      {
+        "id": "c10",
+        "question": "Do other algorithms give the same results?",
+        "expected": "agreement",
+        "original": "agreement",
+        "variant": "model",
+        "now": "broken"
+      },
+      {
+        "id": "c13",
+        "question": "Which agency has the most flags?",
+        "expected": "most_flags",
+        "original": "most_flags",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "c18",
+        "question": "What should I do if I find a flagged contract?",
+        "expected": "what_to_do",
+        "original": "what_to_do",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "c19",
+        "question": "How do I use this website?",
+        "expected": "howto",
+        "original": "howto",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "c23",
+        "question": "Do I need to log in?",
+        "expected": "signin",
+        "original": "signin",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "m11",
+        "question": "why are some values mising",
+        "expected": "missing",
+        "original": "purpose",
+        "variant": "missing",
+        "now": "fixed"
+      },
+      {
+        "id": "a11",
+        "question": "How reliable are the flags?",
+        "expected": "model",
+        "original": "model",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l02",
+        "question": "How many contracts are flagged?",
+        "expected": "lookup:counts",
+        "original": "lookup:counts",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l05",
+        "question": "How many flagged contracts in Iloilo?",
+        "expected": "lookup:search",
+        "original": "lookup:search",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "l08",
+        "question": "Search for Department of Public Works",
+        "expected": "lookup:search",
+        "original": "lookup:search",
+        "variant": "filter",
+        "now": "broken"
+      },
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "l10",
+        "question": "What are the highest scoring contracts?",
+        "expected": "lookup:top",
+        "original": "lookup:top",
+        "variant": "score",
+        "now": "broken"
+      },
+      {
+        "id": "f01",
+        "question": "tell me more",
+        "expected": "more:flag",
+        "original": "more:flag",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "f02",
+        "question": "why?",
+        "expected": "more:score",
+        "original": "more:score",
+        "variant": "empty",
+        "now": "broken"
+      },
+      {
+        "id": "f06",
+        "question": "why is this contract flagged",
+        "expected": "lookup:contract",
+        "original": "lookup:contract",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "f07",
+        "question": "why is this contract flagged",
+        "expected": "ask_open",
+        "original": "ask_open",
+        "variant": "flag",
+        "now": "broken"
+      },
+      {
+        "id": "f08",
+        "question": "tell me more",
+        "expected": "no_more",
+        "original": "no_more",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "k01",
+        "question": "What is a flag and how is the score calculated?",
+        "expected": "both:flag+score",
+        "original": "both:flag+score",
+        "variant": "score",
+        "now": "broken"
+      },
+      {
+        "id": "k02",
+        "question": "Where does the data come from and what are the limits?",
+        "expected": "both:data+limits",
+        "original": "both:data+limits",
+        "variant": "data",
+        "now": "broken"
+      }
+    ],
+    "shortcuts_expanded": [
+      {
+        "id": "s02",
+        "question": "hw 2 use dis site",
+        "expected": "howto",
+        "original": "shrug",
+        "variant": "howto",
+        "now": "fixed"
+      },
+      {
+        "id": "s08",
+        "question": "y flagged?",
+        "expected": "flag",
+        "original": "flag",
+        "variant": "shap",
+        "now": "broken"
+      },
+      {
+        "id": "s10",
+        "question": "hm many flagged",
+        "expected": "lookup:counts",
+        "original": "flag",
+        "variant": "lookup:counts",
+        "now": "fixed"
+      },
+      {
+        "id": "s13",
+        "question": "gud pm",
+        "expected": "greeting",
+        "original": "shrug",
+        "variant": "greeting",
+        "now": "fixed"
+      },
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      }
+    ],
+    "lemmatized": [
+      {
+        "id": "a05",
+        "question": "Which contractor always wins in Cebu?",
+        "expected": "most_flags",
+        "original": "repeated_winner",
+        "variant": "most_flags",
+        "now": "fixed"
+      },
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      },
+      {
+        "id": "l10",
+        "question": "What are the highest scoring contracts?",
+        "expected": "lookup:top",
+        "original": "lookup:top",
+        "variant": "score",
+        "now": "broken"
+      }
+    ],
+    "normalized_only": [
+      {
+        "id": "l09",
+        "question": "#12",
+        "expected": "lookup:rank",
+        "original": "lookup:rank",
+        "variant": "shrug",
+        "now": "broken"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "id": "c11",
+      "category": "clean",
+      "question": "Why are some indicator values missing?",
+      "expected": "missing",
+      "tanod": "indicators",
+      "baseline": "who"
+    },
+    {
+      "id": "c29",
+      "category": "clean",
+      "question": "Are you a chatbot?",
+      "expected": "who",
+      "tanod": "shrug",
+      "baseline": "who"
+    },
+    {
+      "id": "p01",
+      "category": "paraphrase",
+      "question": "Why does the system mark some projects for checking?",
+      "expected": "flag",
+      "tanod": "purpose",
+      "baseline": "shap"
+    },
+    {
+      "id": "p02",
+      "category": "paraphrase",
+      "question": "How do you come up with the number next to each contract?",
+      "expected": "score",
+      "tanod": "shrug",
+      "baseline": "score"
+    },
+    {
+      "id": "p03",
+      "category": "paraphrase",
+      "question": "What things do you look for in a contract?",
+      "expected": "indicators",
+      "tanod": "shrug",
+      "baseline": "who"
+    },
+    {
+      "id": "p04",
+      "category": "paraphrase",
+      "question": "Does the system know how many companies joined the bidding?",
+      "expected": "single_requester",
+      "tanod": "shrug",
+      "baseline": "data"
+    },
+    {
+      "id": "p05",
+      "category": "paraphrase",
+      "question": "What if the same company keeps getting the projects of one office?",
+      "expected": "repeated_winner",
+      "tanod": "shrug",
+      "baseline": "most_flags"
+    },
+    {
+      "id": "p06",
+      "category": "paraphrase",
+      "question": "How do you know if a project cost too much?",
+      "expected": "price_deviation",
+      "tanod": "shrug",
+      "baseline": "who"
+    },
+    {
+      "id": "p07",
+      "category": "paraphrase",
+      "question": "What if a big project was broken into smaller jobs?",
+      "expected": "contract_splitting",
+      "tanod": "shrug",
+      "baseline": "who"
+    },
+    {
+      "id": "p08",
+      "category": "paraphrase",
+      "question": "How can I see which factor pushed the score up the most?",
+      "expected": "shap",
+      "tanod": "smalltalk",
+      "baseline": "score"
+    },
+    {
+      "id": "p09",
+      "category": "paraphrase",
+      "question": "Was the program taught with examples of past cases?",
+      "expected": "model",
+      "tanod": "shrug",
+      "baseline": "most_flags"
+    },
+    {
+      "id": "p10",
+      "category": "paraphrase",
+      "question": "Is the ranking the same if you use a different method?",
+      "expected": "agreement",
+      "tanod": "score",
+      "baseline": "score"
+    },
+    {
+      "id": "p11",
+      "category": "paraphrase",
+      "question": "What happens when a contract has no information for one of the checks?",
+      "expected": "missing",
+      "tanod": "smalltalk",
+      "baseline": "who"
+    },
+    {
+      "id": "p12",
+      "category": "paraphrase",
+      "question": "Can I save the list to my computer?",
+      "expected": "export",
+      "tanod": "score",
+      "baseline": "export"
+    },
+    {
+      "id": "p13",
+      "category": "paraphrase",
+      "question": "How old are the records you use?",
+      "expected": "data",
+      "tanod": "shrug",
+      "baseline": "who"
+    },
+    {
+      "id": "m04",
+      "category": "misspelled",
+      "question": "explain the docment request count",
+      "expected": "single_requester",
+      "tanod": "shrug",
+      "baseline": "shap"
+    },
+    {
+      "id": "m06",
+      "category": "misspelled",
+      "question": "what is the awrd to budjet ratio",
+      "expected": "price_deviation",
+      "tanod": "shrug",
+      "baseline": "score"
+    },
+    {
+      "id": "m10",
+      "category": "misspelled",
+      "question": "do other algorithims agre",
+      "expected": "agreement",
+      "tanod": "model",
+      "baseline": "who"
+    },
+    {
+      "id": "m11",
+      "category": "misspelled",
+      "question": "why are some values mising",
+      "expected": "missing",
+      "tanod": "purpose",
+      "baseline": "who"
+    },
+    {
+      "id": "m13",
+      "category": "misspelled",
+      "question": "where does the dat come from",
+      "expected": "data",
+      "tanod": "shrug",
+      "baseline": "data"
+    },
+    {
+      "id": "m16",
+      "category": "misspelled",
+      "question": "can i downlaod the data",
+      "expected": "export",
+      "tanod": "data",
+      "baseline": "export"
+    },
+    {
+      "id": "m19",
+      "category": "misspelled",
+      "question": "helo",
+      "expected": "greeting",
+      "tanod": "shrug",
+      "baseline": "shrug"
+    },
+    {
+      "id": "m20",
+      "category": "misspelled",
+      "question": "thnk you",
+      "expected": "thanks",
+      "tanod": "shrug",
+      "baseline": "bye"
+    },
+    {
+      "id": "m21",
+      "category": "misspelled",
+      "question": "how do i swich to drak mode",
+      "expected": "theme",
+      "tanod": "shrug",
+      "baseline": "howto"
+    },
+    {
+      "id": "t04",
+      "category": "taglish",
+      "question": "Saan galing ang data?",
+      "expected": "data",
+      "tanod": "thanks",
+      "baseline": "thanks"
+    },
+    {
+      "id": "t08",
+      "category": "taglish",
+      "question": "Hanapin ang mga kontrata sa Cebu",
+      "expected": "lookup:search",
+      "tanod": "shrug",
+      "baseline": "shrug"
+    },
+    {
+      "id": "t11",
+      "category": "taglish",
+      "question": "Pwede ko bang i-download yung data?",
+      "expected": "export",
+      "tanod": "data",
+      "baseline": "export"
+    },
+    {
+      "id": "t14",
+      "category": "taglish",
+      "question": "Paano mag-filter ng mga kontrata?",
+      "expected": "filter",
+      "tanod": "howto",
+      "baseline": "howto"
+    },
+    {
+      "id": "t19",
+      "category": "taglish",
+      "question": "Paano malalaman kung mahal ang presyo ng proyekto?",
+      "expected": "price_deviation",
+      "tanod": "howto",
+      "baseline": "howto"
+    },
+    {
+      "id": "t20",
+      "category": "taglish",
+      "question": "Ano ang gagawin ko sa flagged na kontrata?",
+      "expected": "what_to_do",
+      "tanod": "flag",
+      "baseline": "flag"
+    },
+    {
+      "id": "t21",
+      "category": "taglish",
+      "question": "Pareho ba ang resulta ng ibang algorithm?",
+      "expected": "agreement",
+      "tanod": "model",
+      "baseline": "model"
+    },
+    {
+      "id": "s02",
+      "category": "slang",
+      "question": "hw 2 use dis site",
+      "expected": "howto",
+      "tanod": "shrug",
+      "baseline": "howto"
+    },
+    {
+      "id": "s10",
+      "category": "slang",
+      "question": "hm many flagged",
+      "expected": "lookup:counts",
+      "tanod": "flag",
+      "baseline": "flag"
+    },
+    {
+      "id": "s13",
+      "category": "slang",
+      "question": "gud pm",
+      "expected": "greeting",
+      "tanod": "shrug",
+      "baseline": "shrug"
+    },
+    {
+      "id": "a02",
+      "category": "ambiguous",
+      "question": "How do I report a problem with this website?",
+      "expected": "shrug",
+      "tanod": "what_to_do",
+      "baseline": "howto"
+    },
+    {
+      "id": "a05",
+      "category": "ambiguous",
+      "question": "Which contractor always wins in Cebu?",
+      "expected": "most_flags",
+      "tanod": "repeated_winner",
+      "baseline": "repeated_winner"
+    },
+    {
+      "id": "a13",
+      "category": "ambiguous",
+      "question": "What is the cutoff for a flag?",
+      "expected": "score",
+      "tanod": "flag",
+      "baseline": "flag"
+    },
+    {
+      "id": "o12",
+      "category": "out_of_scope",
+      "question": "Can you help me with my homework?",
+      "expected": "shrug",
+      "tanod": "who",
+      "baseline": "who"
+    }
+  ],
+  "n_bootstrap": 10000,
+  "seed": 42
+}
