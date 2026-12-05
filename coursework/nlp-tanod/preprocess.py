@@ -162,6 +162,8 @@ def main() -> None:
     (OUT / "variants.json").write_text(
         json.dumps(var, indent=2, ensure_ascii=False), encoding="utf-8"
     )
+    # The same stop-word list for the content-word baseline in tanod_eval.test.ts.
+    (OUT / "stopwords.json").write_text(json.dumps(sorted(STOP)), encoding="utf-8")
 
     # Corpus description for Part 2.
     all_tokens = [t for q in questions for t in words(q["question"])]

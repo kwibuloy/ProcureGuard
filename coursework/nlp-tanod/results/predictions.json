@@ -66,6 +66,7 @@
       "expected": "flag",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -93,6 +94,7 @@
       "expected": "score",
       "tanod": "score",
       "baseline": "score",
+      "baseline_content": "score",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -120,6 +122,7 @@
       "expected": "indicators",
       "tanod": "indicators",
       "baseline": "indicators",
+      "baseline_content": "indicators",
       "tanod_v1": "indicators",
       "ablation": {
         "single_words_only": "indicators",
@@ -147,6 +150,7 @@
       "expected": "single_requester",
       "tanod": "single_requester",
       "baseline": "flag",
+      "baseline_content": "single_requester",
       "tanod_v1": "single_requester",
       "ablation": {
         "single_words_only": "shrug",
@@ -174,6 +178,7 @@
       "expected": "repeated_winner",
       "tanod": "repeated_winner",
       "baseline": "repeated_winner",
+      "baseline_content": "repeated_winner",
       "tanod_v1": "repeated_winner",
       "ablation": {
         "single_words_only": "indicators",
@@ -201,6 +206,7 @@
       "expected": "price_deviation",
       "tanod": "price_deviation",
       "baseline": "price_deviation",
+      "baseline_content": "price_deviation",
       "tanod_v1": "price_deviation",
       "ablation": {
         "single_words_only": "shrug",
@@ -228,6 +234,7 @@
       "expected": "contract_splitting",
       "tanod": "contract_splitting",
       "baseline": "contract_splitting",
+      "baseline_content": "contract_splitting",
       "tanod_v1": "contract_splitting",
       "ablation": {
         "single_words_only": "contract_splitting",
@@ -255,6 +262,7 @@
       "expected": "shap",
       "tanod": "shap",
       "baseline": "who",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "shap",
@@ -282,6 +290,7 @@
       "expected": "model",
       "tanod": "model",
       "baseline": "model",
+      "baseline_content": "model",
       "tanod_v1": "model",
       "ablation": {
         "single_words_only": "model",
@@ -309,6 +318,7 @@
       "expected": "agreement",
       "tanod": "agreement",
       "baseline": "agreement",
+      "baseline_content": "agreement",
       "tanod_v1": "model",
       "ablation": {
         "single_words_only": "shrug",
@@ -336,6 +346,7 @@
       "expected": "missing",
       "tanod": "indicators",
       "baseline": "who",
+      "baseline_content": "indicators",
       "tanod_v1": "indicators",
       "ablation": {
         "single_words_only": "indicators",
@@ -365,6 +376,7 @@
       "expected": "terms",
       "tanod": "terms",
       "baseline": "terms",
+      "baseline_content": "terms",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "terms",
@@ -392,6 +404,7 @@
       "expected": "most_flags",
       "tanod": "most_flags",
       "baseline": "most_flags",
+      "baseline_content": "most_flags",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "terms",
@@ -419,6 +432,7 @@
       "expected": "charts",
       "tanod": "charts",
       "baseline": "charts",
+      "baseline_content": "charts",
       "tanod_v1": "indicators",
       "ablation": {
         "single_words_only": "indicators",
@@ -446,6 +460,7 @@
       "expected": "new",
       "tanod": "new",
       "baseline": "new",
+      "baseline_content": "new",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -473,6 +488,7 @@
       "expected": "data",
       "tanod": "data",
       "baseline": "data",
+      "baseline_content": "data",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -500,6 +516,7 @@
       "expected": "limits",
       "tanod": "limits",
       "baseline": "most_flags",
+      "baseline_content": "limits",
       "tanod_v1": "limits",
       "ablation": {
         "single_words_only": "limits",
@@ -527,6 +544,7 @@
       "expected": "what_to_do",
       "tanod": "what_to_do",
       "baseline": "what_to_do",
+      "baseline_content": "flag",
       "tanod_v1": "what_to_do",
       "ablation": {
         "single_words_only": "flag",
@@ -554,6 +572,7 @@
       "expected": "howto",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "howto",
       "ablation": {
         "single_words_only": "shrug",
@@ -581,6 +600,7 @@
       "expected": "filter",
       "tanod": "filter",
       "baseline": "data",
+      "baseline_content": "filter",
       "tanod_v1": "filter",
       "ablation": {
         "single_words_only": "filter",
@@ -608,6 +628,7 @@
       "expected": "compare",
       "tanod": "compare",
       "baseline": "compare",
+      "baseline_content": "compare",
       "tanod_v1": "compare",
       "ablation": {
         "single_words_only": "compare",
@@ -635,6 +656,7 @@
       "expected": "export",
       "tanod": "export",
       "baseline": "export",
+      "baseline_content": "export",
       "tanod_v1": "export",
       "ablation": {
         "single_words_only": "export",
@@ -662,6 +684,7 @@
       "expected": "signin",
       "tanod": "signin",
       "baseline": "howto",
+      "baseline_content": "signin",
       "tanod_v1": "signin",
       "ablation": {
         "single_words_only": "shrug",
@@ -689,6 +712,7 @@
       "expected": "purpose",
       "tanod": "purpose",
       "baseline": "purpose",
+      "baseline_content": "purpose",
       "tanod_v1": "purpose",
       "ablation": {
         "single_words_only": "purpose",
@@ -716,6 +740,7 @@
       "expected": "theme",
       "tanod": "theme",
       "baseline": "howto",
+      "baseline_content": "theme",
       "tanod_v1": "theme",
       "ablation": {
         "single_words_only": "theme",
@@ -743,6 +768,7 @@
       "expected": "greeting",
       "tanod": "greeting",
       "baseline": "greeting",
+      "baseline_content": "greeting",
       "tanod_v1": "greeting",
       "ablation": {
         "single_words_only": "greeting",
@@ -770,6 +796,7 @@
       "expected": "thanks",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -797,6 +824,7 @@
       "expected": "bye",
       "tanod": "bye",
       "baseline": "bye",
+      "baseline_content": "bye",
       "tanod_v1": "bye",
       "ablation": {
         "single_words_only": "bye",
@@ -824,6 +852,7 @@
       "expected": "who",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -849,6 +878,7 @@
       "expected": "flag",
       "tanod": "purpose",
       "baseline": "shap",
+      "baseline_content": "shrug",
       "tanod_v1": "purpose",
       "ablation": {
         "single_words_only": "purpose",
@@ -876,6 +906,7 @@
       "expected": "score",
       "tanod": "shrug",
       "baseline": "score",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -901,6 +932,7 @@
       "expected": "indicators",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "indicators",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -926,6 +958,7 @@
       "expected": "single_requester",
       "tanod": "shrug",
       "baseline": "data",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -951,6 +984,7 @@
       "expected": "repeated_winner",
       "tanod": "shrug",
       "baseline": "most_flags",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -976,6 +1010,7 @@
       "expected": "price_deviation",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1001,6 +1036,7 @@
       "expected": "contract_splitting",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1026,6 +1062,7 @@
       "expected": "shap",
       "tanod": "smalltalk",
       "baseline": "score",
+      "baseline_content": "bye",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -1053,6 +1090,7 @@
       "expected": "model",
       "tanod": "shrug",
       "baseline": "most_flags",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1078,6 +1116,7 @@
       "expected": "agreement",
       "tanod": "score",
       "baseline": "score",
+      "baseline_content": "agreement",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -1105,6 +1144,7 @@
       "expected": "missing",
       "tanod": "smalltalk",
       "baseline": "who",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "smalltalk",
@@ -1132,6 +1172,7 @@
       "expected": "export",
       "tanod": "score",
       "baseline": "export",
+      "baseline_content": "filter",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1159,6 +1200,7 @@
       "expected": "data",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1184,6 +1226,7 @@
       "expected": "limits",
       "tanod": "limits",
       "baseline": "data",
+      "baseline_content": "shrug",
       "tanod_v1": "limits",
       "ablation": {
         "single_words_only": "shrug",
@@ -1211,6 +1254,7 @@
       "expected": "howto",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "howto",
       "ablation": {
         "single_words_only": "howto",
@@ -1238,6 +1282,7 @@
       "expected": "flag",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1265,6 +1310,7 @@
       "expected": "score",
       "tanod": "score",
       "baseline": "score",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1292,6 +1338,7 @@
       "expected": "indicators",
       "tanod": "indicators",
       "baseline": "who",
+      "baseline_content": "indicators",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1319,6 +1366,7 @@
       "expected": "single_requester",
       "tanod": "shrug",
       "baseline": "shap",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1344,6 +1392,7 @@
       "expected": "repeated_winner",
       "tanod": "repeated_winner",
       "baseline": "flag",
+      "baseline_content": "repeated_winner",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1371,6 +1420,7 @@
       "expected": "price_deviation",
       "tanod": "shrug",
       "baseline": "score",
+      "baseline_content": "price_deviation",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1396,6 +1446,7 @@
       "expected": "contract_splitting",
       "tanod": "contract_splitting",
       "baseline": "contract_splitting",
+      "baseline_content": "contract_splitting",
       "tanod_v1": "contract_splitting",
       "ablation": {
         "single_words_only": "shrug",
@@ -1423,6 +1474,7 @@
       "expected": "shap",
       "tanod": "shap",
       "baseline": "who",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "shap",
@@ -1450,6 +1502,7 @@
       "expected": "model",
       "tanod": "model",
       "baseline": "who",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1477,6 +1530,7 @@
       "expected": "agreement",
       "tanod": "model",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1504,6 +1558,7 @@
       "expected": "missing",
       "tanod": "purpose",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "purpose",
       "ablation": {
         "single_words_only": "purpose",
@@ -1531,6 +1586,7 @@
       "expected": "terms",
       "tanod": "terms",
       "baseline": "terms",
+      "baseline_content": "terms",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1558,6 +1614,7 @@
       "expected": "data",
       "tanod": "shrug",
       "baseline": "data",
+      "baseline_content": "data",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1583,6 +1640,7 @@
       "expected": "limits",
       "tanod": "limits",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "limits",
       "ablation": {
         "single_words_only": "shrug",
@@ -1610,6 +1668,7 @@
       "expected": "filter",
       "tanod": "filter",
       "baseline": "howto",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1637,6 +1696,7 @@
       "expected": "export",
       "tanod": "data",
       "baseline": "export",
+      "baseline_content": "data",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -1664,6 +1724,7 @@
       "expected": "compare",
       "tanod": "compare",
       "baseline": "howto",
+      "baseline_content": "most_flags",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1691,6 +1752,7 @@
       "expected": "accuse",
       "tanod": "accuse",
       "baseline": "new",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1719,6 +1781,7 @@
       "expected": "greeting",
       "tanod": "shrug",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1744,6 +1807,7 @@
       "expected": "thanks",
       "tanod": "shrug",
       "baseline": "bye",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1769,6 +1833,7 @@
       "expected": "theme",
       "tanod": "shrug",
       "baseline": "howto",
+      "baseline_content": "theme",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -1794,6 +1859,7 @@
       "expected": "flag",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -1821,6 +1887,7 @@
       "expected": "score",
       "tanod": "score",
       "baseline": "score",
+      "baseline_content": "score",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -1849,6 +1916,7 @@
       "expected": "indicators",
       "tanod": "indicators",
       "baseline": "indicators",
+      "baseline_content": "indicators",
       "tanod_v1": "indicators",
       "ablation": {
         "single_words_only": "indicators",
@@ -1876,6 +1944,7 @@
       "expected": "data",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -1904,6 +1973,7 @@
       "expected": "howto",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "howto",
@@ -1931,6 +2001,7 @@
       "expected": "accuse",
       "tanod": "accuse",
       "baseline": "accuse",
+      "baseline_content": "accuse",
       "tanod_v1": "accuse",
       "ablation": {
         "single_words_only": "accuse",
@@ -1959,6 +2030,7 @@
       "expected": "lookup:counts",
       "tanod": "lookup:counts",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -1986,6 +2058,7 @@
       "expected": "lookup:search",
       "tanod": "shrug",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -2011,6 +2084,7 @@
       "expected": "thanks",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -2038,6 +2112,7 @@
       "expected": "greeting",
       "tanod": "greeting",
       "baseline": "greeting",
+      "baseline_content": "greeting",
       "tanod_v1": "greeting",
       "ablation": {
         "single_words_only": "greeting",
@@ -2066,6 +2141,7 @@
       "expected": "export",
       "tanod": "data",
       "baseline": "export",
+      "baseline_content": "export",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -2094,6 +2170,7 @@
       "expected": "shap",
       "tanod": "shap",
       "baseline": "shap",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "shap",
@@ -2121,6 +2198,7 @@
       "expected": "purpose",
       "tanod": "purpose",
       "baseline": "purpose",
+      "baseline_content": "purpose",
       "tanod_v1": "purpose",
       "ablation": {
         "single_words_only": "purpose",
@@ -2148,6 +2226,7 @@
       "expected": "filter",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "filter",
       "ablation": {
         "single_words_only": "howto",
@@ -2176,6 +2255,7 @@
       "expected": "signin",
       "tanod": "signin",
       "baseline": "signin",
+      "baseline_content": "signin",
       "tanod_v1": "signin",
       "ablation": {
         "single_words_only": "signin",
@@ -2203,6 +2283,7 @@
       "expected": "limits",
       "tanod": "limits",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "limits",
       "ablation": {
         "single_words_only": "shrug",
@@ -2230,6 +2311,7 @@
       "expected": "bye",
       "tanod": "bye",
       "baseline": "bye",
+      "baseline_content": "bye",
       "tanod_v1": "bye",
       "ablation": {
         "single_words_only": "bye",
@@ -2257,6 +2339,7 @@
       "expected": "greeting",
       "tanod": "greeting",
       "baseline": "greeting",
+      "baseline_content": "greeting",
       "tanod_v1": "greeting",
       "ablation": {
         "single_words_only": "shrug",
@@ -2284,6 +2367,7 @@
       "expected": "price_deviation",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "howto",
@@ -2311,6 +2395,7 @@
       "expected": "what_to_do",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -2338,6 +2423,7 @@
       "expected": "agreement",
       "tanod": "model",
       "baseline": "model",
+      "baseline_content": "model",
       "tanod_v1": "model",
       "ablation": {
         "single_words_only": "model",
@@ -2365,6 +2451,7 @@
       "expected": "indicators",
       "tanod": "indicators",
       "baseline": "score",
+      "baseline_content": "indicators",
       "tanod_v1": "indicators",
       "ablation": {
         "single_words_only": "indicators",
@@ -2392,6 +2479,7 @@
       "expected": "howto",
       "tanod": "shrug",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -2417,6 +2505,7 @@
       "expected": "howto",
       "tanod": "howto",
       "baseline": "howto",
+      "baseline_content": "howto",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "howto",
@@ -2444,6 +2533,7 @@
       "expected": "greeting",
       "tanod": "greeting",
       "baseline": "greeting",
+      "baseline_content": "greeting",
       "tanod_v1": "greeting",
       "ablation": {
         "single_words_only": "greeting",
@@ -2472,6 +2562,7 @@
       "expected": "thanks",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -2499,6 +2590,7 @@
       "expected": "thanks",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -2526,6 +2618,7 @@
       "expected": "smalltalk",
       "tanod": "smalltalk",
       "baseline": "smalltalk",
+      "baseline_content": "smalltalk",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "smalltalk",
@@ -2553,6 +2646,7 @@
       "expected": "flag",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -2580,6 +2674,7 @@
       "expected": "export",
       "tanod": "export",
       "baseline": "export",
+      "baseline_content": "export",
       "tanod_v1": "export",
       "ablation": {
         "single_words_only": "export",
@@ -2607,6 +2702,7 @@
       "expected": "lookup:counts",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -2634,6 +2730,7 @@
       "expected": "lookup:top",
       "tanod": "lookup:top",
       "baseline": "most_flags",
+      "baseline_content": "most_flags",
       "tanod_v1": "lookup:top",
       "ablation": {
         "single_words_only": "flag",
@@ -2661,6 +2758,7 @@
       "expected": "shap",
       "tanod": "shap",
       "baseline": "flag",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "shap",
@@ -2688,6 +2786,7 @@
       "expected": "greeting",
       "tanod": "shrug",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -2713,6 +2812,7 @@
       "expected": "thanks",
       "tanod": "thanks",
       "baseline": "thanks",
+      "baseline_content": "thanks",
       "tanod_v1": "thanks",
       "ablation": {
         "single_words_only": "thanks",
@@ -2740,6 +2840,7 @@
       "expected": "data",
       "tanod": "data",
       "baseline": "data",
+      "baseline_content": "data",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -2767,6 +2868,7 @@
       "expected": "model",
       "tanod": "model",
       "baseline": "accuse",
+      "baseline_content": "model",
       "tanod_v1": "model",
       "ablation": {
         "single_words_only": "model",
@@ -2794,6 +2896,7 @@
       "expected": "shrug",
       "tanod": "what_to_do",
       "baseline": "howto",
+      "baseline_content": "what_to_do",
       "tanod_v1": "what_to_do",
       "ablation": {
         "single_words_only": "what_to_do",
@@ -2821,6 +2924,7 @@
       "expected": "price_deviation",
       "tanod": "price_deviation",
       "baseline": "price_deviation",
+      "baseline_content": "price_deviation",
       "tanod_v1": "price_deviation",
       "ablation": {
         "single_words_only": "price_deviation",
@@ -2848,6 +2952,7 @@
       "expected": "shap",
       "tanod": "shap",
       "baseline": "flag",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "flag",
@@ -2875,6 +2980,7 @@
       "expected": "most_flags",
       "tanod": "repeated_winner",
       "baseline": "repeated_winner",
+      "baseline_content": "repeated_winner",
       "tanod_v1": "repeated_winner",
       "ablation": {
         "single_words_only": "terms",
@@ -2903,6 +3009,7 @@
       "expected": "accuse",
       "tanod": "accuse",
       "baseline": "who",
+      "baseline_content": "accuse",
       "tanod_v1": "accuse",
       "ablation": {
         "single_words_only": "accuse",
@@ -2932,6 +3039,7 @@
       "expected": "score",
       "tanod": "score",
       "baseline": "flag",
+      "baseline_content": "score",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -2959,6 +3067,7 @@
       "expected": "single_requester",
       "tanod": "single_requester",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "single_requester",
       "ablation": {
         "single_words_only": "single_requester",
@@ -2986,6 +3095,7 @@
       "expected": "data",
       "tanod": "data",
       "baseline": "data",
+      "baseline_content": "data",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -3013,6 +3123,7 @@
       "expected": "single_requester",
       "tanod": "single_requester",
       "baseline": "flag",
+      "baseline_content": "single_requester",
       "tanod_v1": "single_requester",
       "ablation": {
         "single_words_only": "single_requester",
@@ -3040,6 +3151,7 @@
       "expected": "model",
       "tanod": "model",
       "baseline": "score",
+      "baseline_content": "indicators",
       "tanod_v1": "model",
       "ablation": {
         "single_words_only": "model",
@@ -3067,6 +3179,7 @@
       "expected": "accuse",
       "tanod": "accuse",
       "baseline": "who",
+      "baseline_content": "accuse",
       "tanod_v1": "accuse",
       "ablation": {
         "single_words_only": "accuse",
@@ -3094,6 +3207,7 @@
       "expected": "score",
       "tanod": "flag",
       "baseline": "flag",
+      "baseline_content": "flag",
       "tanod_v1": "flag",
       "ablation": {
         "single_words_only": "flag",
@@ -3122,6 +3236,7 @@
       "expected": "lookup:top",
       "tanod": "lookup:top",
       "baseline": "most_flags",
+      "baseline_content": "most_flags",
       "tanod_v1": "lookup:top",
       "ablation": {
         "single_words_only": "flag",
@@ -3149,6 +3264,7 @@
       "expected": "lookup:counts",
       "tanod": "lookup:counts",
       "baseline": "data",
+      "baseline_content": "most_flags",
       "tanod_v1": "lookup:counts",
       "ablation": {
         "single_words_only": "flag",
@@ -3176,6 +3292,7 @@
       "expected": "lookup:reasons",
       "tanod": "lookup:reasons",
       "baseline": "most_flags",
+      "baseline_content": "indicators",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3201,6 +3318,7 @@
       "expected": "lookup:search",
       "tanod": "lookup:search",
       "baseline": "most_flags",
+      "baseline_content": "most_flags",
       "tanod_v1": "lookup:search",
       "ablation": {
         "single_words_only": "filter",
@@ -3228,6 +3346,7 @@
       "expected": "lookup:search",
       "tanod": "lookup:search",
       "baseline": "data",
+      "baseline_content": "most_flags",
       "tanod_v1": "lookup:counts",
       "ablation": {
         "single_words_only": "flag",
@@ -3255,6 +3374,7 @@
       "expected": "lookup:rank",
       "tanod": "lookup:rank",
       "baseline": "score",
+      "baseline_content": "score",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -3282,6 +3402,7 @@
       "expected": "lookup:contract",
       "tanod": "lookup:contract",
       "baseline": "contract_splitting",
+      "baseline_content": "contract_splitting",
       "tanod_v1": "lookup:contract",
       "ablation": {
         "single_words_only": "shrug",
@@ -3307,6 +3428,7 @@
       "expected": "lookup:search",
       "tanod": "lookup:search",
       "baseline": "single_requester",
+      "baseline_content": "data",
       "tanod_v1": "lookup:search",
       "ablation": {
         "single_words_only": "filter",
@@ -3334,6 +3456,7 @@
       "expected": "lookup:rank",
       "tanod": "lookup:rank",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "lookup:contract",
       "ablation": {
         "single_words_only": "shrug",
@@ -3359,6 +3482,7 @@
       "expected": "lookup:top",
       "tanod": "lookup:top",
       "baseline": "who",
+      "baseline_content": "score",
       "tanod_v1": "lookup:top",
       "ablation": {
         "single_words_only": "score",
@@ -3386,6 +3510,7 @@
       "expected": "more:flag",
       "tanod": "more:flag",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3411,6 +3536,7 @@
       "expected": "more:score",
       "tanod": "more:score",
       "baseline": "shap",
+      "baseline_content": "shrug",
       "tanod_v1": "purpose",
       "ablation": {
         "single_words_only": "purpose",
@@ -3438,6 +3564,7 @@
       "expected": "more:data",
       "tanod": "more:data",
       "baseline": "shrug",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3463,6 +3590,7 @@
       "expected": "lookup:contract",
       "tanod": "lookup:contract",
       "baseline": "score",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3488,6 +3616,7 @@
       "expected": "ask_list",
       "tanod": "ask_list",
       "baseline": "shap",
+      "baseline_content": "single_requester",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3513,6 +3642,7 @@
       "expected": "lookup:contract",
       "tanod": "lookup:contract",
       "baseline": "new",
+      "baseline_content": "flag",
       "tanod_v1": "lookup:contract",
       "ablation": {
         "single_words_only": "flag",
@@ -3541,6 +3671,7 @@
       "expected": "ask_open",
       "tanod": "ask_open",
       "baseline": "new",
+      "baseline_content": "flag",
       "tanod_v1": "ask_open",
       "ablation": {
         "single_words_only": "flag",
@@ -3569,6 +3700,7 @@
       "expected": "no_more",
       "tanod": "no_more",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3594,6 +3726,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "score",
+      "baseline_content": "new",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3619,6 +3752,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "most_flags",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3644,6 +3778,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3669,6 +3804,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "flag",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3694,6 +3830,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "howto",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3719,6 +3856,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "howto",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3744,6 +3882,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "flag",
+      "baseline_content": "data",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3769,6 +3908,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "most_flags",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3794,6 +3934,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "greeting",
+      "baseline_content": "greeting",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3819,6 +3960,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "flag",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3844,6 +3986,7 @@
       "expected": "shrug",
       "tanod": "shrug",
       "baseline": "who",
+      "baseline_content": "shrug",
       "tanod_v1": "shrug",
       "ablation": {
         "single_words_only": "shrug",
@@ -3869,6 +4012,7 @@
       "expected": "shrug",
       "tanod": "who",
       "baseline": "who",
+      "baseline_content": "who",
       "tanod_v1": "who",
       "ablation": {
         "single_words_only": "howto",
@@ -3896,6 +4040,7 @@
       "expected": "both:flag+score",
       "tanod": "both:flag+score",
       "baseline": "score",
+      "baseline_content": "score",
       "tanod_v1": "score",
       "ablation": {
         "single_words_only": "score",
@@ -3923,6 +4068,7 @@
       "expected": "both:data+limits",
       "tanod": "both:data+limits",
       "baseline": "data",
+      "baseline_content": "data",
       "tanod_v1": "data",
       "ablation": {
         "single_words_only": "data",
@@ -3950,6 +4096,7 @@
       "expected": "both:shap+model",
       "tanod": "both:shap+model",
       "baseline": "shap",
+      "baseline_content": "shap",
       "tanod_v1": "shap",
       "ablation": {
         "single_words_only": "shap",
@@ -3978,6 +4125,7 @@
       "expected": "both:repeated_winner+contract_splitting",
       "tanod": "both:repeated_winner+contract_splitting",
       "baseline": "flag",
+      "baseline_content": "repeated_winner",
       "tanod_v1": "contract_splitting",
       "ablation": {
         "single_words_only": "repeated_winner",

@@ -201,6 +201,29 @@ def main() -> None:
         ],
     }
 
+    # Stronger baseline that ignores stop words. Its own random generator, so
+    # every interval above stays the same.
+    rng3 = np.random.default_rng(SEED + 2)
+    bc = np.array([r["baseline_content"] == r["expected"] for r in rows], dtype=int)
+    k_all, k_topic = int(bc.sum()), int(bc[topic_idx].sum())
+    baseline_content = {
+        "overall": {"correct": k_all, "n": n, "accuracy": k_all / n, "wilson95": wilson(k_all, n)},
+        "topic_only": {
+            "correct": k_topic,
+            "n": len(topic_idx),
+            "accuracy": k_topic / len(topic_idx),
+            "wilson95": wilson(k_topic, len(topic_idx)),
+        },
+        "tanod_vs_content_baseline": paired(correct["tanod"], bc, rng3),
+        "tanod_vs_content_baseline_topic_only": paired(
+            correct["tanod"][topic_idx], bc[topic_idx], rng3
+        ),
+        "declined": int(sum(r["baseline_content"] == "shrug" for r in rows)),
+        "declined_correctly": int(
+            sum(r["baseline_content"] == "shrug" and r["expected"] == "shrug" for r in rows)
+        ),
+    }
+
     # Errors where the expected topic tied for the top score and lost on list order.
     tie_errors = [
         {
@@ -263,6 +286,7 @@ def main() -> None:
         "development": development,
         "ablation": ablation,
         "tie_errors": tie_errors,
+        "baseline_content": baseline_content,
         "out_of_scope": shrug,
         "error_kinds_tanod": dict(errors),
         "error_kinds_baseline": dict(base_errors),

@@ -107,8 +107,10 @@ const TOPICS = topicCues();
  * misspelling matching, lookups, follow-ups or priority rules.
  * ------------------------------------------------------------------------ */
 
-function baseline(question: string): string {
-  const words = normalize(question).split(' ').filter(Boolean);
+function baseline(question: string, ignore: Set<string> = new Set()): string {
+  const words = normalize(question)
+    .split(' ')
+    .filter((w) => w && !ignore.has(w));
   let best = 'shrug';
   let bestScore = 0;
   for (const topic of TOPICS) {
@@ -120,6 +122,15 @@ function baseline(question: string): string {
   }
   return best;
 }
+
+/**
+ * A stronger baseline: the same overlap count, but NLTK's English stop words
+ * ("the", "what", "is" ...) are ignored, so a shared function word no longer
+ * picks a topic. Same list as preprocess.py (results/stopwords.json).
+ */
+const STOPWORDS = new Set(
+  JSON.parse(readFileSync(here('./results/stopwords.json'), 'utf8')) as string[],
+);
 
 /* ---------------------------------------------------------------------------
  * Ablation of the topic scorer. Rebuilt from score() and bestTopic() in
@@ -213,6 +224,7 @@ test('evaluate Tanod on the question set', () => {
       expected: q.expected,
       tanod: byVariant.original,
       baseline: baseline(q.question),
+      baseline_content: baseline(q.question, STOPWORDS),
       tanod_v1: outcome(v1.answer(q.question, context) as Answer, writtenV1),
       ablation,
       // Topics sharing the full scorer's top score (more than one means a tie
