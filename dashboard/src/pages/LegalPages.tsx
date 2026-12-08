@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 
-const UPDATED = '22 November 2026';
+const UPDATED = '8 December 2026';
 
 function Legal({
   eyebrow,
@@ -96,12 +96,21 @@ export function TermsPage() {
           id: 'data',
           title: 'Where the data comes from',
           body: (
-            <p>
-              Contract records come from the PhilGEPS Open Data Portal and the public bid notice
-              pages. They are published by procuring entities themselves and can be incomplete, late
-              or entered incorrectly. ProcureGuard shows them as published and does not correct
-              them. Check any figure against the source records before relying on it.
-            </p>
+            <>
+              <p>
+                Contract records come from the PhilGEPS Open Data Portal and the public bid notice
+                pages. They are published by procuring entities themselves and can be incomplete,
+                late or entered incorrectly. ProcureGuard shows them as published and does not
+                correct them. Check any figure against the source records before relying on it.
+              </p>
+              <p>
+                PhilGEPS is run by the Procurement Service – Department of Budget and Management
+                (PS-DBM). Government procurement records are not subject to copyright under Sections
+                175 and 176 of the Intellectual Property Code of the Philippines (Republic Act No.
+                8293). ProcureGuard is a non-commercial research prototype and is not affiliated
+                with or endorsed by PS-DBM.
+              </p>
+            </>
           ),
         },
         {

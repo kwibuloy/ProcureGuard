@@ -361,7 +361,8 @@ function Layout() {
             </div>
           </div>
           <p className="footer-base">
-            Data: PhilGEPS Open Data Portal, 2024 civil works. A research prototype.
+            Data: PhilGEPS Open Data Portal (PS-DBM), 2024 civil works. Not affiliated with PS-DBM.
+            A research prototype.
           </p>
         </div>
       </footer>

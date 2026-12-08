@@ -124,3 +124,9 @@ cd dashboard; npm test
 ```
 
 `pytest` covers `pipeline/`, `ml/` and the end-to-end test in `tests/e2e/`, which runs one small dataset through every layer.
+
+## Data source and notice
+
+Data: Philippine Government Electronic Procurement System (PhilGEPS) Open Data Portal and public bid notice pages, published by the Procurement Service – Department of Budget and Management (PS-DBM), https://philgeps.gov.ph. 2024 records; what was checked on the portal and when is in [docs/data-source.md](docs/data-source.md).
+
+Government procurement records are not subject to copyright under Sections 175 and 176 of the Intellectual Property Code of the Philippines (Republic Act No. 8293). ProcureGuard is a non-commercial research prototype and is not affiliated with or endorsed by PS-DBM. PhilGEPS displays information as posted by procuring entities and is not responsible for errors in it; neither is ProcureGuard.
